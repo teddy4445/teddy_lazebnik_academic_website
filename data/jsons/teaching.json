@@ -246,27 +246,15 @@
                     "resources": {
                         "Lectures": [
                             {
-                                "name": "Lession 7: Planning and models",
+                                "name": "Lessions 7 and 8: Planning and models, and Policy gradients and Actor Critics",
                                 "link": "/files/rl_course/8.pdf",
                                 "description": "Thanks to original source",
                                 "type": "slides"
                             },
                             {
-                                "name": "Lession 7: recording",
-                                "link": "",
-                                "description": "",
-                                "type": "video"
-                            },
-                            {
-                                "name": "Lession 8: Policy gradients and Actor Critics",
-                                "link": "/files/rl_course/9.pdf",
-                                "description": "Thanks to original source",
-                                "type": "slides"
-                            },
-                            {
-                                "name": "Lession 8: recording",
-                                "link": "",
-                                "description": "",
+                                "name": "Lession 7 and 8: recording",
+                                "link": "https://us02web.zoom.us/rec/share/5dF1isahWFxc71T0bvytB_vGto0rX4jsv6biVqVKoSLb2JmV98P1jm6D7WRJZjEF.GeU2kfe7kVIqzfiF",
+                                "description": "https://us02web.zoom.us/rec/share/5dF1isahWFxc71T0bvytB_vGto0rX4jsv6biVqVKoSLb2JmV98P1jm6D7WRJZjEF.GeU2kfe7kVIqzfiF",
                                 "type": "video"
                             },
                             {
