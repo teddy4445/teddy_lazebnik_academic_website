@@ -1,181 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>The math behind the Coronavirus spread | Teddy Lazebnik</title>
-	<meta content="Covid-19 pandemic hit the wolrd at the beginning of 2020 and lead to hundrieds of mathematical models predicting the spread of the pandemic wolrdwide. Here I offer a basic review of some of these methods" name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog/blog-post-6.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="The math behind the Coronavirus spread | Teddy Lazebnik"/>
-	<meta property="og:description" content="Covid-19 pandemic hit the wolrd at the beginning of 2020 and lead to hundrieds of mathematical models predicting the spread of the pandemic wolrdwide. Here I offer a basic review of some of these methods"/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog/blog-post-6.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<link href="/css/prism.css" rel="stylesheet">
-	<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-	<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-	<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>The math behind the Coronavirus spread | Teddy Lazebnik</title>
+<meta content="The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these methods." name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-6.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="The math behind the Coronavirus spread" property="og:title"/>
+<meta content="The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these…" property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-6.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="The math behind the Coronavirus spread" property="og:image:alt"/>
+<meta content="2020-05-01" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="The math behind the Coronavirus spread" name="twitter:title"/>
+<meta content="The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "The math behind the Coronavirus spread",
-  "description": "Covid-19 pandemic hit the wolrd at the beginning of 2020 and lead to hundrieds of mathematical models predicting the spread of the pandemic wolrdwide. Here I offer a basic review of some of these methods",
+  "description": "The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these methods.",
   "datePublished": "2020-05-01",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-6.html",
-  "url": "https://teddylazebnik.com/blog/blog-post-6.html"
+  "url": "https://teddylazebnik.com/blog/blog-post-6.html",
+  "image": "https://teddylazebnik.com/blog/images/og/default.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, academic blog"
 }
-	</script>
+</script>
 </head>
-<body class="line-numbers">
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<body>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="blog-post-title-background">
-			<div class="blog-post-title-container">
-				<div class="blog-post-title-section">
-					<div id="title" class="blog-post-title">
-						<h1>
-The math behind the Coronavirus  spread 
-</h1>
-						<div class="meta-blog-post-title">1/5/2020 &#9679; 2 minutes to read </div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="academic-papers-container" style="margin-top: 0px;">
-			<div class="academic-papers-header-section">
-				<div id="content" class="blog-post">
-					<p>
+</header>
+<main class="content" id="main_section">
+
+<div class="blog-post-title-background">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>The math behind the Coronavirus spread</h1>
+<div class="meta-blog-post-title"><time datetime="2020-05-01">1/5/2020</time> ● 2 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p>
 It is hard to avoid the news about the epidemic hitting the world in 2020 - the COVID-19 (also known as the Coronavirus). This is even harder because of our highly connected world which everyone is depending on so many industries and processes worldwide. Upon all of this, the fake news seeding panic in the heart of the people with titles promising the end of humanity. There is no room for error, this is not the time to take the subject in ease but panicking is not helping either. We need to understand the phenomena so we can act accordingly.
 </p>
 <p>
@@ -184,25 +146,24 @@ Epidemiology is the study of the distribution, patterns, and determinants of hea
 <p>
 How this is related to the Coronavirus? Well, some math - don't close the page, it is like a vaccine injection... short and if you close your eyes you will not feel it. (You probably should practice this experience, maybe we all need one really soon). The following equation represents a simple model (yet not very accurate) for the spreading of the Coronavirus in the population over time.
 </p>
-<br>
-<h4>y(t) = a * e^(b*t)</h4>
-<br>
-
+<br/>
+<div class="hl hl-4">y(t) = a * e^(b*t)</div>
+<br/>
 <p>
 An Israeli news website published a prediction using a model of this kind. Let me save you the details, I just will mention that on the 33rd day the model predicts 11B sick. As far as I can find, according to the United Nations Population Division, there are less than 8B people worldwide. Therefore, the only logical conclusion is that there are 3B aliens suffering from the Coronavirus somewhere.
 </p>
 <p>
 A model that is already meaningful and yet <b>very simple</b> is the SIR model. The model works as follows: S(t) are those susceptible but not yet infected with the disease; I(t) is the number of infectious individuals; R(t) are those individuals who have recovered from the disease and now have immunity to it. Epidemic dynamics by the SIR model can be described as follows:
 </p>
-<img style="max-width:600px; width: 100%;" width="600px" src="https://www.lewuathe.com/assets/img/posts/2020-03-11-covid-19-dynamics-with-sir-model/ode.png" alt="sir model" title="sir title">
+<img decoding="async" alt="sir model" src="https://www.lewuathe.com/assets/img/posts/2020-03-11-covid-19-dynamics-with-sir-model/ode.png" style="max-width:600px; width: 100%;" title="sir title" width="600px"/>
 <p>
 If you forgot many years ago how to read these equations - don't worry. Based on a model from the SIR models family and historical records of diseases biologically similar to the Coronavirus and the data of the first 28 days of the epidemic the model predicts 85K cases in china alone in the peak. Similar results are correlated to the population size. 
 </p>
 <p>
 As you continue to come across news coverage of COVID-19, take necessary precautions, but don’t panic! Remember, there are still many unknowns, and much of what is being announced today will likely change in the coming weeks as new data becomes available and governments taking active actions to handle the situation.
 </p>
-<hr class="publications-hr">
-<h3>References</h3>
+<hr class="publications-hr"/>
+<h2 class="hl hl-3">References</h2>
 <p>
 [1] El Mehdi Lotfi, Mehdi Maziane, Khalid Hattaf, Noura Yousfi. "Partial Differential Equations of an Epidemic Model with Spatial Diffusion", International Journal of Partial Differential Equations (2014)
 </p>
@@ -215,196 +176,176 @@ As you continue to come across news coverage of COVID-19, take necessary precaut
 <p>
 [4] F. Darabi Sahneh and C. Scoglio, "Epidemic spread in human networks," IEEE Conference on Decision and Control and European Control Conference, 2011.
 </p>
-<br><br>
-				</div>
-			</div>
-		</div>
-		<div class="blog-post-next-blogs-background" id="next_read_all">
-			<div class="blog-post-title-container">
-				<div class="blog-post-next-blogs-section">
-					<div id="next_blogs_title" class="continue_reading">
-						<h3>Continue Reading</h3>
-					</div>
-				</div>
-				<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
-					<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Optimal Intervention Policies For the COVID-19 Pandemic Emergefrom Socioeconomic-Heterogeneous Dynamics</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">21/8/2021 &#9679; 4 minutes to read </div>
-		<h5>The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-23.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<br/><br/>
+</article>
 </div>
-				</div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script src="/js/prism.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+</div>
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-23.html">Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-08-21">21/8/2021</time> ● 4 minutes to read</div>
+<div class="next-post-summary">The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics" class="download-btn" href="/blog/blog-post-23.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-22.html">Black Market Size Estimation Methods Are Stuck In The 90s</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-08-01">1/8/2021</time> ● 6 minutes to read</div>
+<div class="next-post-summary">The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Black Market Size Estimation Methods Are Stuck In The 90s" class="download-btn" href="/blog/blog-post-22.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-16.html">[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-04-01">1/4/2021</time> ● 2 minutes to read</div>
+<div class="next-post-summary">A summary of an academic paper proposing a neural network-based algorithm for solving forward and inverse problems for partial differential equations…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems" class="download-btn" href="/blog/blog-post-16.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-10.html">The Connection Between Archery And Programming</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2017-02-01">1/2/2017</time> ● 3 minutes to read</div>
+<div class="next-post-summary">This may sound strange but there is actually a really interesting connection - you should check it out.</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Connection Between Archery And Programming" class="download-btn" href="/blog/blog-post-10.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
 
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

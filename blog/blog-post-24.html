@@ -1,186 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy | Teddy Lazebnik</title>
-	<meta content="Classicial and modern economic research is suffer froma dissonance between social sciences which are mostly empirical-based with minor to no rigorousness theories and the exact science rooted in theories increasingly being built from simple rules. We suggest to overcome this gap using computer science methods..." name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog/blog-post-24.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy | Teddy Lazebnik"/>
-	<meta property="og:description" content="Classicial and modern economic research is suffer froma dissonance between social sciences which are mostly empirical-based with minor to no rigorousness theories and the exact science rooted in theories increasingly being built from simple rules. We suggest to overcome this gap using computer science methods..."/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog/blog-post-24.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<link href="/css/prism.css" rel="stylesheet">
-	<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-	<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-	<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy | Teddy Lazebnik</title>
+<meta content="Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories increasingly being built from simple rules. We suggest overcoming this gap using computer science methods..." name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-24.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy" property="og:title"/>
+<meta content="Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories…" property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-24.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy" property="og:image:alt"/>
+<meta content="2021-08-27" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy" name="twitter:title"/>
+<meta content="Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy",
-  "description": "Classicial and modern economic research is suffer froma dissonance between social sciences which are mostly empirical-based with minor to no rigorousness theories and the exact science rooted in theories increasingly being built from simple rules. We suggest to overcome this gap using computer science methods...",
+  "description": "Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories increasingly being built from simple rules. We suggest overcoming this gap using computer science methods...",
   "datePublished": "2021-08-27",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-24.html",
-  "url": "https://teddylazebnik.com/blog/blog-post-24.html"
+  "url": "https://teddylazebnik.com/blog/blog-post-24.html",
+  "image": "https://teddylazebnik.com/blog/images/og/default.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, academic blog"
 }
-	</script>
+</script>
 </head>
-<body class="line-numbers">
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<body>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="blog-post-title-background">
-			<div class="blog-post-title-container">
-				<div class="blog-post-title-section">
-					<div id="title" class="blog-post-title">
-						<h1>
-Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy
-</h1>
-						<div class="meta-blog-post-title">27/8/2021 &#9679; 5 minutes to read </div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="academic-papers-container" style="margin-top: 0px;">
-			<div class="academic-papers-header-section">
-				<div id="content" class="blog-post">
-					<p>
+</header>
+<main class="content" id="main_section">
+
+<div class="blog-post-title-background">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy</h1>
+<div class="meta-blog-post-title"><time datetime="2021-08-27">27/8/2021</time> ● 5 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p>
 As the USA president, Harry Truman met with many economists over the years [1]. 
 Allegedly, at some point, Truman had enough and asked his office manager: "Give me a one-handed Economist! All my economists say 'on one hand...', then 'but on the other hand...'".
 In this immortal quote Truman was able to comically describe one of the major difficulties in economics: 
 the dissonance between social sciences and the exact sciences. On one hand, social sciences are mostly empirical-based with minor to no theories. On the other hand, exact sciences rooted in theories increasingly being built from simple rules.
-As such, the economical science like no other science has to bridge between complex equations and computational models, and the massiness of working with systems involving people.
+As such, the economical science like no other science has to bridge between complex equations and computational models, and the messiness of working with systems involving people.
 </p>
 <p>
 One direction economics took in the last few decades is behavioral economy [2]. This approach was established by the Nobel laureate Richard Thaler [3]. 
@@ -191,7 +153,7 @@ In plain English, behavioral economics examines the differences between what peo
 <p>
 While this direction seems promising and indeed yields a few revolutionary results, it is not without flaws. 
 For example, a detailed review of papers in behavioral economy from 2018 shows almost no mathematical models to explain economical processes or phenomena [4]. 
-The field mostly leans on social experiments and phycological theories. These have received a lot of criticism over the years due to the inability of the scientific community to reproduce results.
+The field mostly leans on social experiments and psychological theories. These have received a lot of criticism over the years due to the inability of the scientific community to reproduce results.
 This means behavioral economics gives interesting and useful information but does not provide a comprehensive understanding of economic processes.
 Therefore, it limits our ability to generalize known outcomes to new population groups and unfamiliar situations. 
 </p>
@@ -214,7 +176,7 @@ Several attempts from the last years include genetic programming [6], Reinforcem
 All these methods deal with a more abstract requirement of a realistic economic setup. 
 There is a need for solving a highly non-stationary, sequential decision-making problem where all the agents are learning and adapting all the time. 
 Moreover, different agents in the system have different goals. For example, consumers would like to gain as much as they can from their money while a government would like to obtain more taxes.
-This additinal layer makes these systems even more complex.
+This additional layer makes these systems even more complex.
 </p>
 <p>
 To conclude, recent studies suggest an exciting research agenda: using AI to enable a new approach to economic design. 
@@ -224,242 +186,192 @@ In particular, AI-driven simulations enable economic policies to be tested in mo
 However, before you all run to pop up a bottle of champagne, the known results are the first step and are not ready to be implemented as a real-world policy.
 Future research should scale up AI-driven simulations and calibrate them to real-world data. Specifically, the author of this blog post interesting in using this approach in a <a href="/blog/blog-post-22.html">black market context</a>.
 </p>
- 
-<h3>References</h3>
+<h2 class="hl hl-3">References</h2>
 <ol style="margin-left: 20px; line-height: 1.5 !important; margin-bottom: 1.7rem; font-size: 1.1rem !important; font-weight: 400; color: #212529;">
-	<li><a href="https://www.whitehouse.gov/about-the-white-house/presidents/harry-s-truman/">The White House Offical Website</a></li>
-	<li> Pesendorfer, W. Behavioral Economics Comes of Age: A Review Essay on Advances in Behavioral Economics. Journal of Economic Literature. 2020; 44:3, 712-721.</li>
-	<li> Thaler, R. Toward a positive theory of consumer choice. Journal of economic behavior and organization. 1980; 1:1, 39-60.</li>
-	<li> Huang, Z., Gao, F. Literature Review of the Causes of the Vulnerability of Poverty in Traditional Economics and Behavioral Economics. 2020 International Symposium on Frontiers of Economics and Management Science. 2020.</li>
-	<li> Yec, C-H., Chen, S-H. On the Coordination and Adaptability of the Large Economy: An Application of Genetic Programming to the Cobweb Model. IFAC Proceedings Volumes. 1996; 29:1, 5659-5664. </li>
-	<li> Bhardwaj, R., Nambiar, A. R., Dutta, D. A Study of Machine Learning in Healthcare. 2017 IEEE 41st Annual Computer Software and Applications Conference. 2017; 236-241. </li>
-	<li> Prusinkiewicz, P., Runions, A. Computational models of plant development and form. New Phytologist, 2012; 193:1, 549-569. </li>
-	<li> Sotomayor, M., Schulten, K. Single-Molecule Experiments in Vitro and in Silico. Science. 2007; 316:5828, 1144-1148. </li>
-	<li> Lee, I., Kim, Y. O., Park, S-C., Chun, J. OrthoANI: An improved algorithm and software for calculating average nucleotide identity. International Journal of Systematic and Evolutionary Microbiology. 2016; 66:2.</li>
-	<li> Ceze, L., Nivala, J., Strauss, K. Molecular digital data storage using DNA. Nature Reviews Genetics. 2019; 20, 456-466. </li>
-	<li> Haupt, S. E., Cowie, J., Linden, S., McCandiess, T., Kosovic, B., Alessandrini, S. Machine Learning for Applied Weather Prediction.  2018 IEEE 14th International Conference on e-Science. 2018. </li>
-	<li> Mosavi, A., Faghan, Y., Ghamisi, P., Duan, P., Ardabili, S. F., Salwana, E., Band, S. S. Comprehensive Review of Deep Reinforcement Learning Methods and Applications in Economics. Mathematics. 2020; 8:10, 1640 </li>
-	<li> Zheng, S., Trott, A., Srinivada, S., Parkes, D. C., Socher, R. The AI Economist: Optimal Economic Policy Design via Two-level Deep Reinforcement Learning. arXiv. 2021.</li>
+<li><a href="https://www.whitehouse.gov/about-the-white-house/presidents/harry-s-truman/">The White House Official Website</a></li>
+<li> Pesendorfer, W. Behavioral Economics Comes of Age: A Review Essay on Advances in Behavioral Economics. Journal of Economic Literature. 2020; 44:3, 712-721.</li>
+<li> Thaler, R. Toward a positive theory of consumer choice. Journal of economic behavior and organization. 1980; 1:1, 39-60.</li>
+<li> Huang, Z., Gao, F. Literature Review of the Causes of the Vulnerability of Poverty in Traditional Economics and Behavioral Economics. 2020 International Symposium on Frontiers of Economics and Management Science. 2020.</li>
+<li> Yec, C-H., Chen, S-H. On the Coordination and Adaptability of the Large Economy: An Application of Genetic Programming to the Cobweb Model. IFAC Proceedings Volumes. 1996; 29:1, 5659-5664. </li>
+<li> Bhardwaj, R., Nambiar, A. R., Dutta, D. A Study of Machine Learning in Healthcare. 2017 IEEE 41st Annual Computer Software and Applications Conference. 2017; 236-241. </li>
+<li> Prusinkiewicz, P., Runions, A. Computational models of plant development and form. New Phytologist, 2012; 193:1, 549-569. </li>
+<li> Sotomayor, M., Schulten, K. Single-Molecule Experiments in Vitro and in Silico. Science. 2007; 316:5828, 1144-1148. </li>
+<li> Lee, I., Kim, Y. O., Park, S-C., Chun, J. OrthoANI: An improved algorithm and software for calculating average nucleotide identity. International Journal of Systematic and Evolutionary Microbiology. 2016; 66:2.</li>
+<li> Ceze, L., Nivala, J., Strauss, K. Molecular digital data storage using DNA. Nature Reviews Genetics. 2019; 20, 456-466. </li>
+<li> Haupt, S. E., Cowie, J., Linden, S., McCandless, T., Kosovic, B., Alessandrini, S. Machine Learning for Applied Weather Prediction.  2018 IEEE 14th International Conference on e-Science. 2018. </li>
+<li> Mosavi, A., Faghan, Y., Ghamisi, P., Duan, P., Ardabili, S. F., Salwana, E., Band, S. S. Comprehensive Review of Deep Reinforcement Learning Methods and Applications in Economics. Mathematics. 2020; 8:10, 1640 </li>
+<li> Zheng, S., Trott, A., Srinivasa, S., Parkes, D. C., Socher, R. The AI Economist: Optimal Economic Policy Design via Two-level Deep Reinforcement Learning. arXiv. 2021.</li>
 </ol>
-				</div>
-			</div>
-		</div>
-		<div class="blog-post-next-blogs-background" id="next_read_all">
-			<div class="blog-post-title-container">
-				<div class="blog-post-next-blogs-section">
-					<div id="next_blogs_title" class="continue_reading">
-						<h3>Continue Reading</h3>
-					</div>
-				</div>
-				<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
-					<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Meta Reinforcement Learning - What Are You?</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">16/7/2021 &#9679; 3 minutes to read </div>
-		<h5>Meta Reinforcement Learning sounds cool, isn&#x27;t it? Many ignore this subject due to the complicated mathematics involved in any paper or blog post that...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-21.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+</p>
+</article>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Go Ahead and Ask for a Nickle on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully </h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">1/9/2023 &#9679; 5 minutes to read </div>
-		<h5>Academic collaboration is pivotal for groundbreaking research but comes with unspoken complexities. Negotiating credit, resource distribution, and dyn...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-32.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Black Market Size Estimation Methods Are Stuck In The 90s</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">1/8/2021 &#9679; 6 minutes to read </div>
-		<h5>The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other a...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-22.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>3 Things I learned about Conflicts in Academia</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">26/2/2023 &#9679; 3 minutes to read </div>
-		<h5>In this blog-post, I present from a personal point of view an analysis of common sources of conflicts in academic settings and practical strategies fo...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-29.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				</div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-23.html">Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-08-21">21/8/2021</time> ● 4 minutes to read</div>
+<div class="next-post-summary">The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics" class="download-btn" href="/blog/blog-post-23.html">Read More</a>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script src="/js/prism.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-22.html">Black Market Size Estimation Methods Are Stuck In The 90s</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-08-01">1/8/2021</time> ● 6 minutes to read</div>
+<div class="next-post-summary">The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Black Market Size Estimation Methods Are Stuck In The 90s" class="download-btn" href="/blog/blog-post-22.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-53.html">The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-04-08">8/4/2026</time> ● 6 minutes to read</div>
+<div class="next-post-summary">Can we still trust the transparency of AI? New research shows that two AI agents can hold a secret conversation inside a transcript that looks…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs" class="download-btn" href="/blog/blog-post-53.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-35.html">The Biology of Music - Are these fields that different from the AI perspective?</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-07-18">18/7/2024</time> ● 5 minutes to read</div>
+<div class="next-post-summary">This article explores the surprising connection between music and biology, revealed through the lens of AI. Discover how AI unlocks the mathematical…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Biology of Music - Are these fields that different from the AI perspective?" class="download-btn" href="/blog/blog-post-35.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
 
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

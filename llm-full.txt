@@ -5,6 +5,6 @@
 - [Academic Insights Blog](https://teddylazebnik.com/blog.html): Explore insightful blog posts on academia, AI, and research.
 - [Teddy Lazebnik Profile](https://teddylazebnik.com/about.html): Teddy Lazebnik: Mathematician and AI expert with diverse projects.
 - [Teddy Lazebnik's Academic Publications](https://teddylazebnik.com/publications.html): Explore Teddy Lazebnik's diverse academic publications on machine learning, epidemiology, and more.
-- [The Lab Team](https://teddylazebnik.com/lab.html): Explore the lab's current and alumni researchers' profiles.
+- [The Lab Team](https://acml.teddylazebnik.com/team.html): Explore the lab's current and alumni researchers' profiles.
 - [Research Projects Overview](https://teddylazebnik.com/research.html): Explore innovative research projects in AI, medicine, and economics.
-- [Teddy Lazebnik's Blog](https://teddylazebnik.com/blog-post.html): Explore insights and stories from Teddy Lazebnik's blog.
+- [Teddy Lazebnik's Blog RSS feed](https://teddylazebnik.com/blog/feed.xml): Every blog post with its title, date, and summary.

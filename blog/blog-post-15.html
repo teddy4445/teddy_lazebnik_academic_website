@@ -1,189 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>The graphs every AI developer must know and their python implementation | Teddy Lazebnik</title>
-	<meta content="If you an AI / Machine Learning / Data Science and doing a project, you probabliy should print one or more of these graphs to really understand what is going on..." name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog/blog-post-15.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="The graphs every AI developer must know and their python implementation | Teddy Lazebnik"/>
-	<meta property="og:description" content="If you an AI / Machine Learning / Data Science and doing a project, you probabliy should print one or more of these graphs to really understand what is going on..."/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog/blog-post-15.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<link href="/css/prism.css" rel="stylesheet">
-	<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-	<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-	<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>The graphs every AI developer must know and their python implementation | Teddy Lazebnik</title>
+<meta content="If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on..." name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-15.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="The graphs every AI developer must know and their python implementation" property="og:title"/>
+<meta content="If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on..." property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-15.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="The graphs every AI developer must know and their python implementation" property="og:image:alt"/>
+<meta content="2021-03-15" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="The graphs every AI developer must know and their python implementation" name="twitter:title"/>
+<meta content="If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on..." name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+<link href="/css/prism.css" rel="stylesheet"/>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "The graphs every AI developer must know and their python implementation",
-  "description": "If you an AI / Machine Learning / Data Science and doing a project, you probabliy should print one or more of these graphs to really understand what is going on...",
+  "description": "If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on...",
   "datePublished": "2021-03-15",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-15.html",
-  "url": "https://teddylazebnik.com/blog/blog-post-15.html"
+  "url": "https://teddylazebnik.com/blog/blog-post-15.html",
+  "image": "https://teddylazebnik.com/blog/images/og/default.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, academic blog"
 }
-	</script>
+</script>
 </head>
 <body class="line-numbers">
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="blog-post-title-background">
-			<div class="blog-post-title-container">
-				<div class="blog-post-title-section">
-					<div id="title" class="blog-post-title">
-						<h1>
-The graphs every AI developer must know and their python implementation
-</h1>
-						<div class="meta-blog-post-title">15/3/2021 &#9679; 7 minutes to read </div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="academic-papers-container" style="margin-top: 0px;">
-			<div class="academic-papers-header-section">
-				<div id="content" class="blog-post">
-					<p class="no-show-desktop">
-<b>Technical note: we apologize but the code segments of this blog post are avalible on desktop only.</b>
-</p>
+</header>
+<main class="content" id="main_section">
 
+<div class="blog-post-title-background">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>The graphs every AI developer must know and their python implementation</h1>
+<div class="meta-blog-post-title"><time datetime="2021-03-15">15/3/2021</time> ● 7 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p class="no-show-desktop">
+<b>Technical note: we apologize but the code segments of this blog post are available on desktop only.</b>
+</p>
 <p>
 The <a href="https://www.sciencedirect.com/science/article/pii/S0016328717300046">Artificial Intelligence (AI) revolution</a> is around the corner where in 2018 alone there are around <a href="https://www.statista.com/statistics/941054/number-of-ai-companies-worldwide-by-country/#:~:text=The%20statistic%20shows%20the%20number,the%20United%20States%20was%202%2C028.">4000 middle-large companies</a> focusing on AI and who knows how many more startups and academic projects.
 One of the main steps in a successful ML \ AI project is well communicating your results to others. It is well known that people prefer graphs and visuals rather than text and equations. Combining these two factors, you need a few graphs for your project. This raises the question - "what graph shall I use?". Here is a few advance graph that put your project in the best light. 
 </p>
-
 <p>
 First, we need to import a few libraries so it will be easy to work. One can avoid the <b>numpy</b> and <b>pandas</b> libraries but this will require to re-write a lot of ready, easy to use code so you probably do not need to do so without a really good reason.
 <pre class="language-python no-show-mobile">
@@ -196,15 +156,13 @@ import seaborn as sns # an extension of the matplotlib library that will save us
 </code>
 </pre>
 </p>
-
-<h3>Know your data</h3>
+<h2 class="hl hl-3">Know your data</h2>
 <p>
 Classification, if we ignore the fancy terms, methods, and mathematics is the idea to draw a line (usually not a straight one) between two or more groups in a given space (again, usually R^n). 
 A real-world classification task will usually have more than three input parameters (the highest number we can plot) so "seeing" the whole data is not something we can usually do.
 Hover, we can sample sub-spaces of the problem and start working from there. The following graph will help you understand the classification path you need.
 </p>
-
-<h4>Density Curves with Histogram</h4>
+<h3 class="hl hl-4">Density Curves with Histogram</h3>
 <p>
 This graph gives a two in one solution for parameter density. From the empirical, cold, accurate perspective - you have the classical histogram graph. 
 On the other hand, from the numerical, easy to work with a perspective you have the density curve fit. This is not too complex or advance graph and this is exactly why it opens our list.
@@ -237,10 +195,9 @@ plt.close()
 </pre>
 </p>
 <p style="text-align: center;">
-<img style="max-width: 450px; width: 100%;" width="429" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/23_DensityPlot_With_Histogram_Matplotlib-min-1024x796.png?ezimgfmt=rs:722x561/rscb3/ng:webp/ngcb3" alt="Density Curves with Histogram sample">
+<img decoding="async" alt="Density Curves with Histogram sample" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/23_DensityPlot_With_Histogram_Matplotlib-min-1024x796.png?ezimgfmt=rs:722x561/rscb3/ng:webp/ngcb3" style="max-width: 450px; width: 100%;" width="429"/>
 </p>
-
-<h4>Time Series Decomposition Plot</h4>
+<h3 class="hl hl-4">Time Series Decomposition Plot</h3>
 <p>
 The time series decomposition plot shows the breakdown of the time series into trend, seasonal and residual components. It uses <a href="https://en.wikipedia.org/wiki/Fourier_transform">Fourier transform</a> under the hood which can be fine-tuned later to obtain other signals.
 The pleasure of this plot is the small amount of code needed to obtain a decent decomposition. 
@@ -272,16 +229,14 @@ plt.close()
 </pre>
 </p>
 <p style="text-align: center;">
-<img style="max-width: 450px; width: 100%;" width="429" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/39_TimeSeries_Decomposition_Statmodels_Matplotlib-min.png?ezimgfmt=rs:722x669/rscb3/ng:webp/ngcb3" alt="Time Series Decomposition Plot Sample">
+<img loading="lazy" decoding="async" alt="Time Series Decomposition Plot Sample" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/39_TimeSeries_Decomposition_Statmodels_Matplotlib-min.png?ezimgfmt=rs:722x669/rscb3/ng:webp/ngcb3" style="max-width: 450px; width: 100%;" width="429"/>
 </p>
-
-<h3>Time series</h3>
+<h2 class="hl hl-3">Time series</h2>
 <p>
 Time goes by and generating a very important dimension to your data while doing so. People just love seeing how things change over time. 
 If you have time-series data, the following graphs just give your audience exactly what they are looking for...
 </p>
-
-<h4>Slope Chart</h4>
+<h3 class="hl hl-4">Slope Chart</h3>
 <p>
 The slope chart plot is useful to see how multiple processes change over two or more points in time. Usually, the sign gradient of these processes is useful information as well which is added to the graph via color indexing.
 This plot is best used for a relatively small amount of processes (up to 10) with up to 4 or 5 columns as too much information will shadow each other and make the plot unreadable.  
@@ -353,10 +308,9 @@ plt.close()
 </pre>
 </p>
 <p style="text-align: center;">
-<img style="max-width: 450px; width: 100%;" width="429" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/18_Slopechart_Matplotlib-min-1024x880.png?ezimgfmt=rs:722x620/rscb3/ng:webp/ngcb3" alt="Slope Chart Sample">
+<img loading="lazy" decoding="async" alt="Slope Chart Sample" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/18_Slopechart_Matplotlib-min-1024x880.png?ezimgfmt=rs:722x620/rscb3/ng:webp/ngcb3" style="max-width: 450px; width: 100%;" width="429"/>
 </p>
-
-<h4>Autocorrelation Plots</h4>
+<h3 class="hl hl-4">Autocorrelation Plots</h3>
 <p>
 The Autocorrelation plot shows the correlation of the time series with its own lags. 
 Each vertical line represents the correlation between the series and its lag starting from lag 0. 
@@ -390,17 +344,15 @@ plt.close()
 </pre>
 </p>
 <p style="text-align: center;">
-<img style="max-width: 450px; width: 100%;" width="429" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/37_ACF_PACF_Plot_Matplotlib_Statmodels-min-1024x384.png?ezimgfmt=rs:722x271/rscb3/ng:webp/ngcb3" alt="Autocorrelation Plot Sample">
+<img loading="lazy" decoding="async" alt="Autocorrelation Plot Sample" height="340" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/37_ACF_PACF_Plot_Matplotlib_Statmodels-min-1024x384.png?ezimgfmt=rs:722x271/rscb3/ng:webp/ngcb3" style="max-width: 450px; width: 100%;" width="429"/>
 </p>
-
-<h3>Model performance with noisy data</h3>
+<h2 class="hl hl-3">Model performance with noisy data</h2>
 <p>
 The world is messy, and your data is messy as well. But, there is no need to be ashamed of this - on the opposite, give it the place it deserves and plot it!
 A lot of reports, papers and etc. show only the average (mean) result of research. Do not get me wrong, the average result holds meaningful information but as my Ph.D. advisor once said as a paraphrase on the common phrase <i>"god is in the standard deviation"</i>.
 Therefore, here are a few graphs showing both the average result and the error around it.
 </p>
-
-<h4>Scatter plot with linear regression line of best fit</h4>
+<h3 class="hl hl-4">Scatter plot with linear regression line of best fit</h3>
 <p>
 A scatter plot is a standard nowadays as it provides a raw view of the data, allowing the viewer to get a clear picture of what is going on. 
 When you add a linear regression you provide the first attempt a person needs to run on data (who do not like linear stuff). 
@@ -434,199 +386,198 @@ plt.close()
 </pre>
 </p>
 <p style="text-align: center;">
-<img style="max-width: 450px; width: 100%;" width="600" height="440" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/3_1_Scatterplot_with_linesofbestfit_Seaborn-min-1024x612.png?ezimgfmt=rs:722x431/rscb3/ng:webp/ngcb3" alt="Scatter plot with linear regression line of best fit Sample">
+<img loading="lazy" decoding="async" alt="Scatter plot with linear regression line of best fit Sample" height="440" src="https://www.machinelearningplus.com/wp-content/uploads/2018/11/3_1_Scatterplot_with_linesofbestfit_Seaborn-min-1024x612.png?ezimgfmt=rs:722x431/rscb3/ng:webp/ngcb3" style="max-width: 450px; width: 100%;" width="600"/>
 </p>
-
 <p>
-This discussion is heavily based on the <b>Mathplotlib</b> library as it really common and operates as the base of other more advanced libraries. 
-Understanding Mathplotlib and being able to manipulate the graphs in this level easily transform to the same skill on "higher" level libraries. 
+This discussion is heavily based on the <b>Matplotlib</b> library as it really common and operates as the base of other more advanced libraries. 
+Understanding Matplotlib and being able to manipulate the graphs in this level easily transform to the same skill on "higher" level libraries. 
 Hover, we could not end this discussion without several honorable mentions one needs to check to reduce development time:
 </p>
 <ul style="margin-left: 20px; line-height: 1.5 !important; margin-bottom: 1.7rem; font-size: 1.1rem !important; font-weight: 400; color: #212529;">
-	<li><a href="https://seaborn.pydata.org/">Seaborn</a> - a Python data visualization library based on Matplotlib. It provides a higher-level wrapper on the library which makes it easier to use.</li>
-	<li><a href="https://plotly.com/python/">Plotly</a> - graphing library makes it easy to create interactive, publication-quality graphs.</li>
-	<li><a href="https://bokeh.org/">Bokeh</a> - a flexible interactive visualization library that targets web browsers for representation.</li>
-	<li><a href="https://altair-viz.github.io/">Altair</a> - a declarative statistical visualization library for Python based on vega-lite, which makes it ideal for plots that require a lot of statistical transformation.</li>
-	<li><a href="https://python-visualization.github.io/folium/">Folium</a> - makes it easy to visualize data on an interactive leaflet map. The library has a number of built-in tilesets from <a href="https://www.openstreetmap.org/">OpenStreetMap</a>, <a href="https://www.mapbox.com/">Mapbox</a> (that I personally like), and <a href="http://maps.stamen.com/">Stamen</a>.</li>
+<li><a href="https://seaborn.pydata.org/">Seaborn</a> - a Python data visualization library based on Matplotlib. It provides a higher-level wrapper on the library which makes it easier to use.</li>
+<li><a href="https://plotly.com/python/">Plotly</a> - graphing library makes it easy to create interactive, publication-quality graphs.</li>
+<li><a href="https://bokeh.org/">Bokeh</a> - a flexible interactive visualization library that targets web browsers for representation.</li>
+<li><a href="https://altair-viz.github.io/">Altair</a> - a declarative statistical visualization library for Python based on vega-lite, which makes it ideal for plots that require a lot of statistical transformation.</li>
+<li><a href="https://python-visualization.github.io/folium/">Folium</a> - makes it easy to visualize data on an interactive leaflet map. The library has a number of built-in tilesets from <a href="https://www.openstreetmap.org/">OpenStreetMap</a>, <a href="https://www.mapbox.com/">Mapbox</a> (that I personally like), and <a href="http://maps.stamen.com/">Stamen</a>.</li>
 </ul>
-
 <p>
 Congratulations! you are now the master of AI plots. You just need to do all the other parts of a successful AI project and plot your way to victory. 
 Communicating your results (even if they not as good as you hoped) in the right way is a critical part of developing new technology and products. 
 By the way, if you would like some help with the plotting for your AI, or any other part in this manner, feel free to <a href="/about.html">contact me</a>.
 </p>
-
 <p>
 <small>* All images in this blog post have been taken from: www.machinelearningplus.com</small>
 <p>
-				</div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
+</p></p>
+</article>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script src="/js/prism.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
+</div>
+</div>
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-28.html">Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2022-04-01">1/4/2022</time> ● 8 minutes to read</div>
+<div class="next-post-summary">Allocating a parametric distribution to features in tabular data is a well-known problem for all data analysis as this provides a wide range of…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm" class="download-btn" href="/blog/blog-post-28.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-19.html">[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-06-08">8/6/2021</time> ● 2 minutes to read</div>
+<div class="next-post-summary">Machine learning models are conquering new hilltops every day now and spreading into more fields of life such as medicine, military, life-supporting…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Short] A Step Towards Explainable AI - The Explainable Boosting Machine" class="download-btn" href="/blog/blog-post-19.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-41.html">[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-09-15">15/9/2024</time> ● 9 minutes to read</div>
+<div class="next-post-summary">In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras" class="download-btn" href="/blog/blog-post-41.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-18.html">[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-05-13">13/5/2021</time> ● 2 minutes to read</div>
+<div class="next-post-summary">4 Auto-ML Libraries to Automate the Machine Learning Pipeline...</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python" class="download-btn" href="/blog/blog-post-18.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
-
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
+<script defer="" src="/js/prism.js"></script>
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

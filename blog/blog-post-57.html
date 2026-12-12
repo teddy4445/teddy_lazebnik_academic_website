@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>Peer Review Under an AI Flood: A Queueing View | Teddy Lazebnik</title>
+<meta content="Journal submissions jumped 33% this year. A simple queueing model shows why that makes reviews far slower, and where AI can help or hurt peer review." name="description"/>
+<meta content="lazebnik, teddy lazebnik, peer review, queueing theory, AI in academia, scientific publishing, AI-generated reviews, capacity cliff" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-57.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="Peer Review Under an AI Flood: A Queueing View" property="og:title"/>
+<meta content="Journal submissions jumped 33% this year. A simple queueing model shows why that makes reviews far slower, and where AI can help or hurt peer review." property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-57.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/post-57.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Peer Review Under an AI Flood: A Queueing View" property="og:image:alt"/>
+<meta content="2026-12-20" property="article:published_time"/>
+<meta content="2026-12-20" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Peer Review Under an AI Flood: A Queueing View" name="twitter:title"/>
+<meta content="Journal submissions jumped 33% this year. A simple queueing model shows why that makes reviews far slower, and where AI can help or hurt peer review." name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/post-57.jpg" name="twitter:image"/>
+<script>
+MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+</script>
+<script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Peer Review Under an AI Flood: A Queueing View",
+  "description": "Journal submissions jumped 33% this year. A simple queueing model shows why that makes reviews far slower, and where AI can help or hurt peer review.",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "author": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-57.html",
+  "url": "https://teddylazebnik.com/blog/blog-post-57.html",
+  "image": "https://teddylazebnik.com/blog/images/og/post-57.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, peer review, queueing theory, AI in academia, scientific publishing, AI-generated reviews, capacity cliff"
+}
+</script>
+</head>
+<body>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<!-- start of mobile menu-->
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
+<!-- start of navigation bar-->
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
+</nav>
+<!-- end of navigation bar-->
+</header>
+<main class="content" id="main_section">
+<div class="academic-papers-container scheduled-notice" data-hide-at="2026-12-20T07:00:00+02:00">
+<div class="academic-papers-header-section">
+<h1>Coming soon</h1>
+<p>This post will be published on 20/12/2026.</p>
+<p><a href="/blog.html">Read the other posts on the blog</a></p>
+</div>
+</div>
+<div class="blog-post-title-background" data-publish-at="2026-12-20T07:00:00+02:00" hidden="">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>Peer Review Under an AI Flood: A Queueing View</h1>
+<div class="meta-blog-post-title"><time datetime="2026-12-20">20/12/2026</time> ● 8 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;" data-publish-at="2026-12-20T07:00:00+02:00" hidden="">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p>Anyone who reviews papers has felt it over the past two years: more invitations, shorter deadlines, more manuscripts that look polished but say surprisingly little, and more editors writing apologetic emails because they could not find a second reviewer. The usual diagnosis is that "peer review is in crisis". I want to argue that the crisis has a precise mathematical shape, and that the shape tells us where AI can help and where it can only make things worse.</p>
+<p>The shape is a queue. And queues have a property that our intuition handles very badly: near full capacity, small increases in load cause enormous increases in waiting time.</p>
+<h2>The Numbers Behind the Feeling</h2>
+<p>Here is what the data from 2026 say.</p>
+<p><b>Submissions are surging.</b> Journals on the ScholarOne Manuscripts platform received 33% more submissions in the first quarter of 2026 than in the same quarter of 2025, roughly double the growth rate of the year before. The smallest, least selective journals grew fastest: those that received fewer than 15 submissions per quarter in 2025 saw an 81% increase.</p>
+<p><b>Reviewers are not keeping up.</b> Platform data reported alongside Silverchair's 2026 Future of Peer Review Report show the reviewer pool growing by 54% between 2018 and 2026, while the number of review invitations more than doubled and the share of invitations accepted fell from 43% to 22%. The work is also very unevenly spread: studies of reviewer workload repeatedly find that about a fifth of researchers do most of the reviewing.</p>
+<p><b>AI is on both sides of the desk.</b> When the detection company Pangram scanned all 75,800 reviews submitted to ICLR 2026, it classified 21% of them as fully AI-generated and found signs of AI use in more than half. Detector numbers should be read with caution, since current tools can misclassify human-written reviews that were lightly edited with AI. But even with generous error bars, the direction is clear.</p>
+<p>So we have growing arrival rates, a slowly growing and increasingly reluctant workforce, and a new tool that can produce both papers and reviews at almost zero marginal cost. Let us model it.</p>
+<h2>Peer Review as a Queue</h2>
+<p>Take the simplest model. Manuscripts arrive at a journal at an average rate $\lambda$ per month. The journal's reviewing capacity, given its pool of willing reviewers and the time each one can give, lets it complete reviews at an average rate $\mu$ per month. The ratio $\rho = \lambda / \mu$ is the <b>utilization</b>: how close the system runs to its capacity.</p>
+<p>For the classic single-server queue with random arrivals and random service times (the M/M/1 queue), the expected time a manuscript spends in the system is</p>
+<p style="text-align: center;">$W = \dfrac{1}{\mu - \lambda} = \dfrac{1}{\mu} \cdot \dfrac{1}{1 - \rho}$</p>
+<p>The first factor, $1/\mu$, is how long a review would take if your manuscript were the only one in the system. The second factor, $1/(1-\rho)$, is the <b>congestion multiplier</b>, and it is the whole story. At 50% utilization, papers take twice as long as the bare review time. At 80%, five times as long. At 90%, ten times. At 95%, twenty times. As $\rho$ approaches 1, the waiting time explodes. A recent paper in <i>Management Science</i> calls this the capacity cliff.</p>
+<p style="text-align: center;">
+<img decoding="async" alt="Plot of the congestion multiplier 1/(1-rho) against utilization rho, showing a 33 percent increase in submissions moving a journal from 70 percent to 93 percent utilization" src="/blog/images/blog_57_capacity_cliff.webp" style="min-width: 300px; text-align: center;" width="100%"/>
+</p>
+<p style="text-align: center;"><i>Figure 1. The capacity cliff. A journal running at 70% utilization that receives 33% more submissions, with no extra reviewing capacity, moves to about 93% utilization, and its expected time to decision grows by a factor of about four.</i></p>
+<p>Now plug in this year's numbers. Imagine a journal that was running at a comfortable-looking 70% utilization. Its congestion multiplier was about 3.3. Submissions rise by 33%, and its reviewing capacity stays the same. Utilization becomes $0.7 \times 1.33 \approx 0.93$ and the multiplier becomes about 14. <b>A one-third increase in submissions produces roughly a fourfold increase in time to decision.</b> If submissions had grown by 43% or more, utilization would pass 100% and the queue would, in theory, grow without bound.</p>
+<p>In practice, queues never grow without bound. Something gives way first. Editors desk-reject more aggressively, accept the first reviewer who says yes rather than the best one, and settle for one review instead of three. In other words, <b>an overloaded review system does not just get slower. It sheds load by lowering quality.</b></p>
+<h2>The Feedback Loop That Makes It Worse</h2>
+<p>Carl Bergstrom and Kevin Gross described the dangerous part in <i>PLOS Biology</i> earlier this year. When reviewing gets less accurate, publication outcomes get noisier. When outcomes get noisier, authors have less reason to screen their own work before submitting, because a weak paper might get lucky. That means more submissions, which overload the reviewer pool even more, which makes reviewing less accurate still.</p>
+<p>In queueing terms, the arrival rate is not fixed. It depends on the quality of the service. That is what turns a capacity problem into a spiral. And generative AI makes it very cheap to submit a paper and try your luck, so the loop now runs faster.</p>
+<h2>Three Levers, in Queueing Terms</h2>
+<p>The queue view gives a clean way to sort proposed fixes. Every intervention works through one of three quantities.</p>
+<p><b>Lever 1: Reduce the arrival rate $\lambda$.</b> Not by discouraging science, but by filtering out what should never reach a reviewer: out-of-scope manuscripts, papers that fail basic reporting standards, duplicated or fabricated content. Screening of this kind is where AI is genuinely strong, because the criteria are explicit and checkable. It also helps to give authors fast, honest feedback before formal review, so that weak papers are improved or withdrawn instead of resubmitted elsewhere unchanged.</p>
+<p><b>Lever 2: Increase the service rate $\mu$.</b> Make each hour of reviewer time go further. An AI assistant that checks whether the statistics are consistent, whether the references exist and say what they are cited for, whether the code runs, and whether the figures match the tables saves exactly the tedious work that reviewers skip when they are tired. The <i>Management Science</i> authors propose a journal-specific AI reviewer as a first-line check, with clear limits: its output is never final, it never recommends accept or reject, and humans keep responsibility for judgments of novelty and importance. Springer Nature and Google DeepMind announced in October a partnership to develop an AI peer-review assistant along similar lines, with human experts kept at the centre.</p>
+<p><b>Lever 3: Reduce the variance of service times.</b> This one is less obvious. For a general queue with random arrivals (the M/G/1 queue), the Pollaczek–Khinchine formula gives the expected waiting time before service begins as</p>
+<p style="text-align: center;">$W_q = \dfrac{\rho}{1-\rho} \cdot \dfrac{1 + C_s^2}{2} \cdot \mathbb{E}[S]$</p>
+<p>where $\mathbb{E}[S]$ is the mean review time and $C_s$ is the coefficient of variation of review times. The waiting time grows with the <i>variability</i> of reviews, not only their average length. Every manuscript stuck for months because one reviewer disappeared delays everyone behind it. Clear deadlines, automatic reminders, and quickly replacing reviewers who go silent reduce $C_s$, and that shortens the queue even if nobody works faster.</p>
+<h2>Where AI Makes It Worse</h2>
+<p>The same model also shows where AI hurts.</p>
+<p><b>Fully AI-written reviews add noise, not capacity.</b> A review written by a language model with little human input looks complete and arrives on time, so the queue moves. But if it does not carry the reviewer's own judgment, the decision is less accurate. That accuracy loss feeds directly into the Bergstrom–Gross loop. In Pangram's ICLR analysis, fully AI-generated reviews also gave higher scores on average than fully human ones. Inflated, low-information reviews are exactly what makes it worth trying your luck with a weak submission.</p>
+<p><b>AI-written submissions raise $\lambda$.</b> Every manuscript that costs an author an hour to produce and a reviewer ten hours to evaluate is a transfer of labor from authors to reviewers. The fastest-growing submission streams are hitting the journals least able to screen them.</p>
+<p><b>Detection is not a solution.</b> Detectors are imperfect, can misfire on honest authors who used AI to polish their English, and invite an arms race. Disclosure policies, audits, and real consequences for misuse work better than trying to catch every case.</p>
+<h2>What I Would Do as an Editor</h2>
+<p>Putting it together, here is the policy package the model suggests.</p>
+<p><b>1. Automate the checks, not the judgment.</b> Use AI to verify what can be verified: reporting standards, statistics, references, code, data availability. Give that report to authors and reviewers. Keep decisions human.</p>
+<p><b>2. Make submitting cost something real.</b> Not money, which hurts researchers with little funding, but reciprocity: authors who submit should also review. A simple rule such as "one submission, three reviews owed" ties the arrival rate to the service rate and spreads the work more fairly.</p>
+<p><b>3. Manage variance actively.</b> Short, firm deadlines, quick replacement of unresponsive reviewers, and publishing the journal's actual turnaround statistics so authors can choose venues with open eyes.</p>
+<p><b>4. Treat reviewing as real work.</b> Count it in hiring and promotion, publish signed reviews where communities accept it, and give early-career researchers credit for careful reviewing. If reviewing stays invisible, the share of the community willing to do it will keep shrinking.</p>
+<p><b>5. Experiment properly.</b> Journals are running AI pilots right now. They should be randomized, with holdout groups and outcome metrics beyond speed: decision accuracy, citation outcomes, author satisfaction, and how much the AI anchors the human reviewers.</p>
+<h2>The Bigger Picture</h2>
+<p>Last week I wrote about <a href="/blog/blog-post-56.html">a proof of the Riemann Hypothesis that has been checked by machines but not yet understood by any human</a>. Peer review is about to face the same split. Checking correctness, consistency, and compliance is becoming a machine task. What remains distinctly human is judging what matters: whether a question is worth asking, whether a result changes what we believe, and whether an argument actually explains something.</p>
+<p>A review system designed around that split could be faster <i>and</i> more accurate than the one we have now. A system that simply lets machines write papers and machines review them will run at full speed straight off the capacity cliff. The queueing math does not care which one we choose, but it does tell us, quite precisely, what happens if we choose badly.</p>
+<h2>References</h2>
+<p>
+Bhargava, H. K., Bana, S. H., Zhang, Z., et al. (2026). <a href="https://doi.org/10.1287/mnsc.2026.00184">Fighting Fire with Fire: Infusing Artificial Intelligence into Peer Review to Sustain Quality Scholarship</a>. <i>Management Science</i>.<br/>
+Bergstrom, C. T., &amp; Gross, K. (2026). <a href="https://arxiv.org/abs/2507.10734">Screening, sorting, and the feedback cycles that imperil peer review</a>. <i>PLOS Biology</i>, 24(2), e3003650.<br/>
+Silverchair. (2026). <a href="https://www.silverchair.com/news/the-numbers-behind-the-noise/">2026 Future of Peer Review Report</a>.<br/>
+The Scholarly Kitchen. (2026). <a href="https://scholarlykitchen.sspnet.org/2026/05/13/guest-post-is-growth-always-good-news-2026-article-submission-surges/">Guest Post: Is Growth Always Good News? 2026 Article Submission Surges</a>.<br/>
+Pangram Labs. (2025). <a href="https://pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated">Pangram Predicts 21% of ICLR Reviews are AI-Generated</a>.<br/>
+Times Higher Education. (2026). <a href="https://timeshighereducation.com/news/google-deepmind-and-springer-nature-create-ai-peer-review-tool">Google DeepMind and Springer Nature to create AI peer review tool</a>. 26 October 2026.<br/>
+Kleinrock, L. (1975). <i>Queueing Systems, Volume 1: Theory</i>. Wiley.<br/>
+Lazebnik, T. (2026). <a href="/blog/blog-post-56.html">A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck</a>.
+</p>
+</article>
+</div>
+</div>
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all" data-publish-at="2026-12-20T07:00:00+02:00" hidden="">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
+</div>
+</div>
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-42.html">Introducing - Tracademic!</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-09-27">27/9/2024</time> ● 2 minutes to read</div>
+<div class="next-post-summary">Navigating academic submissions can feel like a maze. Researchers juggle multiple deadlines, revisions, and journals, often losing track in the…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Introducing - Tracademic!" class="download-btn" href="/blog/blog-post-42.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-55.html">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-08-14">14/8/2026</time> ● 10 minutes to read</div>
+<div class="next-post-summary">As AI becomes capable of generating increasingly sophisticated mathematics, discovery may no longer be the limiting factor—verification may be. This…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery" class="download-btn" href="/blog/blog-post-55.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-48.html">When a Diploma Stops Being a Ticket In</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2025-12-01">1/12/2025</time> ● 7 minutes to read</div>
+<div class="next-post-summary">This post dives into why a bachelor’s is no longer a guaranteed ticket in, how AI is quietly killing (and creating) opportunities, and what young…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: When a Diploma Stops Being a Ticket In" class="download-btn" href="/blog/blog-post-48.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-54.html">Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-07-27">27/7/2026</time> ● 8 minutes to read</div>
+<div class="next-post-summary">Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? This post explores…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities" class="download-btn" href="/blog/blog-post-54.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
+  }
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
+
+<script>
+(function () {
+  var background = document.getElementById("mobile-menu-bg");
+  var menu = document.getElementById("mobile-menu");
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
+  }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
+})();
+</script>
+</body>
+</html>

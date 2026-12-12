@@ -1,190 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia | Teddy Lazebnik</title>
-	<meta content="In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer&#x27;s block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge." name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog/blog-post-34.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia | Teddy Lazebnik"/>
-	<meta property="og:description" content="In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer&#x27;s block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge."/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog/blog-post-34.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<link href="/css/prism.css" rel="stylesheet">
-	<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-	<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-	<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia | Teddy Lazebnik</title>
+<meta content="In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer&#x27;s block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge." name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-34.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia" property="og:title"/>
+<meta content="In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature…" property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-34.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia" property="og:image:alt"/>
+<meta content="2024-03-03" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia" name="twitter:title"/>
+<meta content="In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia",
   "description": "In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer's block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge.",
   "datePublished": "2024-03-03",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-34.html",
-  "url": "https://teddylazebnik.com/blog/blog-post-34.html"
+  "url": "https://teddylazebnik.com/blog/blog-post-34.html",
+  "image": "https://teddylazebnik.com/blog/images/og/default.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, academic blog"
 }
-	</script>
+</script>
 </head>
-<body class="line-numbers">
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<body>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="blog-post-title-background">
-			<div class="blog-post-title-container">
-				<div class="blog-post-title-section">
-					<div id="title" class="blog-post-title">
-						<h1>
-The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia
-</h1>
-						<div class="meta-blog-post-title">3/3/2024 &#9679; 4 minutes to read </div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="academic-papers-container" style="margin-top: 0px;">
-			<div class="academic-papers-header-section">
-				<div id="content" class="blog-post">
-					<p>
+</header>
+<main class="content" id="main_section">
+
+<div class="blog-post-title-background">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia</h1>
+<div class="meta-blog-post-title"><time datetime="2024-03-03">3/3/2024</time> ● 4 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p>
 	Academia - where knowledge reigns supreme and innovation is the name of the game, a new player has emerged onto the scene, poised to shake things up in ways we could have never imagined. 
 	Enter Large Language Models (LLMs) – the intellectual powerhouses that are revolutionizing the way we think, write, and collaborate in scholarly pursuits. 
 	As we embark on this exciting journey into the future of academia, let's delve into the three main arenas where LLMs are set to make their mark.
-	I am writting this blog post as somewhat a time capsule which I hope to revisit in several years to see if my predictions were correct and to which extent.
+	I am writing this blog post as somewhat a time capsule which I hope to revisit in several years to see if my predictions were correct and to which extent.
 	LLMs, as powerful as they are in March of 2024, have not yet fulfilled the promise the leading technological giant companies are trying to convince us with.
 	Please do not get me wrong here, I am a chatGPT fan like the next guy. That said, I am not yet afraid for my profession. 
-	Anyway, three acadmic processes LLMs going to change - here we go...
+	Anyway, three academic processes LLMs going to change - here we go...
 </p>
-<h3>The Writing Desk: From Blank Pages to Boundless Creativit</h3>
+<h2 class="hl hl-3">The Writing Desk: From Blank Pages to Boundless Creativity</h2>
 <p>
 	Picture this: you're sitting at your desk, staring blankly at a blinking cursor, desperately searching for the perfect words to convey your groundbreaking research findings. Suddenly, a virtual assistant swoops in to save the day – armed with an arsenal of linguistic prowess and boundless creativity. LLMs are transforming the writing process in academia by offering unparalleled assistance in drafting manuscripts, crafting compelling arguments, and even injecting a dash of humor into scholarly prose. With LLMs by our side, writer's block becomes a thing of the past, and the possibilities for academic expression are truly limitless.
 </p>
@@ -194,247 +156,196 @@ The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform 
 <p>
 	Moreover, ethical considerations also arise concerning transparency and attribution when using LLMs in academic papers. Researchers should clearly disclose the extent of LLM assistance in the writing process and attribute contributions appropriately to maintain transparency and acknowledge the role of LLMs in research output.
 </p>
-<h3>The Library of Alexandria 2.0: Navigating the Sea of Knowledge</h3>
+<h2 class="hl hl-3">The Library of Alexandria 2.0: Navigating the Sea of Knowledge</h2>
 <p>
 	In the vast ocean of academic literature, finding the proverbial needle in the haystack can often feel like an insurmountable task. Thankfully, LLMs are here to serve as our navigational guides through the labyrinth of scholarly research. With their uncanny ability to sift through mountains of text, distill complex concepts into digestible summaries, and unearth hidden gems of knowledge, LLMs are revolutionizing the way we conduct literature reviews and synthesize information. Whether you're a seasoned researcher or a fledgling academic, LLMs are your trusted companions on the quest for intellectual enlightenment.
 </p>
 <p>
 	However, amid the promise of streamlined research processes and enhanced access to knowledge, concerns arise regarding the ethical implications and limitations of relying on LLMs. Foremost among these concerns is the risk of unintentional plagiarism, as LLMs may inadvertently generate text that closely resembles existing literature, leading to accusations of academic misconduct. Additionally, the potential for bias and misinformation looms large, as LLMs' outputs may reflect the biases inherent in their training data, perpetuating stereotypes or disseminating inaccurate information. Furthermore, the loss of authorial voice and authenticity poses a challenge, as excessive reliance on LLMs may dilute the unique perspectives and contributions of individual researchers, undermining the integrity of scholarly discourse. As researchers navigate the turbulent waters of academia with LLMs as their compass, they must remain vigilant in addressing these ethical and practical concerns to ensure the integrity and credibility of their scholarly endeavors.
 </p>
-<h3>The Ivory Tower Goes Global: Bridging Language Barriers and Cultivating Collaboration</h3>
+<h2 class="hl hl-3">The Ivory Tower Goes Global: Bridging Language Barriers and Cultivating Collaboration</h2>
 <p>
 	In the grand tapestry of academia, diversity is our greatest strength, and yet, language barriers often stand as formidable obstacles to cross-cultural collaboration. But fear not, for LLMs are the polyglot polyphemes bridging the chasm of language and culture with ease. With their unparalleled translation prowess and uncanny knack for capturing nuance, LLMs enable scholars from every corner of the globe to come together in a harmonious symphony of ideas and insights. So let us raise our virtual flags and celebrate the unity in diversity that LLMs bring to the global academic community.
 </p>
 <p>
 	Nevertheless, amidst the celebration of LLMs' transformative potential, concerns arise regarding their ethical implications and practical limitations. Chief among these concerns is the potential for linguistic inaccuracies and cultural misunderstandings, as LLMs may struggle to accurately translate idiomatic expressions or preserve the subtleties of language. Furthermore, questions regarding data privacy and security emerge, as LLMs require access to vast amounts of data to train their language models, raising concerns about the confidentiality and integrity of sensitive information. Additionally, the reliance on LLMs for translation may inadvertently perpetuate linguistic biases or reinforce existing power dynamics within academia, undermining efforts to promote inclusivity and diversity. As scholars navigate the global landscape of academia with LLMs as their linguistic companions, they must remain vigilant in addressing these ethical and practical considerations to ensure the integrity and effectiveness of cross-cultural collaboration.
-</p><br>
-
-<h3>Final thoughts</h3>
+</p><br/>
+<h2 class="hl hl-3">Final thoughts</h2>
 <p>
 	As LLM technology continues to advance, its role in academic collaborations is poised to expand, unlocking new possibilities for knowledge creation, dissemination, and impact on a global scale.
-	That said, it seems that while LLMs hold great potential, their use in academia is not strightforward at all.
+	That said, it seems that while LLMs hold great potential, their use in academia is not straightforward at all.
 	Hence, my two cents are that scholars are advised to approach their use with a balanced and critical mindset as it is essential to remember that LLMs are tools, not substitutes for scholarly expertise and judgment. 	
-	To be completly fair, I used three different AI tools while writting this blog post. Nonetheless, rest assured I do not let the machine (well, yet) to outvocie my own thoughts.
+	To be completely fair, I used three different AI tools while writing this blog post. Nonetheless, rest assured I do not let the machine (well, yet) drown out my own thoughts.
 </p>
-				</div>
-			</div>
-		</div>
-		<div class="blog-post-next-blogs-background" id="next_read_all">
-			<div class="blog-post-title-container">
-				<div class="blog-post-next-blogs-section">
-					<div id="next_blogs_title" class="continue_reading">
-						<h3>Continue Reading</h3>
-					</div>
-				</div>
-				<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
-					<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>A Step Towards Explainable AI - The Explainable Boosting Machine</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">8/6/2021 &#9679; 2 minutes to read </div>
-		<h5>Machine learning models are concering new hilltops everyday now and sprading into more fields of life such as medicine, miletary, life-supporting syst...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-19.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+</article>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>3 Things I learned about Conflicts in Academia</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">26/2/2023 &#9679; 3 minutes to read </div>
-		<h5>In this blog-post, I present from a personal point of view an analysis of common sources of conflicts in academic settings and practical strategies fo...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-29.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>5 AI Tools That Makes The Academics Life Easier</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">1/1/2024 &#9679; 4 minutes to read </div>
-		<h5>It is not a secret Artificial Intelligence (AI) revolutioning the wolrd for some time now. However, the release of chatGPT was a game changer, brining...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-33.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Fast Start Your ML Project Using Auto-ML Libraries in Python</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">13/5/2021 &#9679; 3 minutes to read </div>
-		<h5>4 Auto-ML Libraries to Automate Machine Learning Pipeline...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-18.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				</div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-33.html">5 AI Tools That Make Academic Life Easier</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-01-01">1/1/2024</time> ● 4 minutes to read</div>
+<div class="next-post-summary">It is not a secret that Artificial Intelligence (AI) has been revolutionizing the world for some time now. However, the release of ChatGPT was a game…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 5 AI Tools That Make Academic Life Easier" class="download-btn" href="/blog/blog-post-33.html">Read More</a>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script src="/js/prism.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-32.html">Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2023-09-01">1/9/2023</time> ● 5 minutes to read</div>
+<div class="next-post-summary">Academic collaboration is pivotal for groundbreaking research but comes with unspoken complexities. Negotiating credit, resource distribution, and…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully" class="download-btn" href="/blog/blog-post-32.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-43.html">A Guide For AI-Revolutionizing Academic Teaching</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-11-06">6/11/2024</time> ● 6 minutes to read</div>
+<div class="next-post-summary">Discover how to transform your teaching approach with AI tools, creating engaging and effective learning experiences in just a few easy steps.…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: A Guide For AI-Revolutionizing Academic Teaching" class="download-btn" href="/blog/blog-post-43.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-1.html">The History of NLP with the Hebrew Language</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2018-03-01">1/3/2018</time> ● 4 minutes to read</div>
+<div class="next-post-summary">In the post, I provide a quick review of the development of NLP technologies alongside the Hebrew language and the problems we have while using NLP…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The History of NLP with the Hebrew Language" class="download-btn" href="/blog/blog-post-1.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
 
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

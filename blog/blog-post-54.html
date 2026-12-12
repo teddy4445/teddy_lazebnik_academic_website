@@ -1,179 +1,149 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
 <title>Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities | Teddy Lazebnik</title>
-<meta content="Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? A practical introduction to power laws, Kleiber's law, fractal networks, lifetime heartbeats, and urban scaling." name="description"/>
+<meta content="Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? A practical introduction to power laws, Kleiber&#x27;s law, fractal networks, lifetime heartbeats, and urban scaling." name="description"/>
 <meta content="lazebnik, teddy lazebnik, applied computational mathematics, scaling laws, power laws, Kleiber law, allometry, metabolic scaling, urban scaling" name="keywords"/>
 <meta content="Teddy Lazebnik" name="author"/>
-<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="https://teddylazebnik.com/blog/blog-post-54.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
 <meta content="Teddy Lazebnik" property="og:site_name"/>
-<meta content="Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities | Teddy Lazebnik" property="og:title"/>
-<meta content="Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? A practical introduction to power laws, Kleiber's law, fractal networks, lifetime heartbeats, and urban scaling." property="og:description"/>
+<meta content="Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities" property="og:title"/>
+<meta content="Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? A practical introduction to power laws, Kleiber&#x27;s law, fractal networks…" property="og:description"/>
 <meta content="https://teddylazebnik.com/blog/blog-post-54.html" property="og:url"/>
-<meta content="summary" name="twitter:card"/>
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
-<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet">
-<link href="/css/main.css" rel="stylesheet"/>
-<link href="/css/descriptionTrim.css" rel="stylesheet"/>
-<link href="/css/prism.css" rel="stylesheet"/>
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<meta content="https://teddylazebnik.com/blog/images/og/post-54.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities" property="og:image:alt"/>
+<meta content="2026-07-27" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities" name="twitter:title"/>
+<meta content="Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? A practical introduction to power laws, Kleiber&#x27;s law, fractal networks…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/post-54.jpg" name="twitter:image"/>
 <script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
+MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+</script>
 <script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities",
   "description": "Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? A practical introduction to power laws, Kleiber's law, fractal networks, lifetime heartbeats, and urban scaling.",
   "datePublished": "2026-07-27",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-54.html",
   "url": "https://teddylazebnik.com/blog/blog-post-54.html",
-  "image": "https://teddylazebnik.com/blog/images/blog_54.png"
-}</script>
-</link></head>
-<body class="line-numbers">
+  "image": "https://teddylazebnik.com/blog/images/og/post-54.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, scaling laws, power laws, Kleiber law, allometry, metabolic scaling, urban scaling"
+}
+</script>
+</head>
+<body>
 <header class="header" id="header">
 <div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
 <div class="mobile-menu" id="mobile-menu">
 <div class="personal-coloum">
-<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
 <div class="input-group input-group-mobile">
-<input class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
 <span class="input-group-append">
-<button class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
-<i class="fa fa-search"></i>
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
 </button>
 </span>
 </div>
-<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-<!-- start of menu -->
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
 </div>
 </div>
-</div>
-<!-- end of moblie menu-->
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
 <div class="spacer"></div>
-<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-<button aria-controls="navigation" aria-label="Menu" class="hamburger hamburger--collapse" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';" type="button">
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
 <span class="hamburger-box">
 <span class="hamburger-inner"></span>
 </span>
 </button>Teddy Lazebnik</a>
-<!-- start of navigation bar: menus-->
 <div class="collapse navbar-collapse w-100">
 <ul class="nav navbar-nav w-100 nowrap">
-<li class="nav-item menu-main-link active">
-<a class="nav-link collapsible" href="/about.html">About
-				</a>
-</li>
-<li class="nav-item menu-main-link active">
-<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-</li>
-<li class="nav-item menu-main-link active">
-<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-</li>
-<li class="nav-item menu-main-link">
-<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-</li>
-<li class="nav-item menu-main-link">
-<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-</li>
-<li class="nav-item menu-main-link">
-<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-</li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
 </ul>
 </div>
-<!-- end of navigation bar: menus-->
-<!-- start of navigation bar: about and search-->
 <div class="collapse navbar-collapse w-100">
 <ul class="nav navbar-nav ml-auto nowrap">
 <li class="nav-item">
 <div class="input-group">
-<input class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
 <span class="input-group-append">
-<button class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
-<i class="fa fa-search"></i>
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
 </button>
 </span>
 </div>
 </li>
 </ul>
 </div>
-<!-- end of navigation bar: about and search-->
 <div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
 </header>
 <main class="content" id="main_section">
+
 <div class="blog-post-title-background">
 <div class="blog-post-title-container">
 <div class="blog-post-title-section">
 <div class="blog-post-title" id="title">
 <h1>Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</h1>
-<div class="meta-blog-post-title">27/7/2026 &#9679; 8 minutes to read</div>
+<div class="meta-blog-post-title"><time datetime="2026-07-27">27/7/2026</time> ● 8 minutes to read</div>
 </div>
 </div>
 </div>
 </div>
 <div class="academic-papers-container" style="margin-top: 0px;">
 <div class="academic-papers-header-section">
-<div class="blog-post" id="content">
+<article class="blog-post" id="content">
 <p>What is the correct dose of a drug for an elephant? The instinctive answer is surprisingly dangerous: take the dose used for a smaller animal and multiply it by the difference in body mass. A thousand-times-heavier animal receives a thousand-times-larger dose. The logic feels natural, and the conclusion can be catastrophically wrong.</p>
 <p>In 1962, researchers administered 297 milligrams of LSD to Tusko, a male Asian elephant. Within minutes, he collapsed and entered severe seizures; he later died after emergency treatment. The medical story is complicated, but the experiment remains a brutal reminder of a broader mathematical fact: <b>large systems are not simply small systems multiplied by a constant</b>.</p>
 <p style="text-align: center;">
-<img alt="Storyboard explaining biological and urban scaling laws" src="/blog/images/blog_54.png" style="min-width: 300px; text-align: center;" width="100%"/>
+<img decoding="async" alt="Storyboard explaining biological and urban scaling laws" src="/blog/images/blog_54.webp" style="min-width: 300px; text-align: center;" width="100%"/>
 </p>
 <h2>The Comfortable Mistake of Linear Thinking</h2>
 <p>We usually begin with proportional reasoning: twice as many machines should produce twice as much work. In mathematical terms, we assume that an output $Y$ grows directly with size $M$:</p>
@@ -223,143 +193,129 @@ West, G. B., Brown, J. H., &amp; Enquist, B. J. (1997). <a href="https://doi.org
 Bettencourt, L. M. A., Lobo, J., Helbing, D., Kühnert, C., &amp; West, G. B. (2007). <a href="https://doi.org/10.1073/pnas.0610172104">Growth, Innovation, Scaling, and the Pace of Life in Cities</a>. <i>Proceedings of the National Academy of Sciences</i>, 104(17), 7301–7306.<br/><br/>
 Glazier, D. S. (2023). <a href="https://doi.org/10.1152/physiol.00015.2023">How and Why Does Metabolism Scale with Body Mass?</a> <i>Physiology</i>.
 </p>
+</article>
 </div>
 </div>
-</div>
-<div class="blog-post-next-blogs-background" id="next_read_all">
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
 <div class="blog-post-title-container">
 <div class="blog-post-next-blogs-section">
 <div class="continue_reading" id="next_blogs_title">
-<h3>Continue Reading</h3>
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
 </div>
 <div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
 <div class="academic-papers-panel next-blog-card-size">
 <div class="personal-col w-100 next-post-box-title">
-<h3>Sustainable Urban Planning: Using Data to Create Greener Cities</h3>
-<div class="meta-blog-next-post-time-element meta-blog-post-title">23/8/2023 ● 5 minutes to read</div>
-<h5>How data science can help cities grow while improving resilience, transport, water use, and environmental sustainability.</h5>
+<h3><a class="card-title-link" href="/blog/blog-post-55.html">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-08-14">14/8/2026</time> ● 10 minutes to read</div>
+<div class="next-post-summary">As AI becomes capable of generating increasingly sophisticated mathematics, discovery may no longer be the limiting factor—verification may be. This…</div>
 <div class="w-100 flex-end align-items-center mobile-row-spacer">
-<a class="download-btn" href="/blog/blog-post-31.html">Read More</a>
+<a aria-label="Read more: When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery" class="download-btn" href="/blog/blog-post-55.html">Read More</a>
 </div>
 </div>
 </div>
 <div class="academic-papers-panel next-blog-card-size">
 <div class="personal-col w-100 next-post-box-title">
-<h3>We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</h3>
-<div class="meta-blog-next-post-time-element meta-blog-post-title">11/4/2023 ● 5 minutes to read</div>
-<h5>A look at how mathematical models, predictive analytics, and artificial intelligence can improve medicine and healthcare operations.</h5>
+<h3><a class="card-title-link" href="/blog/blog-post-31.html">Sustainable Urban Planning: Using Data to Create Greener Cities</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2023-08-23">23/8/2023</time> ● 3 minutes to read</div>
+<div class="next-post-summary">In a rapidly urbanizing world, the pressing challenges of reconciling growth and sustainability are being addressed through data-driven urban…</div>
 <div class="w-100 flex-end align-items-center mobile-row-spacer">
-<a class="download-btn" href="/blog/blog-post-30.html">Read More</a>
+<a aria-label="Read more: Sustainable Urban Planning: Using Data to Create Greener Cities" class="download-btn" href="/blog/blog-post-31.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-4.html">3 steps to the medicine of the future</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2018-02-01">1/2/2018</time> ● 3 minutes to read</div>
+<div class="next-post-summary">What are the next three steps that should happen when we are talking about nanomedicine in general and medical nanorobotics in particular?</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 3 steps to the medicine of the future" class="download-btn" href="/blog/blog-post-4.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-47.html">There is No One AI Frontier - There Are Two (And That is Good News for Humans)</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2025-10-18">18/10/2025</time> ● 6 minutes to read</div>
+<div class="next-post-summary">A somewhat philosophical thought about the frontier of AI, how many of these there are, and what it means for us humans.</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: There is No One AI Frontier - There Are Two (And That is Good News for Humans)" class="download-btn" href="/blog/blog-post-47.html">Read More</a>
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
+</aside>
 </main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
+  }
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
 <footer class="footer" id="footer">
-<!-- Footer legal -->
 <div class="footer-container">
 <div class="footer-section">
 <div class="personal-row-col-footer">
 <div class="footer-menu w-100" style="align-content: space-evenly;">
-<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-<h2 id="position">
-					Algorithms Developer &amp; Researcher
-				</h2>
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
 <p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
-				</p>
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
 <div class="personal-row footer-details-icons">
-<img src="/img/footer/email.png" title="email">
+<img alt="" src="/img/footer/email.png" title="email"/>
 <p id="email-address">lazebnik.teddy (at) gmail.com</p>
-</img></div>
+</div>
 <div class="personal-row footer-details-icons">
-<img src="/img/footer/phone.png" title="phone"/>
+<img alt="" src="/img/footer/phone.png" title="phone"/>
 <p id="phone-number">0545524589</p>
 </div>
 <div class="personal-row">
 <p>Find me on:</p><br/>
 </div>
 <div class="personal-row footer-social">
-<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email">
-<img src="/img/footer/email.png" title="email"/>
-</a>
-<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone">
-<img src="/img/footer/phone.png" title="phone"/>
-</a>
-<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="google profile">
-<img src="/img/footer/google.png" title="google profile"/>
-</a>
-<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-github" title="github profile">
-<img src="/img/footer/linkedin.png" title="linkedin profile"/>
-</a>
-<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-bitbucket" title="github profile">
-<img src="/img/footer/github.png" title="github profile"/>
-</a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
 </div>
 </div>
 <div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
 <div class="footer-bottom-links w-100" style="align-content: space-evenly;">
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
 </div>
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
 </div>
 </div>
 <div class="footer-bottom-links w-100" style="align-content: space-evenly;">
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
 </div>
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
 </div>
 </div>
 </div>
@@ -368,54 +324,44 @@ Glazier, D. S. (2023). <a href="https://doi.org/10.1152/physiol.00015.2023">How 
 </div>
 <div class="footer-section">
 <div class="personal-row center brand-footer">
-<a href="#" title="An academic website generator">Powered by <img src="/img/logo.png" title="An academic website generator"/></a>
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
 </div>
 <div class="year-logo">
-<span>© 2026 </span>
-<a href="#">Privacy - Terms</a>
+<span>© 2026</span>
 </div>
 </div>
 <div class="alert" id="alert-panel-1">
 <span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
-<div id="cite-alert">
-</div>
+<div id="cite-alert"></div>
 </div>
 <div class="alert" id="alert-panel-2">
 <span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
-<div id="search-alert">
-</div>
+<div id="search-alert"></div>
 </div>
 </footer>
-<script src="/js/search.js"></script>
-<script src="/js/prism.js"></script>
-<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
-  }
-}
+<script defer="" src="/js/search.js"></script>
 
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

@@ -1,181 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras | Teddy Lazebnik</title>
-	<meta content="In this blog post, we have step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI&#x27;s performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?" name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog/blog-post-41.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras | Teddy Lazebnik"/>
-	<meta property="og:description" content="In this blog post, we have step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI&#x27;s performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?"/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog/blog-post-41.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<link href="/css/prism.css" rel="stylesheet">
-	<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-	<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-	<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras | Teddy Lazebnik</title>
+<meta content="In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI&#x27;s performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?" name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-41.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras" property="og:title"/>
+<meta content="In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay…" property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-41.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras" property="og:image:alt"/>
+<meta content="2024-09-15" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras" name="twitter:title"/>
+<meta content="In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+<link href="/css/prism.css" rel="stylesheet"/>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras",
-  "description": "In this blog post, we have step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI's performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?",
+  "description": "In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI's performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?",
   "datePublished": "2024-09-15",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-41.html",
-  "url": "https://teddylazebnik.com/blog/blog-post-41.html"
+  "url": "https://teddylazebnik.com/blog/blog-post-41.html",
+  "image": "https://teddylazebnik.com/blog/images/og/default.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, academic blog"
 }
-	</script>
+</script>
 </head>
 <body class="line-numbers">
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="blog-post-title-background">
-			<div class="blog-post-title-container">
-				<div class="blog-post-title-section">
-					<div id="title" class="blog-post-title">
-						<h1>
-[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras
-</h1>
-						<div class="meta-blog-post-title">16/9/2024 &#9679; 9 minutes to read </div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="academic-papers-container" style="margin-top: 0px;">
-			<div class="academic-papers-header-section">
-				<div id="content" class="blog-post">
-					<p>
+</header>
+<main class="content" id="main_section">
+
+<div class="blog-post-title-background">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</h1>
+<div class="meta-blog-post-title"><time datetime="2024-09-15">15/9/2024</time> ● 9 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p>
 	In this blog post, we will explore how to build a Snake AI using deep reinforcement learning (DRL). 
 	This is a simple project and the idea is to make you familiar with the development of DRL in a simulation (or game).
 	In this guide, we will train a neural network to control a snake in a discrete grid, where the goal is to consume as many apples as possible. 
@@ -191,44 +153,44 @@
 <p>
 	Well, now when you are motivated, this is the time to plan our Snake game.
 </p>
-<h3>The Plan</h3>
+<h2 class="hl hl-3">The Plan</h2>
 <p>
 	A personal recommendation - plan your project in advance as much as possible. It will change during the implementation phase. However, you always want a clear plan in your mind, even if it is not perfect (or even good).
 	For our Snake agent, the plan involves several key steps:
 </p>
 <ul>
-    <li><strong>Environment Setup:</strong> Define the game environment using a 10x10 grid, with the snake and apple represented by different colored pixels. This will be our input space for the neural network.</li>
-    <li><strong>Neural Network Design:</strong> Construct a convolutional neural network (CNN) to process the game frames. The network will be trained to predict the best action (up, down, left, right) based on the current state of the game.</li>
-    <li><strong>Training Process:</strong> Implement a reinforcement learning loop where the snake explores the environment, collects rewards (eating apples), and learns from its experiences. We'll use techniques like random exploration and experience replay to enhance learning and prevent overfitting.</li>
-    <li><strong>Evaluation and Fine-Tuning:</strong> Once the initial training is complete, we will evaluate the agent's performance and adjust hyperparameters or network architecture as needed to improve results.</li>
-    <li><strong>Visualization and Testing:</strong> Finally, we will visualize the agent's decision-making process by running test games and observing how it adapts to different scenarios. This step will help us understand the AI's strengths and weaknesses.</li>
+<li><strong>Environment Setup:</strong> Define the game environment using a 10x10 grid, with the snake and apple represented by different colored pixels. This will be our input space for the neural network.</li>
+<li><strong>Neural Network Design:</strong> Construct a convolutional neural network (CNN) to process the game frames. The network will be trained to predict the best action (up, down, left, right) based on the current state of the game.</li>
+<li><strong>Training Process:</strong> Implement a reinforcement learning loop where the snake explores the environment, collects rewards (eating apples), and learns from its experiences. We'll use techniques like random exploration and experience replay to enhance learning and prevent overfitting.</li>
+<li><strong>Evaluation and Fine-Tuning:</strong> Once the initial training is complete, we will evaluate the agent's performance and adjust hyperparameters or network architecture as needed to improve results.</li>
+<li><strong>Visualization and Testing:</strong> Finally, we will visualize the agent's decision-making process by running test games and observing how it adapts to different scenarios. This step will help us understand the AI's strengths and weaknesses.</li>
 </ul>
 <p>
 	Based on these components and since I like <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">OOP (object oriented programing)</a> too much (I came from <a href="https://en.wikipedia.org/wiki/C_Sharp_(programming_language)#:~:text=C%23%20(%2F%CB%8Csi%CB%90%20%CB%88,Paradigm">C#</a> to Python, hard to change good habits), lets define the classes we will need for this project.
 </p>
 <ul>
-    <li><strong>main:</strong> An entry point for the project to run it</li>
-    <li><strong>Apple:</strong> The apple the snake will eat.</li>
-    <li><strong>Environment:</strong> The board of the game.</li>
-    <li><strong>Pixel:</strong> A spesific location of the board.</li>
-    <li><strong>Snake:</strong> The snake player.</li>
-    <li><strong>SnakeGame:</strong> The simulation class runs the logic by using the previous classes.</li>
-    <li><strong>Memory:</strong> A class response to recall the actions done by the Snake player.</li>
-    <li><strong>KAgent:</strong> Our DRL agent's brain.</li>
+<li><strong>main:</strong> An entry point for the project to run it</li>
+<li><strong>Apple:</strong> The apple the snake will eat.</li>
+<li><strong>Environment:</strong> The board of the game.</li>
+<li><strong>Pixel:</strong> A specific location of the board.</li>
+<li><strong>Snake:</strong> The snake player.</li>
+<li><strong>SnakeGame:</strong> The simulation class runs the logic by using the previous classes.</li>
+<li><strong>Memory:</strong> A class response to recall the actions done by the Snake player.</li>
+<li><strong>KAgent:</strong> Our DRL agent's brain.</li>
 </ul>
 <p>
 	For this project, we will use <a href="https://www.pygame.org/wiki/tutorials">Pygame</a> for the simulation just to get the visualization logic easier and <a href="https://keras.io/getting_started/">Keras</a> for the DRL. Some of you would like to use <a href="https://pytorch.org/get-started">Pytorch</a> which is fine, I just prefer Keras personally.
 	A quick reminder - Pygame is a Python library designed for creating games and multimedia applications. It provides modules to handle various aspects of game development, such as graphics rendering, sound, and user input. With Pygame, you can easily create and control 2D game environments, manage sprites, and capture keyboard or mouse events. 
 	Keras is a high-level deep learning library written in Python that simplifies the process of building and training neural networks. It provides an easy-to-use interface for creating complex models with minimal code, allowing developers to quickly prototype and experiment with different architectures. Keras runs on top of popular deep learning frameworks like TensorFlow, Theano, or CNTK, offering flexibility and scalability. 
 </p>
-<h3>Lets Code</h3>
+<h2 class="hl hl-3">Lets Code</h2>
 <p>
 	Let us start with the easy part - the game. 
 	The Snake game is a classic arcade game where the player controls a snake that moves around the screen, eating apples. 
 	Each time the snake's head hits the apple, it grows by one pixel. 
 	The goal is to keep the snake alive for as long as possible by avoiding collisions with the walls and itself while eating as many apples as possible.
-</p><br>
-<h4>pixel.py</h4>
+</p><br/>
+<h3 class="hl hl-4">pixel.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 class Pixel(object):
@@ -270,8 +232,7 @@ class Pixel(object):
         return str(self.__dict__.items())
 </code>
 </pre>
-
-<h4>apple.py</h4>
+<h3 class="hl hl-4">apple.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 import random
@@ -300,8 +261,7 @@ class Apple(object):
         self.location = new_position
 </code>
 </pre>
-
-<h4>snake.py</h4>
+<h3 class="hl hl-4">snake.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 import pygame
@@ -335,11 +295,11 @@ class Snake(object):
 
     @property
     def direction(self):
-        if self.body[head].x < self.body[head + 1].x:
+        if self.body[head].x &lt; self.body[head + 1].x:
             return LEFT
-        elif self.body[head].x > self.body[head + 1].x:
+        elif self.body[head].x &gt; self.body[head + 1].x:
             return RIGHT
-        elif self.body[head].y < self.body[head + 1].y:
+        elif self.body[head].y &lt; self.body[head + 1].y:
             return UP
         else:
             return DOWN
@@ -430,8 +390,7 @@ class Snake(object):
             self.turn_to_left()
 </code>
 </pre>
-
-<h4>environment.py</h4>
+<h3 class="hl hl-4">environment.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 import numpy as np
@@ -482,8 +441,7 @@ class Environment(object):
         self._build()
 </code>
 </pre>
-
-<h4>game.py</h4>
+<h3 class="hl hl-4">game.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 # library imports
@@ -644,7 +602,7 @@ class SnakeGame(object):
         return False
 
     def game_is_over(self, snake):
-        if snake.head.x * PIXEL_SIZE < WALL_THICKNESS * PIXEL_SIZE or snake.head.x * PIXEL_SIZE >= SCREEN_WIDTH - PIXEL_SIZE or snake.head.y * PIXEL_SIZE < WALL_THICKNESS * PIXEL_SIZE or snake.head.y * PIXEL_SIZE >= SCREEN_HEIGHT - PIXEL_SIZE:
+        if snake.head.x * PIXEL_SIZE &lt; WALL_THICKNESS * PIXEL_SIZE or snake.head.x * PIXEL_SIZE &gt;= SCREEN_WIDTH - PIXEL_SIZE or snake.head.y * PIXEL_SIZE &lt; WALL_THICKNESS * PIXEL_SIZE or snake.head.y * PIXEL_SIZE &gt;= SCREEN_HEIGHT - PIXEL_SIZE:
             return True
         else:
             for part in snake.body[1:]:
@@ -687,15 +645,13 @@ class Feedback(object):
         self.game_over = game_over
 </code>
 </pre>
-
 <p>
 	The above code is mostly technical. Some who are not familiar with pygame may have questions about one function call or another but overall, if you read the code carefully, you should not find anything too complex.
 	This is unlike the following code... The Memory class is designed to help a DRL agent learn more effectively by storing and recalling past experiences. 
 	In the context of training our DRL, the agent needs to remember what it has done before—what worked and what did not.
 	This information is then used by the DRL to learn sequences of actions and their overall rewards.
-</p><br>
-
-<h4>memory.py</h4>
+</p><br/>
+<h3 class="hl hl-4">memory.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 import random
@@ -721,7 +677,7 @@ class Memory(object):
         end = 1 * np.array(is_end).flatten()
         experience = np.concatenate([s, a, r, s_, end])
         self.memory.append(experience)
-        if 0 < self.memory_size < len(self.memory):
+        if 0 &lt; self.memory_size &lt; len(self.memory):
             self.memory.popleft()
 
     def get_batch(self, batch_size):
@@ -741,68 +697,66 @@ class Memory(object):
         return states, actions, rewards, next_state, ends, batch_size
 </code>
 </pre>
-
 <p>
 	Finally, the code you all waited for - our DRL agent using Keras. For this project, we used CNN on the pixels of the board.
 	This is a simple approach as time-series implementations like LSTM can work better. However, one would have a harder time defining the state space for such implementation.
 	After some trial and error, I came up with the following NN structure:
-</p><br>
+</p><br/>
 <table border="1">
-    <thead>
-        <tr>
-            <th>Layer (type)</th>
-            <th>Output Shape</th>
-            <th>Param</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>conv2d_1 (Conv2D)</td>
-            <td>(None, 16, 8, 8)</td>
-            <td>592</td>
-        </tr>
-        <tr>
-            <td>activation_1 (Activation)</td>
-            <td>(None, 16, 8, 8)</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td>conv2d_2 (Conv2D)</td>
-            <td>(None, 32, 6, 6)</td>
-            <td>4640</td>
-        </tr>
-        <tr>
-            <td>activation_2 (Activation)</td>
-            <td>(None, 32, 6, 6)</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td>flatten_1 (Flatten)</td>
-            <td>(None, 1152)</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td>dense_1 (Dense)</td>
-            <td>(None, 256)</td>
-            <td>295168</td>
-        </tr>
-        <tr>
-            <td>activation_3 (Activation)</td>
-            <td>(None, 256)</td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td>dense_2 (Dense)</td>
-            <td>(None, 3)</td>
-            <td>771</td>
-        </tr>
-    </tbody>
+<thead>
+<tr>
+<th>Layer (type)</th>
+<th>Output Shape</th>
+<th>Param</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>conv2d_1 (Conv2D)</td>
+<td>(None, 16, 8, 8)</td>
+<td>592</td>
+</tr>
+<tr>
+<td>activation_1 (Activation)</td>
+<td>(None, 16, 8, 8)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>conv2d_2 (Conv2D)</td>
+<td>(None, 32, 6, 6)</td>
+<td>4640</td>
+</tr>
+<tr>
+<td>activation_2 (Activation)</td>
+<td>(None, 32, 6, 6)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>flatten_1 (Flatten)</td>
+<td>(None, 1152)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>dense_1 (Dense)</td>
+<td>(None, 256)</td>
+<td>295168</td>
+</tr>
+<tr>
+<td>activation_3 (Activation)</td>
+<td>(None, 256)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>dense_2 (Dense)</td>
+<td>(None, 3)</td>
+<td>771</td>
+</tr>
+</tbody>
 </table>
 <p>
 	The code is as follows:
-</p><br>
-
-<h4>brain.py</h4>
+</p><br/>
+<h3 class="hl hl-4">brain.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 import keras
@@ -882,9 +836,8 @@ class KAgent(object):
 </pre>
 <p>
 	Of course, we need to make all of this to run... So, a "main.py" file to set things going!
-</p><br>
-
-<h4>main.py</h4>
+</p><br/>
+<h3 class="hl hl-4">main.py</h3>
 <pre class="language-python" style="max-width: 1080px;">
 <code class="language-python">
 import collections
@@ -921,7 +874,7 @@ def main():
         state = np.reshape(state, (-1, last_frames_num, w, h))
 
         while not game_over:
-            if np.random.random() < exploration_rate:
+            if np.random.random() &lt; exploration_rate:
                 action = np.random.randint(actions_num)
                 random_count += 1
                 action_type = 'random'
@@ -952,7 +905,7 @@ def main():
 
             state = next_state
 
-        if exploration_rate > min_exploration_rate:
+        if exploration_rate &gt; min_exploration_rate:
             exploration_rate -= exploration_decay
 
     agent.save_model()
@@ -964,205 +917,175 @@ if __name__ == '__main__':
 <p>
 It is important to note that you need to install several dependencies - TensorFlow, Keras, Pygame.
 </p>
-				</div>
-			</div>
-		</div>
-		<div class="blog-post-next-blogs-background" id="next_read_all">
-			<div class="blog-post-title-container">
-				<div class="blog-post-next-blogs-section">
-					<div id="next_blogs_title" class="continue_reading">
-						<h3>Continue Reading</h3>
-					</div>
-				</div>
-				<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
-					<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>5 AI Tools That Makes The Academics Life Easier</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">1/1/2024 &#9679; 4 minutes to read </div>
-		<h5>It is not a secret Artificial Intelligence (AI) revolutioning the wolrd for some time now. However, the release of chatGPT was a game changer, brining...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-33.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+</article>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Fast Start Your ML Project Using Auto-ML Libraries in Python</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">13/5/2021 &#9679; 3 minutes to read </div>
-		<h5>4 Auto-ML Libraries to Automate Machine Learning Pipeline...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-18.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				</div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script src="/js/prism.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-39.html">[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-08-17">17/8/2024</time> ● 14 minutes to read</div>
+<div class="next-post-summary">This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide" class="download-btn" href="/blog/blog-post-39.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-20.html">AI Agent For The OCTI Board Game</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-06-14">14/6/2021</time> ● 17 minutes to read</div>
+<div class="next-post-summary">We developed a digital version of the OCTI board game with three artificial intelligence (AI) players. The first two AI players are based on…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: AI Agent For The OCTI Board Game" class="download-btn" href="/blog/blog-post-20.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-52.html">[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-03-15">15/3/2026</time> ● 9 minutes to read</div>
+<div class="next-post-summary">Stop treating AI as a chatbot and start using it as a development team. In this post, I break down a 2026-ready agentic workflow that orchestrates…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development" class="download-btn" href="/blog/blog-post-52.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-15.html">The graphs every AI developer must know and their python implementation</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-03-15">15/3/2021</time> ● 7 minutes to read</div>
+<div class="next-post-summary">If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The graphs every AI developer must know and their python implementation" class="download-btn" href="/blog/blog-post-15.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
-
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
+<script defer="" src="/js/prism.js"></script>
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

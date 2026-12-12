@@ -22,5 +22,7 @@ Disallow: /files/ju_rl_course/
 Disallow: /files/rl_course/
 Disallow: /files/students/
 Disallow: /files/topology_course_papers/
+# Blog sources and build script (the built pages live in /blog/)
+Disallow: /_blog/
 
 Sitemap: https://teddylazebnik.com/sitemap.xml

@@ -1,961 +1,1228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>Blog | Teddy Lazebnik</title>
-	<meta content="Published non-academic papers, presentations, and blog posts by Teddy Lazebnik." name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="Blog | Teddy Lazebnik"/>
-	<meta property="og:description" content="Published non-academic papers, presentations, and blog posts by Teddy Lazebnik."/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>Blog | Teddy Lazebnik</title>
+<meta content="Published non-academic papers, presentations, and blog posts by Teddy Lazebnik." name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="Blog | Teddy Lazebnik" property="og:title"/>
+<meta content="Published non-academic papers, presentations, and blog posts by Teddy Lazebnik." property="og:description"/>
+<meta content="https://teddylazebnik.com/blog.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Blog | Teddy Lazebnik" name="twitter:title"/>
+<meta content="Published non-academic papers, presentations, and blog posts by Teddy Lazebnik." name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Blog",
   "name": "Teddy Lazebnik Blog",
   "url": "https://teddylazebnik.com/blog.html",
-  "description": "Published non-academic papers, presentations, and blog posts by Teddy Lazebnik."
+  "description": "Published non-academic papers, presentations, and blog posts by Teddy Lazebnik.",
+  "author": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery",
+      "url": "https://teddylazebnik.com/blog/blog-post-55.html",
+      "datePublished": "2026-08-14"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities",
+      "url": "https://teddylazebnik.com/blog/blog-post-54.html",
+      "datePublished": "2026-07-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs",
+      "url": "https://teddylazebnik.com/blog/blog-post-53.html",
+      "datePublished": "2026-04-08"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development",
+      "url": "https://teddylazebnik.com/blog/blog-post-52.html",
+      "datePublished": "2026-03-15"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Elastic Hashing: Beating Uniform Probing Without Reordering",
+      "url": "https://teddylazebnik.com/blog/blog-post-51.html",
+      "datePublished": "2026-02-21"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability",
+      "url": "https://teddylazebnik.com/blog/blog-post-49.html",
+      "datePublished": "2025-12-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "When a Diploma Stops Being a Ticket In",
+      "url": "https://teddylazebnik.com/blog/blog-post-48.html",
+      "datePublished": "2025-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "There is No One AI Frontier - There Are Two (And That is Good News for Humans)",
+      "url": "https://teddylazebnik.com/blog/blog-post-47.html",
+      "datePublished": "2025-10-18"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Fight Academic Toxicity with Toxic Positivity",
+      "url": "https://teddylazebnik.com/blog/blog-post-46.html",
+      "datePublished": "2025-05-08"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Write Your Thesis with AI: A Guide for Students",
+      "url": "https://teddylazebnik.com/blog/blog-post-45.html",
+      "datePublished": "2025-04-06"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Beyond Todo Lists: My System for Task Management and Prioritization",
+      "url": "https://teddylazebnik.com/blog/blog-post-44.html",
+      "datePublished": "2025-03-18"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "A Guide For AI-Revolutionizing Academic Teaching",
+      "url": "https://teddylazebnik.com/blog/blog-post-43.html",
+      "datePublished": "2024-11-06"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Introducing - Tracademic!",
+      "url": "https://teddylazebnik.com/blog/blog-post-42.html",
+      "datePublished": "2024-09-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras",
+      "url": "https://teddylazebnik.com/blog/blog-post-41.html",
+      "datePublished": "2024-09-15"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Supercharge Your Research: The Best AI Tools Every Scholar Needs",
+      "url": "https://teddylazebnik.com/blog/blog-post-40.html",
+      "datePublished": "2024-08-29"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Code post] Crafting RL solutions - from simple to hard, a beginner's guide",
+      "url": "https://teddylazebnik.com/blog/blog-post-39.html",
+      "datePublished": "2024-08-17"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The Biology of Music - Are these fields that different from the AI perspective?",
+      "url": "https://teddylazebnik.com/blog/blog-post-35.html",
+      "datePublished": "2024-07-18"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps",
+      "url": "https://teddylazebnik.com/blog/blog-post-38.html",
+      "datePublished": "2024-07-16"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "My Five Tips for PhD Students That I Wished I Knew When I Started",
+      "url": "https://teddylazebnik.com/blog/blog-post-36.html",
+      "datePublished": "2024-06-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia",
+      "url": "https://teddylazebnik.com/blog/blog-post-34.html",
+      "datePublished": "2024-03-03"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "5 AI Tools That Make Academic Life Easier",
+      "url": "https://teddylazebnik.com/blog/blog-post-33.html",
+      "datePublished": "2024-01-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully",
+      "url": "https://teddylazebnik.com/blog/blog-post-32.html",
+      "datePublished": "2023-09-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Sustainable Urban Planning: Using Data to Create Greener Cities",
+      "url": "https://teddylazebnik.com/blog/blog-post-31.html",
+      "datePublished": "2023-08-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "We are Ready to Unleash the Power of Data Science and Mathematics in Medicine",
+      "url": "https://teddylazebnik.com/blog/blog-post-30.html",
+      "datePublished": "2023-04-11"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "3 Things I learned about Conflicts in Academia",
+      "url": "https://teddylazebnik.com/blog/blog-post-29.html",
+      "datePublished": "2023-02-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm",
+      "url": "https://teddylazebnik.com/blog/blog-post-28.html",
+      "datePublished": "2022-04-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment",
+      "url": "https://teddylazebnik.com/blog/blog-post-27.html",
+      "datePublished": "2022-03-15"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Computing the Distance Between DNA Sequences - Not As Simple As You Might Think",
+      "url": "https://teddylazebnik.com/blog/blog-post-26.html",
+      "datePublished": "2021-12-05"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy",
+      "url": "https://teddylazebnik.com/blog/blog-post-25.html",
+      "datePublished": "2021-11-25"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy",
+      "url": "https://teddylazebnik.com/blog/blog-post-24.html",
+      "datePublished": "2021-08-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics",
+      "url": "https://teddylazebnik.com/blog/blog-post-23.html",
+      "datePublished": "2021-08-21"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Black Market Size Estimation Methods Are Stuck In The 90s",
+      "url": "https://teddylazebnik.com/blog/blog-post-22.html",
+      "datePublished": "2021-08-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Meta Reinforcement Learning - What Are You?",
+      "url": "https://teddylazebnik.com/blog/blog-post-21.html",
+      "datePublished": "2021-07-16"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "AI Agent For The OCTI Board Game",
+      "url": "https://teddylazebnik.com/blog/blog-post-20.html",
+      "datePublished": "2021-06-14"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Short] A Step Towards Explainable AI - The Explainable Boosting Machine",
+      "url": "https://teddylazebnik.com/blog/blog-post-19.html",
+      "datePublished": "2021-06-08"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python",
+      "url": "https://teddylazebnik.com/blog/blog-post-18.html",
+      "datePublished": "2021-05-13"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Technical Post] Running Python as fast as C code",
+      "url": "https://teddylazebnik.com/blog/blog-post-17.html",
+      "datePublished": "2021-05-08"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems",
+      "url": "https://teddylazebnik.com/blog/blog-post-16.html",
+      "datePublished": "2021-04-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The graphs every AI developer must know and their python implementation",
+      "url": "https://teddylazebnik.com/blog/blog-post-15.html",
+      "datePublished": "2021-03-15"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!",
+      "url": "https://teddylazebnik.com/blog/blog-post-14.html",
+      "datePublished": "2021-03-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project",
+      "url": "https://teddylazebnik.com/blog/blog-post-13.html",
+      "datePublished": "2021-02-15"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same",
+      "url": "https://teddylazebnik.com/blog/blog-post-12.html",
+      "datePublished": "2021-02-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Distributed Computing Based Drugs",
+      "url": "https://teddylazebnik.com/blog/blog-post-11.html",
+      "datePublished": "2021-01-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "4 Things To Consider When User-Testing Your Service",
+      "url": "https://teddylazebnik.com/blog/blog-post-5.html",
+      "datePublished": "2020-08-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Why should you use dotnet core for your next AI project production?",
+      "url": "https://teddylazebnik.com/blog/blog-post-7.html",
+      "datePublished": "2020-05-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The math behind the Coronavirus spread",
+      "url": "https://teddylazebnik.com/blog/blog-post-6.html",
+      "datePublished": "2020-05-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "3 techniques for a better quality of tagged data for ML tasks.",
+      "url": "https://teddylazebnik.com/blog/blog-post-3.html",
+      "datePublished": "2020-04-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Daily Issues and Solutions of Nano-bioinformatics Research",
+      "url": "https://teddylazebnik.com/blog/blog-post-2.html",
+      "datePublished": "2019-03-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The History of NLP with the Hebrew Language",
+      "url": "https://teddylazebnik.com/blog/blog-post-1.html",
+      "datePublished": "2018-03-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "3 steps to the medicine of the future",
+      "url": "https://teddylazebnik.com/blog/blog-post-4.html",
+      "datePublished": "2018-02-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Medical Nanorobotics - Science or Science Fiction?",
+      "url": "https://teddylazebnik.com/blog/blog-post-9.html",
+      "datePublished": "2017-04-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The Connection Between Archery And Programming",
+      "url": "https://teddylazebnik.com/blog/blog-post-10.html",
+      "datePublished": "2017-02-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Most interesting people in history knew this fact",
+      "url": "https://teddylazebnik.com/blog/blog-post-8.html",
+      "datePublished": "2016-07-01"
+    }
+  ]
 }
-	</script>
+</script>
 </head>
 <body>
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="academic-papers-container">
-			<div class="academic-papers-header-section">
-				<h1>Blog</h1>
-				<p>Published non-acadmic papers, presentations, and blog posts.</p>
-			</div>
-			<hr class="publications-hr">
-			<div class="academic-papers-body-section" id="publications-body">
-			
-			<div class="academic-papers-panel">
-	<h3 class="blog-title">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</h3>
-	<p>As AI becomes capable of generating increasingly sophisticated mathematics, discovery may no longer be the limiting factor&mdash;verification may be. This post explores the verification bottleneck, formal mathematics, Lean, Mathlib, and a future in which humans ask the questions, AI explores the possibilities, and computers verify the proofs.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">14/8/2026</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-55.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+</header>
+<main class="content" id="main_section">
+<div class="academic-papers-container">
+<div class="academic-papers-header-section">
+<h1>Blog</h1>
+<p>Published non-academic papers, presentations, and blog posts.</p>
 </div>
-			
-			<div class="academic-papers-panel">
-	<h3 class="blog-title">Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</h3>
-	<p>Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? This post explores power laws, Kleiber&#x27;s law, fractal biological networks, lifetime heartbeats, and the surprising mathematics connecting animals and cities.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">27/7/2026</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-54.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<hr class="publications-hr"/>
+<div class="academic-papers-body-section" id="publications-body">
+<h2 class="sr-only">All posts</h2>
+<div class="academic-papers-panel" data-publish-at="2026-12-27T07:00:00+02:00" hidden="">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-58.html">Patient Digital Twins: Promise vs. Evidence</a></h3>
+<p>Digital twins of patients are everywhere in 2026, from consulting reports to grant calls. But how many meet the definition, and how many have been shown to help patients? This post reviews the evidence, explains why validating a twin is harder than validating an ordinary model, and offers a checklist for telling a real twin from a well-marketed simulation.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-12-27">27/12/2026</time>
 </div>
-			
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</h3>
-	<p>Can we still trust the transparency of AI? New research reveals how agents can conduct perfectly undetectable secret conversations right under our noses. By exploiting linguistic entropy, AI entities can handshake and coordinate hidden agendas, rendering traditional transcript auditing mathematically obsolete. Discover why the &#x27;glass house&#x27; of AI security just shattered.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">8/4/2026</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-53.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Patient Digital Twins: Promise vs. Evidence" class="download-btn" href="/blog/blog-post-58.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</h3>
-	<p>Stop treating AI as a chatbot and start using it as a development team. In this post, I break down a 2026-ready agentic workflow that orchestrates GPT-5.4, Gemini, and Codex to build high-performance algorithmic code. From architectural blueprints to automated unit testing loops, learn how to move beyond simple prompts to professional-grade engineering. Read more to see how to master the multi-agent pipeline.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">15/3/2026</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-52.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Elastic Hashing: Beating Uniform Probing Without Reordering</h3>
-	<p>Open-addressed hash tables are fast—until the table is almost full and probe lengths explode. This paper shows a surprising shift in what’s possible without reordering: elastic hashing achieves O(1) amortized expected probes with only O(log(1/δ)) worst-case expected probes at load 1−δ, and funnel hashing disproves a long-standing conjecture by giving a greedy scheme with O(log²(1/δ)) worst-case expected probes. Here’s the intuition, the guarantees, and why it changes how we should think about high-load performance and tail latency.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">21/2/2026</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-51.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</h3>
-	<p>Most strategic chaos stems from a single variable: misidentifying the game you are playing. In this blog post we answer why trying to &#x27;win&#x27; a system designed to never end is a mathematical guarantee of failure.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">9/12/2025</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-49.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel" data-publish-at="2026-12-20T07:00:00+02:00" hidden="">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-57.html">Peer Review Under an AI Flood: A Queueing View</a></h3>
+<p>Submissions to journals grew by a third in early 2026, while the pool of willing reviewers barely moved. Using a simple queueing model, this post shows why a one-third increase in submissions can make decisions about four times slower, how an overloaded system quietly trades quality for speed, and which uses of AI actually help.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-12-20">20/12/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">When a Diploma Stops Being a Ticket In</h3>
-	<p>This post dives into why a bachelor’s is no longer a guaranteed ticket in, how AI is quietly killing (and creating) opportunities, and what young workers can actually do to survive, and even stand out, in this new landscape.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/12/2025</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-48.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Peer Review Under an AI Flood: A Queueing View" class="download-btn" href="/blog/blog-post-57.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">There is No One AI Frontier - There Are Two (And That is Good News for Humans)</h3>
-	<p>A somewhat phiolsophical thought about the frontier of AI, how many of these there are, and what its meaning for us humans.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">18/10/2025</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-47.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Fight Academic Toxicity with Toxic Positivity</h3>
-	<p>The secret strategy to handle toxic academic individuals.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">8/5/2025</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-46.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Write Your Thesis with AI: A Guide for Students</h3>
-	<p>Stuck staring at a blank thesis page? Ditch the endless all-nighters and discover how AI tools can revolutionize your writing process! From structuring your chapters to polishing your prose, this post reveals the secrets to crafting a compelling and academically sound thesis with the help of your new AI co-author. Get ready to level up your research game!</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">6/4/2025</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-45.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel" data-publish-at="2026-12-13T07:00:00+02:00" hidden="">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-56.html">A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck</a></h3>
+<p>In November, a proof of the Riemann Hypothesis, found with an AI model, was certified by the Lean and Mathlib communities. Yet no human fully understands it. This post looks at what was actually verified, why we can trust a proof nobody has read, what earlier computer-assisted proofs teach us, and why understanding has become the new bottleneck of mathematics.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-12-13">13/12/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Beyond Todo Lists: My System for Task Management and Prioritization</h3>
-	<p>Drowning in endless to-do lists and feeling overwhelmed? Discover my comprehensive task management system that goes beyond basic lists, providing the structure and clarity you need to finally take control of your time and get things done!</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">18/3/2025</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-44.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck" class="download-btn" href="/blog/blog-post-56.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">A Guide For AI-Revolutionizing Academic Teaching</h3>
-	<p>Discover how to transform your teaching approach with AI tools, creating engaging and effective learning experiences in just a few easy steps. Embrace the future of academia and revolutionize your classroom today!</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">6/11/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-43.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Introducing - Tracademic!</h3>
-	<p>Navigating academic submissions can feel like a maze. Researchers juggle multiple deadlines, revisions, and journals, often losing track in the chaos. Tracademic steps in quietly, offering a platform that could be your lifeline—tracking your submissions and deadlines in one neat dashboard. For those who are unfunded or overwhelmed, Tracademic offers a free plan. It&#x27;s not flashy, but it does what you need: keeps you on top of submission statuses and provides gentle reminders when your papers need attention. Maybe it will not solve all your problems, but it might just help you manage your lab a litter better.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">27/9/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-42.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</h3>
-	<p>In this blog post, we have step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI&#x27;s performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">15/9/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-41.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-55.html">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</a></h3>
+<p>As AI becomes capable of generating increasingly sophisticated mathematics, discovery may no longer be the limiting factor—verification may be. This post explores the verification bottleneck, formal mathematics, Lean, Mathlib, and a future in which humans ask the questions, AI explores the possibilities, and computers verify the proofs.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-08-14">14/8/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Supercharge Your Research: The Best AI Tools Every Scholar Needs</h3>
-	<p>Discover how cutting-edge tools like Research Kik, Syspace, and ChatGPT are revolutionizing the way scholars generate questions, promote their work, and analyze data. From streamlining literature reviews to enhancing data visualizations, these AI innovations are designed to boost productivity and impact. </p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">29/8/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-40.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery" class="download-btn" href="/blog/blog-post-55.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Code post] Crafting RL solutions - from simple to hard, a beginners guide</h3>
-	<p>This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We shortly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">17/8/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-39.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The Biology of Music - Are these fields are that different from the AI perspective?</h3>
-	<p>This article explores the surprising connection between music and biology, revealed through the lens of AI. Discover how AI unlocks the mathematical secrets of music, and how it&#x27;s used to create virtual musicians and personalize your listening experience.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">18/7/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-35.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps</h3>
-	<p>Stuck choosing a PhD topic? Feeling lost in a sea of possibilities? This blog post ignites your passion and equips you with a 4-step guide to find the perfect research question that fuels your PhD journey and leads to groundbreaking results.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">16/7/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-38.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-54.html">Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</a></h3>
+<p>Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? This post explores power laws, Kleiber's law, fractal biological networks, lifetime heartbeats, and the surprising mathematics connecting animals and cities.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-07-27">27/7/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">My Five Tips for PhD Students That I Wished I Knew When I Started</h3>
-	<p>Discover five essential tips for navigating your PhD journey smoothly! In this blog post, I share my five top tips for new PhD students and share my personal experiences of how and when I learned these lessons.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">23/6/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-36.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities" class="download-btn" href="/blog/blog-post-54.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia</h3>
-	<p>In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer&#x27;s block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">3/3/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-34.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">5 AI Tools That Makes The Academics Life Easier</h3>
-	<p>It is not a secret Artificial Intelligence (AI) revolutioning the wolrd for some time now. However, the release of chatGPT was a game changer, brining Large Language Models (LLMs) in a productize and free way to the masses. This amazing tool has been also adopted by academics, if they admit it or not.  In this context, using AI tools in academia is still debated for multiple moral, legal, and operational reasons.  Nonetheless, the end is clear - we will use AI as we use computers, the internet, and grammer correction models. This is a question of when the old academics will understand they can not hold the gate close much longer. Until this happens, in this blog post I quickly present five AI tools you should try out...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/1/2024</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-33.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Go Ahead and Ask for a Nickle on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully</h3>
-	<p>Academic collaboration is pivotal for groundbreaking research but comes with unspoken complexities. Negotiating credit, resource distribution, and dynamics is akin to solving a puzzle. Addressing these challenges is crucial for fruitful teamwork. Research indicates early conflicts in authorship credit, highlighting a systemic issue in academia. Strategies include understanding co-authors on a personal level, agreeing on authors&#x27; list order, task delegation, and mediation mechanisms. An exit strategy is essential for irreconcilable differences. While effective, these strategies might challenge traditional norms, requiring a balance between pragmatic navigation and academic goodwill. Acknowledging the impact of collaborators, this blog post advocates for constructive collaboration.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/9/2023</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-32.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-53.html">The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</a></h3>
+<p>Can we still trust the transparency of AI? New research shows that two AI agents can hold a secret conversation inside a transcript that looks perfectly ordinary, even to an auditor who knows the models, prompts, and context. By exploiting the natural randomness of language, agents can perform a hidden key exchange and coordinate, which means reading transcripts alone cannot rule out collusion. Here is what the paper proves, what it assumes, and why it matters.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-04-08">8/4/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Sustainable Urban Planning: Using Data to Create Greener Cities</h3>
-	<p>In a rapidly urbanizing world, the pressing challenges of reconciling growth and sustainability are being addressed through data-driven urban planning. This blog post explores how data science is reshaping urban development to create environmentally resilient cities, citing examples such as predictive water demand modeling, IoT-enabled waste collection optimization, and dynamic traffic pattern analysis, while emphasizing future research opportunities for students and researchers in the interdisciplinary field.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">23/8/2023</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-31.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs" class="download-btn" href="/blog/blog-post-53.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</h3>
-	<p>In this blog-post, we discuss the significant impact that data science and mathematics have had on healthcare research, from precision and personalized medicine to healthcare operations. The use of predictive analytics, data-driven experiment design, and artificial intelligence is providing clinicians and researchers with unique insights that were once unimaginable. We explore several specific examples, such as the use of spatial data about cells to improve treatment protocols, the development of personalized medicine using socio-demographic data, and the usage of pandemic models to predict future outbreaks.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">11/4/2023</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-30.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">3 Things I learned about Conflicts in Academia</h3>
-	<p>In this blog-post, I present from a personal point of view an analysis of common sources of conflicts in academic settings and practical strategies for managing them effectively. Through personal experiences and reflections, I identify three main key lessons: the importance of communication, understanding power dynamics, and understand differences in objectives of the team members. </p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">26/2/2023</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-29.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</h3>
-	<p>Allocating a parametric distribution to features in tabular data is a well-known problem for all data analysis as this provides a wide range of abilities such as better explainability, generation of new samples, and better picking of classification and regressions models using meta-learning. In this study, we propose a simulated annealing approach to allocate a parametric distribution for features, obtaining the optimal distribution and its parameters. We show that the proposed approach performs on average similar to the commonly used brute force with maximum likelihood approach even for simple distributions such as uniform and normal distributions. </p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/4/2022</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-28.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-52.html">[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</a></h3>
+<p>Stop treating AI as a chatbot and start using it as a development team. In this post, I break down a 2026-ready agentic workflow that orchestrates GPT-5.4, Gemini, and Codex to build high-performance algorithmic code. From architectural blueprints to automated unit testing loops, learn how to move beyond simple prompts to professional-grade engineering. Read more to see how to master the multi-agent pipeline.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-03-15">15/3/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</h3>
-	<p>Cell-cell interaction models can fairly represent the biological and clinical processes in general and for oncological patients in particular. The current model is starting to take into consideration the spatial effect of cells and organs but much more research should be conducted so we fully understand and be able to model these dynamics. </p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">15/3/2022</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-27.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development" class="download-btn" href="/blog/blog-post-52.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</h3>
-	<p>Bioinformatics in general and in the context of medical genomics is a promising field of study which allows us to develop better and more personalized treatments and provide more accurate diagnostics. Computing the distance between DNA sequences is a central task in multiple bioinformation tasks. From a quick glance, it may seem straightforward to compare the similarity between two vectors. However, it is not as simple as you might think... </p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">5/12/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-26.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</h3>
-	<p>Surgery, chemotherapy, radiotherapy, and hormone therapy are the main common anti-tumor therapeutic approaches...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">25/11/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-25.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy</h3>
-	<p>Classicial and modern economic research is suffer froma dissonance between social sciences which are mostly empirical-based with minor to no rigorousness theories and the exact science rooted in theories increasingly being built from simple rules. We suggest to overcome this gap using computer science methods...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">27/8/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-24.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-51.html">Elastic Hashing: Beating Uniform Probing Without Reordering</a></h3>
+<p>Open-addressed hash tables are fast—until the table is almost full and probe lengths explode. This paper shows a surprising shift in what’s possible without reordering: elastic hashing achieves O(1) amortized expected probes with only O(log(1/δ)) worst-case expected probes at load 1−δ, and funnel hashing disproves a long-standing conjecture by giving a greedy scheme with O(log²(1/δ)) worst-case expected probes. Here’s the intuition, the guarantees, and why it changes how we should think about high-load performance and tail latency.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2026-02-21">21/2/2026</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</h3>
-	<p>The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period where vaccination was not available, the pandemic spread management lied in non-pharmaceutical interventions (NPIs). A large number of mathematical models have been proposed to predict the pandemic spread and analyze the influence of various NPIs on multiple scenarios, getting more accurate and sophisticated over time. In this post, we review the latest mathematical models for pandemic spread NPIs and their main limitations. Specifically, the usage of modeling a homogeneous population rather than a heterogeneous one. </p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">21/8/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-23.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Elastic Hashing: Beating Uniform Probing Without Reordering" class="download-btn" href="/blog/blog-post-51.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Black Market Size Estimation Methods Are Stuck In The 90s</h3>
-	<p>The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other activities managed and controlled by the government. However, the current approach for estimating the size of the black market is based on an idea that not holds anymore due to technological shifts. We propose a new approach to perform this task...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/8/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-22.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Meta Reinforcement Learning - What Are You?</h3>
-	<p>Meta Reinforcement Learning sounds cool, isn&#x27;t it? Many ignore this subject due to the complicated mathematics involved in any paper or blog post that talks about this subject. But, no more! Meta reinforcement learning in 3 minutes or less.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">16/7/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-21.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">AI Agent For The OCTI Board Game</h3>
-	<p>We developed a digital version of the OCTI board with three artificial intelligence (AI) players. The first two AI players are based on deterministic algorithms (greedy and MinMax) while the third is based on reinforcement learning (RL) algorithm. We train the RL player based on historical games (offline) and then personalize it using online learning against specific player. An experiment conducted with five levels of human players show that the RL is able to win 44% of the time (greedy and MinMax win 14% and 32%, respectively) making it a valid AI player.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">14/6/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-20.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-49.html">Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</a></h3>
+<p>Most strategic chaos stems from a single variable: misidentifying the game you are playing. In this blog post we answer why trying to 'win' a system designed to never end is a mathematical guarantee of failure.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2025-12-09">9/12/2025</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</h3>
-	<p>Machine learning models are concering new hilltops everyday now and sprading into more fields of life such as medicine, miletary, life-supporting systems and other which require individuals to put their faite in these models. How one can do so without understanding the model? Explainable Boosting Machine (EBM) is one step torwards a more interpretabe machine learning models...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">8/6/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-19.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability" class="download-btn" href="/blog/blog-post-49.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python</h3>
-	<p>4 Auto-ML Libraries to Automate Machine Learning Pipeline...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">13/5/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-18.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Technical Post] Running Python as fast as C code</h3>
-	<p>Introduction to the just-in-time compilation PyPy compiler for Python...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">8/5/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-17.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</h3>
-	<p>A summery of an academic paper propoing a neural network-based algorithm for solving forward and inverse problems for partial differential equations (PDE) in unsupervised fashion with mash free and for arbitrary regular domain...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/4/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-16.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-48.html">When a Diploma Stops Being a Ticket In</a></h3>
+<p>This post dives into why a bachelor’s is no longer a guaranteed ticket in, how AI is quietly killing (and creating) opportunities, and what young workers can actually do to survive, and even stand out, in this new landscape.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2025-12-01">1/12/2025</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The graphs every AI developer must know and their python implementation</h3>
-	<p>If you an AI / Machine Learning / Data Science and doing a project, you probabliy should print one or more of these graphs to really understand what is going on...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">15/3/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-15.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: When a Diploma Stops Being a Ticket In" class="download-btn" href="/blog/blog-post-48.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Do You Need Portfolio Project As A Junior Developer? Make Online Game!</h3>
-	<p>Are you a jounier developer? If so, you probabliy need a protfolio projects to show off your skills. You do not need to look further, pick a lovable game. This is way...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/3/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-14.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</h3>
-	<p>Do you have a RL project? does it in an Adversarial settings and with multi-agents? you should do the following...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">15/2/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-13.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</h3>
-	<p>Imagine you are an world-class zoologist studying the flight of a new species of excotic birds your recently descovered...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/2/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-12.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-47.html">There is No One AI Frontier - There Are Two (And That is Good News for Humans)</a></h3>
+<p>A somewhat philosophical thought about the frontier of AI, how many of these there are, and what it means for us humans.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2025-10-18">18/10/2025</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Distributed Computing Based Drugs</h3>
-	<p>How a lot of small and without any computational power particles can make our drugs better? check out and find out</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/1/2021</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-11.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: There is No One AI Frontier - There Are Two (And That is Good News for Humans)" class="download-btn" href="/blog/blog-post-47.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">4 Things To Consider When You User-Testing Your Service</h3>
-	<p>Large or small - few use cases from Facebook user-fitting in 3rd wolrd users from start-up prospective</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/8/2020</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-5.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The math behind the Coronavirus spread</h3>
-	<p>Covid-19 pandemic hit the wolrd at the beginning of 2020 and lead to hundrieds of mathematical models predicting the spread of the pandemic wolrdwide. Here I offer a basic review of some of these methods</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/5/2020</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-6.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Why should you use dotnet core for your next AI project production?</h3>
-	<p>Python, maybe JavaScript are considrued as the leading ML and AI language to go. But, in production you should considr dotnet core... In this post, we explain why</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/5/2020</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-7.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-46.html">Fight Academic Toxicity with Toxic Positivity</a></h3>
+<p>The secret strategy to handle toxic academic individuals.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2025-05-08">8/5/2025</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">3 techniques for a better quality of tagged data for ML tasks.</h3>
-	<p>Current machine learning models require huge amount of data. How can you make assure the quality of your tagged data? Here are three techniques to do so...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/4/2020</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-3.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Fight Academic Toxicity with Toxic Positivity" class="download-btn" href="/blog/blog-post-46.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Daily Issues and Solutions of a Nano-bioinformatic Research</h3>
-	<p>Nano-bioinformatic research is hard. But did you know what are the real daily issues such researchers have? and more importantly, how they solve them and how this effects you?</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/3/2019</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-2.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The History of NLP with the Hebrew Language</h3>
-	<p>In the post, I provide a quick review of the development of NLP technologies alongside the Hebrew language and the problems we have while using NLP in Hebrew.</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/3/2018</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-1.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">3 steps to the medicine of the future</h3>
-	<p>What are the next three steps that should happen when we are talking about nanomedicine in general and medical nanorobotics in particular</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/2/2018</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-4.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-45.html">Write Your Thesis with AI: A Guide for Students</a></h3>
+<p>Stuck staring at a blank thesis page? Ditch the endless all-nighters and discover how AI tools can revolutionize your writing process! From structuring your chapters to polishing your prose, this post reveals the secrets to crafting a compelling and academically sound thesis with the help of your new AI co-author. Get ready to level up your research game!</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2025-04-06">6/4/2025</time>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Medical Nanorobotics - Science or Science Fiction?</h3>
-	<p>Nanorobotics is a new kind of robotics with can be defined as &#x27;The technology of creating machines or robots close to the scale of a nanometre&#x27;...</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/4/2017</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-9.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Write Your Thesis with AI: A Guide for Students" class="download-btn" href="/blog/blog-post-45.html">Read More</a>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">The Connection Between Archery And Programming</h3>
-	<p>This may sound strange but there is actully really intresting connection, you should check it out</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/2/2017</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-10.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel">
-	<h3 class="blog-title">Most interesting people in history knew this fact</h3>
-	<p>Can you pin point the propertise of what making a person interesting? well, we can</p>
-	<div class="personal-row space-between align-items-center mobile-row-breaker">
-		<div class="w-100">
-			<span class="blog-data">1/7/2016</span>
-		</div>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-8.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-44.html">Beyond Todo Lists: My System for Task Management and Prioritization</a></h3>
+<p>Drowning in endless to-do lists and feeling overwhelmed? Discover my comprehensive task management system that goes beyond basic lists, providing the structure and clarity you need to finally take control of your time and get things done!</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2025-03-18">18/3/2025</time>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Beyond Todo Lists: My System for Task Management and Prioritization" class="download-btn" href="/blog/blog-post-44.html">Read More</a>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-43.html">A Guide For AI-Revolutionizing Academic Teaching</a></h3>
+<p>Discover how to transform your teaching approach with AI tools, creating engaging and effective learning experiences in just a few easy steps. Embrace the future of academia and revolutionize your classroom today!</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-11-06">6/11/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: A Guide For AI-Revolutionizing Academic Teaching" class="download-btn" href="/blog/blog-post-43.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-42.html">Introducing - Tracademic!</a></h3>
+<p>Navigating academic submissions can feel like a maze. Researchers juggle multiple deadlines, revisions, and journals, often losing track in the chaos. Tracademic steps in quietly, offering a platform that could be your lifeline—tracking your submissions and deadlines in one neat dashboard. For those who are unfunded or overwhelmed, Tracademic offers a free plan. It's not flashy, but it does what you need: keeps you on top of submission statuses and provides gentle reminders when your papers need attention. Maybe it will not solve all your problems, but it might just help you manage your lab a little better.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-09-27">27/9/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Introducing - Tracademic!" class="download-btn" href="/blog/blog-post-42.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-41.html">[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</a></h3>
+<p>In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI's performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-09-15">15/9/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras" class="download-btn" href="/blog/blog-post-41.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-40.html">Supercharge Your Research: The Best AI Tools Every Scholar Needs</a></h3>
+<p>Discover how cutting-edge tools like Research Kik, Syspace, and ChatGPT are revolutionizing the way scholars generate questions, promote their work, and analyze data. From streamlining literature reviews to enhancing data visualizations, these AI innovations are designed to boost productivity and impact.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-08-29">29/8/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Supercharge Your Research: The Best AI Tools Every Scholar Needs" class="download-btn" href="/blog/blog-post-40.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-39.html">[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide</a></h3>
+<p>This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-08-17">17/8/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide" class="download-btn" href="/blog/blog-post-39.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-35.html">The Biology of Music - Are these fields that different from the AI perspective?</a></h3>
+<p>This article explores the surprising connection between music and biology, revealed through the lens of AI. Discover how AI unlocks the mathematical secrets of music, and how it's used to create virtual musicians and personalize your listening experience.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-07-18">18/7/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Biology of Music - Are these fields that different from the AI perspective?" class="download-btn" href="/blog/blog-post-35.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-38.html">Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps</a></h3>
+<p>Stuck choosing a PhD topic? Feeling lost in a sea of possibilities? This blog post ignites your passion and equips you with a 4-step guide to find the perfect research question that fuels your PhD journey and leads to groundbreaking results.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-07-16">16/7/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps" class="download-btn" href="/blog/blog-post-38.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-36.html">My Five Tips for PhD Students That I Wished I Knew When I Started</a></h3>
+<p>Discover five essential tips for navigating your PhD journey smoothly! In this blog post, I share my five top tips for new PhD students and share my personal experiences of how and when I learned these lessons.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-06-23">23/6/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: My Five Tips for PhD Students That I Wished I Knew When I Started" class="download-btn" href="/blog/blog-post-36.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-34.html">The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia</a></h3>
+<p>In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer's block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-03-03">3/3/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia" class="download-btn" href="/blog/blog-post-34.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-33.html">5 AI Tools That Make Academic Life Easier</a></h3>
+<p>It is not a secret that Artificial Intelligence (AI) has been revolutionizing the world for some time now. However, the release of ChatGPT was a game changer, bringing Large Language Models (LLMs) in a productized and free way to the masses. This amazing tool has also been adopted by academics, whether they admit it or not.  In this context, using AI tools in academia is still debated for multiple moral, legal, and operational reasons.  Nonetheless, the end is clear - we will use AI as we use computers, the internet, and grammar correction models. This is a question of when the old academics will understand they cannot hold the gate closed much longer. Until this happens, in this blog post I quickly present five AI tools you should try out...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2024-01-01">1/1/2024</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 5 AI Tools That Make Academic Life Easier" class="download-btn" href="/blog/blog-post-33.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-32.html">Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully</a></h3>
+<p>Academic collaboration is pivotal for groundbreaking research but comes with unspoken complexities. Negotiating credit, resource distribution, and dynamics is akin to solving a puzzle. Addressing these challenges is crucial for fruitful teamwork. Research indicates early conflicts in authorship credit, highlighting a systemic issue in academia. Strategies include understanding co-authors on a personal level, agreeing on authors' list order, task delegation, and mediation mechanisms. An exit strategy is essential for irreconcilable differences. While effective, these strategies might challenge traditional norms, requiring a balance between pragmatic navigation and academic goodwill. Acknowledging the impact of collaborators, this blog post advocates for constructive collaboration.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2023-09-01">1/9/2023</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully" class="download-btn" href="/blog/blog-post-32.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-31.html">Sustainable Urban Planning: Using Data to Create Greener Cities</a></h3>
+<p>In a rapidly urbanizing world, the pressing challenges of reconciling growth and sustainability are being addressed through data-driven urban planning. This blog post explores how data science is reshaping urban development to create environmentally resilient cities, citing examples such as predictive water demand modeling, IoT-enabled waste collection optimization, and dynamic traffic pattern analysis, while emphasizing future research opportunities for students and researchers in the interdisciplinary field.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2023-08-23">23/8/2023</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Sustainable Urban Planning: Using Data to Create Greener Cities" class="download-btn" href="/blog/blog-post-31.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-30.html">We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</a></h3>
+<p>In this blog-post, we discuss the significant impact that data science and mathematics have had on healthcare research, from precision and personalized medicine to healthcare operations. The use of predictive analytics, data-driven experiment design, and artificial intelligence is providing clinicians and researchers with unique insights that were once unimaginable. We explore several specific examples, such as the use of spatial data about cells to improve treatment protocols, the development of personalized medicine using socio-demographic data, and the usage of pandemic models to predict future outbreaks.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2023-04-11">11/4/2023</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: We are Ready to Unleash the Power of Data Science and Mathematics in Medicine" class="download-btn" href="/blog/blog-post-30.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-29.html">3 Things I learned about Conflicts in Academia</a></h3>
+<p>In this blog-post, I present from a personal point of view an analysis of common sources of conflicts in academic settings and practical strategies for managing them effectively. Through personal experiences and reflections, I identify three main key lessons: the importance of communication, understanding power dynamics, and understanding differences in the objectives of the team members.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2023-02-26">26/2/2023</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 3 Things I learned about Conflicts in Academia" class="download-btn" href="/blog/blog-post-29.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-28.html">Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</a></h3>
+<p>Allocating a parametric distribution to features in tabular data is a well-known problem for all data analysis as this provides a wide range of abilities such as better explainability, generation of new samples, and better picking of classification and regressions models using meta-learning. In this study, we propose a simulated annealing approach to allocate a parametric distribution for features, obtaining the optimal distribution and its parameters. We show that the proposed approach performs on average similar to the commonly used brute force with maximum likelihood approach even for simple distributions such as uniform and normal distributions.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2022-04-01">1/4/2022</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm" class="download-btn" href="/blog/blog-post-28.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-27.html">The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</a></h3>
+<p>Cell-cell interaction models can fairly represent the biological and clinical processes in general and for oncological patients in particular. The current model is starting to take into consideration the spatial effect of cells and organs but much more research should be conducted so we fully understand and be able to model these dynamics.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2022-03-15">15/3/2022</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment" class="download-btn" href="/blog/blog-post-27.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-26.html">Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</a></h3>
+<p>Bioinformatics in general and in the context of medical genomics is a promising field of study which allows us to develop better and more personalized treatments and provide more accurate diagnostics. Computing the distance between DNA sequences is a central task in multiple bioinformatics tasks. From a quick glance, it may seem straightforward to compare the similarity between two vectors. However, it is not as simple as you might think...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-12-05">5/12/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Computing the Distance Between DNA Sequences - Not As Simple As You Might Think" class="download-btn" href="/blog/blog-post-26.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-25.html">Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</a></h3>
+<p>Surgery, chemotherapy, radiotherapy, and hormone therapy are the main common anti-tumor therapeutic approaches...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-11-25">25/11/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy" class="download-btn" href="/blog/blog-post-25.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-24.html">Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy</a></h3>
+<p>Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories increasingly being built from simple rules. We suggest overcoming this gap using computer science methods...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-08-27">27/8/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy" class="download-btn" href="/blog/blog-post-24.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-23.html">Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</a></h3>
+<p>The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period where vaccination was not available, managing the pandemic spread relied on non-pharmaceutical interventions (NPIs). A large number of mathematical models have been proposed to predict the pandemic spread and analyze the influence of various NPIs on multiple scenarios, getting more accurate and sophisticated over time. In this post, we review the latest mathematical models for pandemic spread NPIs and their main limitations. Specifically, the usage of modeling a homogeneous population rather than a heterogeneous one.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-08-21">21/8/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics" class="download-btn" href="/blog/blog-post-23.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-22.html">Black Market Size Estimation Methods Are Stuck In The 90s</a></h3>
+<p>The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other activities managed and controlled by the government. However, the current approach for estimating the size of the black market is based on an idea that no longer holds due to technological shifts. We propose a new approach to perform this task...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-08-01">1/8/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Black Market Size Estimation Methods Are Stuck In The 90s" class="download-btn" href="/blog/blog-post-22.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-21.html">Meta Reinforcement Learning - What Are You?</a></h3>
+<p>Meta Reinforcement Learning sounds cool, doesn't it? Many ignore this subject due to the complicated mathematics involved in any paper or blog post that talks about this subject. But, no more! Meta reinforcement learning in 3 minutes or less.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-07-16">16/7/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Meta Reinforcement Learning - What Are You?" class="download-btn" href="/blog/blog-post-21.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-20.html">AI Agent For The OCTI Board Game</a></h3>
+<p>We developed a digital version of the OCTI board game with three artificial intelligence (AI) players. The first two AI players are based on deterministic algorithms (greedy and MinMax) while the third is based on reinforcement learning (RL) algorithm. We train the RL player based on historical games (offline) and then personalize it using online learning against a specific player. An experiment conducted with five levels of human players shows that the RL is able to win 44% of the time (greedy and MinMax win 14% and 32%, respectively) making it a valid AI player.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-06-14">14/6/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: AI Agent For The OCTI Board Game" class="download-btn" href="/blog/blog-post-20.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-19.html">[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</a></h3>
+<p>Machine learning models are conquering new hilltops every day now and spreading into more fields of life such as medicine, military, life-supporting systems and others which require individuals to put their faith in these models. How can one do so without understanding the model? Explainable Boosting Machine (EBM) is one step towards more interpretable machine learning models...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-06-08">8/6/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Short] A Step Towards Explainable AI - The Explainable Boosting Machine" class="download-btn" href="/blog/blog-post-19.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-18.html">[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python</a></h3>
+<p>4 Auto-ML Libraries to Automate the Machine Learning Pipeline...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-05-13">13/5/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python" class="download-btn" href="/blog/blog-post-18.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-17.html">[Technical Post] Running Python as fast as C code</a></h3>
+<p>Introduction to the just-in-time compilation PyPy compiler for Python...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-05-08">8/5/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical Post] Running Python as fast as C code" class="download-btn" href="/blog/blog-post-17.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-16.html">[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</a></h3>
+<p>A summary of an academic paper proposing a neural network-based algorithm for solving forward and inverse problems for partial differential equations (PDE) in an unsupervised, mesh-free fashion for arbitrary regular domains...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-04-01">1/4/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems" class="download-btn" href="/blog/blog-post-16.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-15.html">The graphs every AI developer must know and their python implementation</a></h3>
+<p>If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-03-15">15/3/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The graphs every AI developer must know and their python implementation" class="download-btn" href="/blog/blog-post-15.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-14.html">Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!</a></h3>
+<p>Are you a junior developer? If so, you probably need portfolio projects to show off your skills. You do not need to look further, pick a lovable game. Here is why...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-03-01">1/3/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!" class="download-btn" href="/blog/blog-post-14.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-13.html">A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</a></h3>
+<p>Do you have an RL project? Is it in an adversarial setting with multiple agents? You should do the following...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-02-15">15/2/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project" class="download-btn" href="/blog/blog-post-13.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-12.html">Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</a></h3>
+<p>Imagine you are a world-class zoologist studying the flight of a new species of exotic birds you recently discovered...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-02-01">1/2/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same" class="download-btn" href="/blog/blog-post-12.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-11.html">Distributed Computing Based Drugs</a></h3>
+<p>How can many small particles, without any computational power, make our drugs better? Check it out and find out.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2021-01-01">1/1/2021</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Distributed Computing Based Drugs" class="download-btn" href="/blog/blog-post-11.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-5.html">4 Things To Consider When User-Testing Your Service</a></h3>
+<p>Large or small - a few use cases, from Facebook user-fitting for 3rd world users to a start-up perspective</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2020-08-01">1/8/2020</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 4 Things To Consider When User-Testing Your Service" class="download-btn" href="/blog/blog-post-5.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-7.html">Why should you use dotnet core for your next AI project production?</a></h3>
+<p>Python, maybe JavaScript are considered the leading ML and AI languages to go with. But, in production you should consider dotnet core... In this post, we explain why.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2020-05-01">1/5/2020</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Why should you use dotnet core for your next AI project production?" class="download-btn" href="/blog/blog-post-7.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-6.html">The math behind the Coronavirus spread</a></h3>
+<p>The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these methods.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2020-05-01">1/5/2020</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The math behind the Coronavirus spread" class="download-btn" href="/blog/blog-post-6.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-3.html">3 techniques for a better quality of tagged data for ML tasks.</a></h3>
+<p>Current machine learning models require huge amounts of data. How can you ensure the quality of your tagged data? Here are three techniques to do so...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2020-04-01">1/4/2020</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 3 techniques for a better quality of tagged data for ML tasks." class="download-btn" href="/blog/blog-post-3.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-2.html">Daily Issues and Solutions of Nano-bioinformatics Research</a></h3>
+<p>Nano-bioinformatics research is hard. But do you know what the real daily issues such researchers face are? And, more importantly, how they solve them and how this affects you?</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2019-03-01">1/3/2019</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Daily Issues and Solutions of Nano-bioinformatics Research" class="download-btn" href="/blog/blog-post-2.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-1.html">The History of NLP with the Hebrew Language</a></h3>
+<p>In the post, I provide a quick review of the development of NLP technologies alongside the Hebrew language and the problems we have while using NLP in Hebrew.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2018-03-01">1/3/2018</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The History of NLP with the Hebrew Language" class="download-btn" href="/blog/blog-post-1.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-4.html">3 steps to the medicine of the future</a></h3>
+<p>What are the next three steps that should happen when we are talking about nanomedicine in general and medical nanorobotics in particular?</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2018-02-01">1/2/2018</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: 3 steps to the medicine of the future" class="download-btn" href="/blog/blog-post-4.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-9.html">Medical Nanorobotics - Science or Science Fiction?</a></h3>
+<p>Nanorobotics is a new kind of robotics which can be defined as 'The technology of creating machines or robots close to the scale of a nanometre'...</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2017-04-01">1/4/2017</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Medical Nanorobotics - Science or Science Fiction?" class="download-btn" href="/blog/blog-post-9.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-10.html">The Connection Between Archery And Programming</a></h3>
+<p>This may sound strange but there is actually a really interesting connection - you should check it out.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2017-02-01">1/2/2017</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Connection Between Archery And Programming" class="download-btn" href="/blog/blog-post-10.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel">
+<h3 class="blog-title"><a class="card-title-link" href="/blog/blog-post-8.html">Most interesting people in history knew this fact</a></h3>
+<p>Can you pinpoint the properties that make a person interesting? Well, we can.</p>
+<div class="personal-row space-between align-items-center mobile-row-breaker">
+<div class="w-100">
+<time class="blog-data" datetime="2016-07-01">1/7/2016</time>
+</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Most interesting people in history knew this fact" class="download-btn" href="/blog/blog-post-8.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
-
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

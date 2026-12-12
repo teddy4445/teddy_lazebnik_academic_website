@@ -1,178 +1,147 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
 <title>When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery | Teddy Lazebnik</title>
 <meta content="As AI systems become capable of generating difficult mathematical proofs, verification may become the bottleneck. How Lean, Mathlib, formal proof, and theorem-proving AI could change the way mathematical knowledge is discovered and trusted." name="description"/>
 <meta content="lazebnik, teddy lazebnik, formal mathematics, theorem proving, Lean, Mathlib, mathematical AI, automated theorem proving, AI reasoning, formal verification" name="keywords"/>
 <meta content="Teddy Lazebnik" name="author"/>
-<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="https://teddylazebnik.com/blog/blog-post-55.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
 <meta content="Teddy Lazebnik" property="og:site_name"/>
-<meta content="When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery | Teddy Lazebnik" property="og:title"/>
-<meta content="As AI systems become capable of generating difficult mathematical proofs, verification may become the bottleneck. How Lean, Mathlib, formal proof, and theorem-proving AI could change the way mathematical knowledge is discovered and trusted." property="og:description"/>
+<meta content="When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery" property="og:title"/>
+<meta content="As AI systems become capable of generating difficult mathematical proofs, verification may become the bottleneck. How Lean, Mathlib, formal proof, and theorem-proving AI could change the way…" property="og:description"/>
 <meta content="https://teddylazebnik.com/blog/blog-post-55.html" property="og:url"/>
-<meta content="summary" name="twitter:card"/>
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
-<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
-<link href="/css/main.css" rel="stylesheet">
-<link href="/css/descriptionTrim.css" rel="stylesheet"/>
-<link href="/css/prism.css" rel="stylesheet"/>
-<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-<script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-<script type="application/ld+json">{
+<meta content="https://teddylazebnik.com/blog/images/og/post-55.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery" property="og:image:alt"/>
+<meta content="2026-08-14" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery" name="twitter:title"/>
+<meta content="As AI systems become capable of generating difficult mathematical proofs, verification may become the bottleneck. How Lean, Mathlib, formal proof, and theorem-proving AI could change the way…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/post-55.jpg" name="twitter:image"/>
+
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery",
   "description": "As AI systems become capable of generating difficult mathematical proofs, verification may become the bottleneck. How Lean, Mathlib, formal proof, and theorem-proving AI could change the way mathematical knowledge is discovered and trusted.",
   "datePublished": "2026-08-14",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-55.html",
   "url": "https://teddylazebnik.com/blog/blog-post-55.html",
-  "image": "https://teddylazebnik.com/blog/images/blog_55_verification_bottleneck.png"
-}</script>
-</link></head>
-<body class="line-numbers">
+  "image": "https://teddylazebnik.com/blog/images/og/post-55.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, formal mathematics, theorem proving, Lean, Mathlib, mathematical AI, automated theorem proving, AI reasoning, formal verification"
+}
+</script>
+</head>
+<body>
 <header class="header" id="header">
 <div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
 <div class="mobile-menu" id="mobile-menu">
 <div class="personal-coloum">
-<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
 <div class="input-group input-group-mobile">
-<input class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
 <span class="input-group-append">
-<button class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
-<i class="fa fa-search"></i>
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
 </button>
 </span>
 </div>
-<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-<!-- start of menu -->
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-</div>
-<div class="mobile-menu-link collapsible">
-<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
 </div>
 </div>
-</div>
-<!-- end of moblie menu-->
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
 <div class="spacer"></div>
-<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-<button aria-controls="navigation" aria-label="Menu" class="hamburger hamburger--collapse" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';" type="button">
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
 <span class="hamburger-box">
 <span class="hamburger-inner"></span>
 </span>
 </button>Teddy Lazebnik</a>
-<!-- start of navigation bar: menus-->
 <div class="collapse navbar-collapse w-100">
 <ul class="nav navbar-nav w-100 nowrap">
-<li class="nav-item menu-main-link active">
-<a class="nav-link collapsible" href="/about.html">About
-				</a>
-</li>
-<li class="nav-item menu-main-link active">
-<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-</li>
-<li class="nav-item menu-main-link active">
-<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-</li>
-<li class="nav-item menu-main-link">
-<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-</li>
-<li class="nav-item menu-main-link">
-<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-</li>
-<li class="nav-item menu-main-link">
-<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-</li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
 </ul>
 </div>
-<!-- end of navigation bar: menus-->
-<!-- start of navigation bar: about and search-->
 <div class="collapse navbar-collapse w-100">
 <ul class="nav navbar-nav ml-auto nowrap">
 <li class="nav-item">
 <div class="input-group">
-<input class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
 <span class="input-group-append">
-<button class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
-<i class="fa fa-search"></i>
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
 </button>
 </span>
 </div>
 </li>
 </ul>
 </div>
-<!-- end of navigation bar: about and search-->
 <div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
 </header>
 <main class="content" id="main_section">
+
 <div class="blog-post-title-background">
 <div class="blog-post-title-container">
 <div class="blog-post-title-section">
 <div class="blog-post-title" id="title">
 <h1>When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</h1>
-<div class="meta-blog-post-title">14/8/2026 ● 10 minutes to read</div>
+<div class="meta-blog-post-title"><time datetime="2026-08-14">14/8/2026</time> ● 10 minutes to read</div>
 </div>
 </div>
 </div>
 </div>
 <div class="academic-papers-container" style="margin-top: 0px;">
 <div class="academic-papers-header-section">
-<div class="blog-post" id="content"><p>Suppose an artificial intelligence produces a proof of an important theorem this afternoon. How long should it take us to trust it?</p>
+<article class="blog-post" id="content">
+<p>Suppose an artificial intelligence produces a proof of an important theorem this afternoon. How long should it take us to trust it?</p>
 <p>For most of mathematical history, the answer has depended on people. A mathematician develops an argument, writes it down, and other mathematicians inspect the reasoning. That social process is one of humanity's most successful systems for producing reliable knowledge. It is also a system with a very human constraint: <b>verification takes time</b>.</p>
 <p>This matters because AI is changing the rate at which mathematical arguments can be generated. The interesting question is no longer only whether an AI can solve a difficult problem. It is whether our methods for <i>checking</i> those solutions can scale at the same speed.</p>
 <p style="text-align: center;">
-<img alt="Schematic of AI proof generation creating a human verification bottleneck" src="/blog/images/blog_55_verification_bottleneck.png" style="min-width: 300px; text-align: center;" width="100%"/>
+<img decoding="async" alt="Schematic of AI proof generation creating a human verification bottleneck" src="/blog/images/blog_55_verification_bottleneck.png" style="min-width: 300px; text-align: center;" width="100%"/>
 </p>
 <p style="text-align: center;"><i>Figure 1. If proof generation scales faster than expert review, verification becomes the scarce resource.</i></p>
 <h2>When Generation Becomes Cheaper Than Verification</h2>
@@ -192,7 +161,7 @@
 <p>At a high level, a theorem in Lean behaves like a type and a proof behaves like a term inhabiting that type. The implementation can provide tactics, automation, search, and convenient syntax, but the trusted core remains comparatively small.</p>
 <p>This produces an important shift. Instead of asking, “Does this proof <i>sound</i> convincing?” we can ask a stricter computational question: “Does this proof object satisfy the formal statement under the rules of the kernel?”</p>
 <p style="text-align: center;">
-<img alt="Schematic showing Lean, Mathlib, and AI feeding the Lean kernel to produce a verified theorem" src="/blog/images/blog_55_formal_trust_stack.png" style="min-width: 300px; text-align: center;" width="100%"/>
+<img loading="lazy" decoding="async" alt="Schematic showing Lean, Mathlib, and AI feeding the Lean kernel to produce a verified theorem" src="/blog/images/blog_55_formal_trust_stack.png" style="min-width: 300px; text-align: center;" width="100%"/>
 </p>
 <p style="text-align: center;"><i>Figure 2. Formal mathematics separates powerful discovery tools from a small trusted verification core.</i></p>
 <h2>Mathlib: When Proofs Become Infrastructure</h2>
@@ -223,7 +192,7 @@
 <p>Humans are good at deciding which questions are meaningful, spotting analogies across domains, inventing definitions, judging whether a theorem matters, and recognizing when a result changes our understanding of a field. Machines are increasingly good at exploring large combinatorial spaces, maintaining exact symbolic state, generating many candidate steps, and repeating a search without fatigue.</p>
 <p>A formal verifier adds a third role: it provides a neutral mechanical checkpoint between creative generation and accepted knowledge.</p>
 <p style="text-align: center;">
-<img alt="Circular schematic of humans asking questions, AI exploring, Lean formalizing, kernels verifying, and Mathlib reusing knowledge" src="/blog/images/blog_55_discovery_loop.png" style="min-width: 300px; text-align: center;" width="100%"/>
+<img loading="lazy" decoding="async" alt="Circular schematic of humans asking questions, AI exploring, Lean formalizing, kernels verifying, and Mathlib reusing knowledge" src="/blog/images/blog_55_discovery_loop.png" style="min-width: 300px; text-align: center;" width="100%"/>
 </p>
 <p style="text-align: center;"><i>Figure 3. The output of one verified proof can become reusable infrastructure for the next discovery cycle.</i></p>
 <p>The loop is powerful because it compounds. A verified theorem enters the library. The enlarged library supports more difficult proofs. Better proofs create better training and search environments. Better systems produce more verified results. The frontier can move without requiring humans to manually inspect every intermediate step.</p>
@@ -248,143 +217,129 @@ Achim, T., Best, A., Der, K., et al. (2025). <a href="https://arxiv.org/abs/2510
 Chen, L., Gu, J., Huang, L., et al. (2025). <a href="https://arxiv.org/abs/2507.23726">Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving</a>. arXiv:2507.23726.<br/>
 Google DeepMind. (2025). <a href="https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/">Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad</a>.
 </p>
+</article>
 </div>
 </div>
-</div>
-<div class="blog-post-next-blogs-background" id="next_read_all">
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
 <div class="blog-post-title-container">
 <div class="blog-post-next-blogs-section">
 <div class="continue_reading" id="next_blogs_title">
-<h3>Continue Reading</h3>
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
 </div>
 <div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
 <div class="academic-papers-panel next-blog-card-size">
 <div class="personal-col w-100 next-post-box-title">
-<h3>Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</h3>
-<div class="meta-blog-next-post-time-element meta-blog-post-title">27/7/2026 ● 8 minutes to read</div>
-<h5>Power laws connect metabolism, lifespan, infrastructure, and urban innovation across very different complex systems.</h5>
+<h3><a class="card-title-link" href="/blog/blog-post-52.html">[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-03-15">15/3/2026</time> ● 9 minutes to read</div>
+<div class="next-post-summary">Stop treating AI as a chatbot and start using it as a development team. In this post, I break down a 2026-ready agentic workflow that orchestrates…</div>
 <div class="w-100 flex-end align-items-center mobile-row-spacer">
-<a class="download-btn" href="/blog/blog-post-54.html">Read More</a>
+<a aria-label="Read more: [Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development" class="download-btn" href="/blog/blog-post-52.html">Read More</a>
 </div>
 </div>
 </div>
 <div class="academic-papers-panel next-blog-card-size">
 <div class="personal-col w-100 next-post-box-title">
-<h3>We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</h3>
-<div class="meta-blog-next-post-time-element meta-blog-post-title">11/4/2023 ● 5 minutes to read</div>
-<h5>How mathematical models, predictive analytics, and artificial intelligence can improve medicine and healthcare operations.</h5>
+<h3><a class="card-title-link" href="/blog/blog-post-54.html">Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-07-27">27/7/2026</time> ● 8 minutes to read</div>
+<div class="next-post-summary">Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? This post explores…</div>
 <div class="w-100 flex-end align-items-center mobile-row-spacer">
-<a class="download-btn" href="/blog/blog-post-30.html">Read More</a>
+<a aria-label="Read more: Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities" class="download-btn" href="/blog/blog-post-54.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-47.html">There is No One AI Frontier - There Are Two (And That is Good News for Humans)</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2025-10-18">18/10/2025</time> ● 6 minutes to read</div>
+<div class="next-post-summary">A somewhat philosophical thought about the frontier of AI, how many of these there are, and what it means for us humans.</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: There is No One AI Frontier - There Are Two (And That is Good News for Humans)" class="download-btn" href="/blog/blog-post-47.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-53.html">The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2026-04-08">8/4/2026</time> ● 6 minutes to read</div>
+<div class="next-post-summary">Can we still trust the transparency of AI? New research shows that two AI agents can hold a secret conversation inside a transcript that looks…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs" class="download-btn" href="/blog/blog-post-53.html">Read More</a>
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
+</aside>
 </main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
+  }
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
 <footer class="footer" id="footer">
-<!-- Footer legal -->
 <div class="footer-container">
 <div class="footer-section">
 <div class="personal-row-col-footer">
 <div class="footer-menu w-100" style="align-content: space-evenly;">
-<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-<h2 id="position">
-					Algorithms Developer &amp; Researcher
-				</h2>
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
 <p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
-				</p>
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
 <div class="personal-row footer-details-icons">
-<img src="/img/footer/email.png" title="email"/>
+<img alt="" src="/img/footer/email.png" title="email"/>
 <p id="email-address">lazebnik.teddy (at) gmail.com</p>
 </div>
 <div class="personal-row footer-details-icons">
-<img src="/img/footer/phone.png" title="phone"/>
+<img alt="" src="/img/footer/phone.png" title="phone"/>
 <p id="phone-number">0545524589</p>
 </div>
 <div class="personal-row">
 <p>Find me on:</p><br/>
 </div>
 <div class="personal-row footer-social">
-<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email">
-<img src="/img/footer/email.png" title="email"/>
-</a>
-<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone">
-<img src="/img/footer/phone.png" title="phone"/>
-</a>
-<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="google profile">
-<img src="/img/footer/google.png" title="google profile"/>
-</a>
-<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-github" title="github profile">
-<img src="/img/footer/linkedin.png" title="linkedin profile"/>
-</a>
-<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-bitbucket" title="github profile">
-<img src="/img/footer/github.png" title="github profile"/>
-</a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
 </div>
 </div>
 <div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
 <div class="footer-bottom-links w-100" style="align-content: space-evenly;">
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
 </div>
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
 </div>
 </div>
 <div class="footer-bottom-links w-100" style="align-content: space-evenly;">
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
 </div>
 <div class="footer-menu w-100">
-<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
 </div>
 </div>
 </div>
@@ -393,54 +348,44 @@ Google DeepMind. (2025). <a href="https://deepmind.google/blog/advanced-version-
 </div>
 <div class="footer-section">
 <div class="personal-row center brand-footer">
-<a href="#" title="An academic website generator">Powered by <img src="/img/logo.png" title="An academic website generator"/></a>
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
 </div>
 <div class="year-logo">
-<span>© 2026 </span>
-<a href="#">Privacy - Terms</a>
+<span>© 2026</span>
 </div>
 </div>
 <div class="alert" id="alert-panel-1">
 <span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
-<div id="cite-alert">
-</div>
+<div id="cite-alert"></div>
 </div>
 <div class="alert" id="alert-panel-2">
 <span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
-<div id="search-alert">
-</div>
+<div id="search-alert"></div>
 </div>
 </footer>
-<script src="/js/search.js"></script>
-<script src="/js/prism.js"></script>
-<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
-  }
-}
+<script defer="" src="/js/search.js"></script>
 
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>

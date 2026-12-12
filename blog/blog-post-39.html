@@ -1,193 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8"/>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-	<title>[Code post] Crafting RL solutions - from simple to hard, a beginners guide | Teddy Lazebnik</title>
-	<meta content="This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We shortly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents." name="description"/>
-	<meta name="keywords" content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog"/>
-	<meta content="Teddy Lazebnik" name="author"/>
-	<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
-	<link rel="canonical" href="https://teddylazebnik.com/blog/blog-post-39.html"/>
-	<meta property="og:type" content="article"/>
-	<meta property="og:site_name" content="Teddy Lazebnik"/>
-	<meta property="og:title" content="[Code post] Crafting RL solutions - from simple to hard, a beginners guide | Teddy Lazebnik"/>
-	<meta property="og:description" content="This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We shortly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents."/>
-	<meta property="og:url" content="https://teddylazebnik.com/blog/blog-post-39.html"/>
-	<meta name="twitter:card" content="summary"/>
-	
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" crossorigin="anonymous" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"/>
-	<link href="/css/main.css" rel="stylesheet">
-	<link href="/css/descriptionTrim.css" rel="stylesheet">
-	<link href="/css/prism.css" rel="stylesheet">
-	<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-	<script>
-	MathJax = {
-	  tex: {
-		inlineMath: [['$', '$'], ['\\(', '\\)']]
-	  }
-	};
-	</script>
-	<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-	<script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/blog/feed.xml" rel="alternate" title="Teddy Lazebnik - Blog" type="application/rss+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,400italic,700|Open+Sans:400,600,700|Roboto:100,200,300,400,500,600,700|Playfair+Display:100,200,300,400,500,600,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+<link href="/css/main.css" rel="stylesheet"/>
+<link href="/css/blog.css" rel="stylesheet"/>
+<title>[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide | Teddy Lazebnik</title>
+<meta content="This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents." name="description"/>
+<meta content="lazebnik, teddy lazebnik, applied computational mathematics, academic blog" name="keywords"/>
+<meta content="Teddy Lazebnik" name="author"/>
+<link href="https://teddylazebnik.com/blog/blog-post-39.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Teddy Lazebnik" property="og:site_name"/>
+<meta content="[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide" property="og:title"/>
+<meta content="This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational…" property="og:description"/>
+<meta content="https://teddylazebnik.com/blog/blog-post-39.html" property="og:url"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide" property="og:image:alt"/>
+<meta content="2024-08-17" property="article:published_time"/>
+<meta content="2026-12-12" property="article:modified_time"/>
+<meta content="Teddy Lazebnik" property="article:author"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide" name="twitter:title"/>
+<meta content="This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational…" name="twitter:description"/>
+<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" name="twitter:image"/>
+<link href="/css/prism.css" rel="stylesheet"/>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "[Code post] Crafting RL solutions - from simple to hard, a beginners guide",
-  "description": "This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We shortly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.",
+  "headline": "[Code post] Crafting RL solutions - from simple to hard, a beginner's guide",
+  "description": "This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.",
   "datePublished": "2024-08-17",
+  "dateModified": "2026-12-12",
   "author": {
     "@type": "Person",
-    "name": "Teddy Lazebnik"
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Teddy Lazebnik",
+    "url": "https://teddylazebnik.com/"
   },
   "mainEntityOfPage": "https://teddylazebnik.com/blog/blog-post-39.html",
-  "url": "https://teddylazebnik.com/blog/blog-post-39.html"
+  "url": "https://teddylazebnik.com/blog/blog-post-39.html",
+  "image": "https://teddylazebnik.com/blog/images/og/default.jpg",
+  "inLanguage": "en",
+  "keywords": "lazebnik, teddy lazebnik, applied computational mathematics, academic blog"
 }
-	</script>
+</script>
 </head>
 <body class="line-numbers">
-	<header class="header" id="header">
-		<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<header class="header" id="header">
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div id="mobile-menu" class="mobile-menu">
-	<div class="personal-coloum">
-		<h2 id="lecturer-name-template">Teddy Lazebnik</h2>
-		<div class="input-group input-group-mobile">
-		  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input" />
-		  <span class="input-group-append">
-			<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button" onclick="searchPage();">
-				<i class="fa fa-search"></i>
-			</button>
-		  </span>
-		</div>
-		
-		<a class="mobile-menu-link-home" href="/">
-			Home
-		</a>
-		
-		<!-- start of menu -->
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/about.html">
-				About 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/publications.html">
-				Publications 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/research.html">
-				Research 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/teaching.html">
-				Courses 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">
-				Lab 
-			</a>
-		</div>
-		<div class="mobile-menu-link collapsible">
-			<a class="mobile-menu-link" href="/blog.html">
-				Blog
-			</a>
-		</div>
-	</div>
+<div class="mobile-menu" id="mobile-menu">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
 </div>
-<!-- end of moblie menu-->
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
 <!-- start of navigation bar-->
-<nav class="navbar navbar-expand-md main-nav">
-	<div class="spacer"></div>
-	<a class="logo navbar-brand order-first order-md-0 mx-0" href="#" onclick="gotoIndex();">
-	<button class="hamburger hamburger--collapse" type="button" aria-label="Menu" aria-controls="navigation" onclick="document.getElementById('mobile-menu').style.marginLeft = '0px';document.getElementById('mobile-menu-bg').style.marginLeft = '0px';">
-	  <span class="hamburger-box">
-		<span class="hamburger-inner"></span>
-	  </span>
-	</button>Teddy Lazebnik</a>
-	<!-- start of navigation bar: menus-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav w-100 nowrap">
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/about.html">About
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/publications.html">Publications
-				</a>
-			</li>
-			<li class="nav-item menu-main-link active">
-				<a class="nav-link collapsible" href="/research.html">Research
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/teaching.html">Courses 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab 
-				</a>
-			</li>
-			<li class="nav-item menu-main-link">
-				<a class="nav-link collapsible" href="/blog.html">Blog
-				</a>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: menus-->
-	<!-- start of navigation bar: about and search-->
-	<div class="collapse navbar-collapse w-100">
-		<ul class="nav navbar-nav ml-auto nowrap">
-			<li class="nav-item">
-				<div class="input-group">
-				  <input class="form-control py-2 border-left-0 border" placeholder="Search" type="search" id="search_input_mobile" />
-				  <span class="input-group-append">
-					<button id="header-search-btn" class="btn btn-outline-secondary border-left-0 border search-menu-btn" type="button"  onclick="searchPage();">
-						<i class="fa fa-search"></i>
-					</button>
-				  </span>
-				</div>
-			</li>
-		</ul>
-	</div>
-	<!-- end of navigation bar: about and search-->
-	<div class="spacer"></div>
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
+<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>Teddy Lazebnik</a>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a aria-current="page" class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
 </nav>
 <!-- end of navigation bar-->
-	</header>
-	<main class="content" id="main_section">
-		<div class="blog-post-title-background">
-			<div class="blog-post-title-container">
-				<div class="blog-post-title-section">
-					<div id="title" class="blog-post-title">
-						<h1>
-[Code post] Crafting RL solutions - from simple to hard, a beginners guide
-</h1>
-						<div class="meta-blog-post-title">18/8/2024 &#9679; 14 minutes to read </div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="academic-papers-container" style="margin-top: 0px;">
-			<div class="academic-papers-header-section">
-				<div id="content" class="blog-post">
-					<p>
+</header>
+<main class="content" id="main_section">
+
+<div class="blog-post-title-background">
+<div class="blog-post-title-container">
+<div class="blog-post-title-section">
+<div class="blog-post-title" id="title">
+<h1>[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide</h1>
+<div class="meta-blog-post-title"><time datetime="2024-08-17">17/8/2024</time> ● 14 minutes to read</div>
+</div>
+</div>
+</div>
+</div>
+<div class="academic-papers-container" style="margin-top: 0px;">
+<div class="academic-papers-header-section">
+<article class="blog-post" id="content">
+<p>
 	This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. 
 	We shortly discuss the foundational concepts of RL, providing a mathematical basis for the applicative (and cool) part.
 	Subsequently, we explore core algorithms, practical considerations, and real-world applications. 
 	By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.
 </p>
 <p>
-	This blog post is stractured as follows. First, we begin by laying down the essential mathematical concepts that underpin RL. 
+	This blog post is structured as follows. First, we begin by laying down the essential mathematical concepts that underpin RL. 
 	Building on this, we explore core RL algorithms, providing insights into their mechanics and applications. 
 	The heart of the post lies in practical considerations, where we address challenges such as reward engineering, feature engineering, and exploration-exploitation trade-offs.
 	To solidify your understanding, we show a gamified code snippets as a use-case.
 </p>
-<h3>Short Intro - RL</h3>
+<h2 class="hl hl-3">Short Intro - RL</h2>
 <p>
 	RL is a subfield of artificial intelligence (AI) where an agent learns to make decisions by interacting with an environment.
 	Unlike supervised learning, where the agent is provided with correct outputs for given inputs, RL agents learn through trial and error, receiving rewards or penalties for their actions. 
@@ -195,12 +157,12 @@
 	To understand RL better, let's break it down into its core components:
 </p>
 <ul>
-	<li><b>Agent:</b>  This is the decision-maker, the entity that learns to interact with the environment. It can be anything from a simple algorithm to a complex neural network.</li>
-	<li><b>Environment:</b> The world in which the agent operates. It presents states, takes actions, and provides feedback in the form of rewards. </li>
-	<li><b>State:</b> A representation of the environment at a particular point in time. It contains all the information the agent needs to make a decision.</li>
-	<li><b>Action:</b> A choice made by the agent to interact with the environment.</li>
-	<li><b>Reward:</b> A numerical value assigned to a state-action pair, indicating the desirability of the outcome.</li>
-	<li><b>Policy:</b> A strategy that maps states to actions, determining what the agent will do in a given situation. </li>
+<li><b>Agent:</b>  This is the decision-maker, the entity that learns to interact with the environment. It can be anything from a simple algorithm to a complex neural network.</li>
+<li><b>Environment:</b> The world in which the agent operates. It presents states, takes actions, and provides feedback in the form of rewards. </li>
+<li><b>State:</b> A representation of the environment at a particular point in time. It contains all the information the agent needs to make a decision.</li>
+<li><b>Action:</b> A choice made by the agent to interact with the environment.</li>
+<li><b>Reward:</b> A numerical value assigned to a state-action pair, indicating the desirability of the outcome.</li>
+<li><b>Policy:</b> A strategy that maps states to actions, determining what the agent will do in a given situation. </li>
 </ul>
 <p>
 	The core process in RL involves an iterative cycle including observation, action, interaction, reward, and learning. 
@@ -210,14 +172,14 @@
 	RL algorithms can be categorized into two primary types: model-free and model-based. Model-free RL agents learn directly from their interactions with the environment, without building an explicit internal representation of it. In contrast, model-based RL agents construct a model of the environment to predict the outcomes of their actions, enabling them to plan and make more informed decisions. Each approach has its strengths and weaknesses, and the choice of method depends on the specific problem and available resources.
 </p>
 <p>
-	Generaly speaking, any RL is a mathematical framework for modeling sequential decision-making problems under uncertainty. It is characterized by the following components:
+	Generally speaking, any RL is a mathematical framework for modeling sequential decision-making problems under uncertainty. It is characterized by the following components:
 </p>
 <ul>
-	<li><b>State Space:</b>  The set of all possible states the system can be in. Denoted as S.</li>
-	<li><b>Action Space:</b>  The set of all possible actions the agent can take in a given state. Denoted as A. </li>
-	<li><b>Transition Probability:</b> The probability of transitioning from state s to state s' by taking action a. Denoted as P(s'|s, a).</li>
-	<li><b>Reward Function:</b> A function that maps state-action pairs to a scalar reward. Denoted as R(s, a).</li>
-	<li><b>Discount Factor:</b> A scalar value between 0 and 1 that determines the importance of future rewards. Denoted as γ.</li>
+<li><b>State Space:</b>  The set of all possible states the system can be in. Denoted as S.</li>
+<li><b>Action Space:</b>  The set of all possible actions the agent can take in a given state. Denoted as A. </li>
+<li><b>Transition Probability:</b> The probability of transitioning from state s to state s' by taking action a. Denoted as P(s'|s, a).</li>
+<li><b>Reward Function:</b> A function that maps state-action pairs to a scalar reward. Denoted as R(s, a).</li>
+<li><b>Discount Factor:</b> A scalar value between 0 and 1 that determines the importance of future rewards. Denoted as γ.</li>
 </ul>
 <p>
 	RL models are based on these components, introducing a mathematical frameworks that combine them under different sets of assumptions and objectives.
@@ -234,7 +196,7 @@
 	Additionally, many real-world problems suffer from sparse rewards, making it difficult for agents to learn effectively due to infrequent positive feedback. 
 	Furthermore, credit assignment, determining which actions contributed to a reward in complex sequences, is a persistent challenge in RL. 
 </p>
-<h3>First example: Tic-Tac-Toe</h3>
+<h2 class="hl hl-3">First example: Tic-Tac-Toe</h2>
 <p>
 	While Tic-Tac-Tor might seem trivial due to its deterministic nature and small state space, it provides a valuable platform to understand core RL concepts.
 	Tic-tac-toe is a simple yet strategic game played on a 3x3 grid. Two players take turns marking spaces in the grid with their respective symbols, typically 'X' and 'O'. The objective is to be the first player to form a continuous line of three of one's own marks horizontally, vertically, or diagonally across the grid. The game ends in a win for one player, a draw if the grid is filled without a winner, or an incomplete game if all spaces are not filled.
@@ -256,8 +218,8 @@
 	To ensure the agent explores different moves and doesn't get stuck in local optima, an epsilon-greedy policy can be used. This means the agent will choose a random action with probability epsilon and the best action according to the Q-table with probability 1-epsilon.
 	By iteratively playing games and updating the Q-table, the agent can learn to play tic-tac-toe optimally. Shall we code it?
 </p>
-<pre class="language-python " style="max-width: 1080px;">
-<code class="language-python ">
+<pre class="language-python" style="max-width: 1080px;">
+<code class="language-python">
 import numpy as np
 
 # Define possible actions (placing an 'X' in an empty cell)
@@ -300,7 +262,7 @@ def get_available_actions(board):
     return [(i, j) for i in range(3) for j in range(3) if board[i, j] == ' ']
 
 def choose_action(state, q_table, epsilon):
-    if np.random.rand() < epsilon:
+    if np.random.rand() &lt; epsilon:
         # Explore: Choose a random action
         return np.random.choice(get_available_actions(state))
     else:
@@ -356,9 +318,9 @@ for episode in range(1000): # I have not tested the value 1000, just as an examp
 <p>
 	While Tic-Tac-Toe is a good starting point, let's explore a more complex examples.
 </p>
-<h3>Second example: Cloud computation allocation</h3>
+<h2 class="hl hl-3">Second example: Cloud computation allocation</h2>
 <p>
-	<b>Problem definition:</b> Let's consider a simplified cloud computing system with two types of servers: small and large.
+<b>Problem definition:</b> Let's consider a simplified cloud computing system with two types of servers: small and large.
 	Jobs arrive with varying computational requirements (small, medium, large). 
 	The goal is to allocate jobs to servers to minimize job completion time while maintaining a reasonable server utilization.
 </p>
@@ -385,8 +347,8 @@ for episode in range(1000): # I have not tested the value 1000, just as an examp
 	The following code provides a basic framework. It will require further refinement, optimization, and hyperparameter tuning for a production-ready solution.
 	Moreover, in real-world settings, the information should be provided from real servers or at least using historical data from such servers.
 </p>
-<pre class="language-python " style="max-width: 1080px;">
-<code class="language-python ">
+<pre class="language-python" style="max-width: 1080px;">
+<code class="language-python">
 # Import Necessary Libraries
 import random
 import numpy as np
@@ -420,7 +382,7 @@ def get_state(num_small_servers, num_large_servers, job_queue):
 
 # Define Action Selection
 def choose_action(state, q_table, epsilon):
-  if np.random.rand() < epsilon:
+  if np.random.rand() &lt; epsilon:
     return random.choice(ACTIONS)
   else:
     return ACTIONS[np.argmax(q_table[state])]
@@ -445,7 +407,7 @@ def calculate_reward(state, action, next_state):
   # Calculate reward components
   # Reward for job completion
   reward_completion = 0
-  if len(job_queue) < len(next_job_queue):
+  if len(job_queue) &lt; len(next_job_queue):
     # Assuming job completion is based on job_queue length reduction
     reward_completion = 10  # Adjust reward value
 
@@ -479,11 +441,11 @@ def train_agent(num_episodes):
       action = choose_action(state, q_table, EPSILON)
 
       # Simulate job arrival
-      if random.random() < JOB_ARRIVAL_RATES['small']:
+      if random.random() &lt; JOB_ARRIVAL_RATES['small']:
         job_queue.append('small')
-      if random.random() < JOB_ARRIVAL_RATES['medium']:
+      if random.random() &lt; JOB_ARRIVAL_RATES['medium']:
         job_queue.append('medium')
-      if random.random() < JOB_ARRIVAL_RATES['large']:
+      if random.random() &lt; JOB_ARRIVAL_RATES['large']:
         job_queue.append('large')
 
       # Simulate job processing and server allocation based on action
@@ -518,7 +480,7 @@ def train_agent(num_episodes):
 <p>
 	In the first two examples, we considered a single RL agent. The next step? lets make a lot of them.
 </p>
-<h3>Third example: Smart Grid Energy Management</h3>
+<h2 class="hl hl-3">Third example: Smart Grid Energy Management</h2>
 <p>
 	We are in the big boys (and girls, and unicorns) area now. So, the task definition is slightly more complex.
 	We aim to optimize the operation of a smart grid system by employing multi-agent RL.
@@ -526,26 +488,26 @@ def train_agent(num_episodes):
 	2) Prevent blackouts or brownouts by balancing supply and demand; 
 	3) Effectively incorporate fluctuating renewable energy generation;
 	4) Optimize energy purchasing and selling for all agents;
-	5) Provide reliable and affordable electricity to end-users. <br>
+	5) Provide reliable and affordable electricity to end-users. <br/>
 	By modeling the smart grid as a multi-agent system, we can explore how decentralized decision-making can lead to improved overall system performance.
 </p>
 <p>
 	Agents in the smart grid system are autonomous entities with their own objectives. Each agent maintains an internal state representing its current condition and capabilities.
 </p>
 <p>
-	<b>Power Plant Agent</b>. 
+<b>Power Plant Agent</b>. 
 	<u>State</u>: Generation level, fuel level, maintenance status, operational costs.
 	<u>Actions</u>: Discrete actions (e.g., increase generation by X%, decrease generation by X%, maintain current level) or continuous actions (generation level as a continuous value).
 	<u>Reward</u>: Profit from energy sales, penalties for unmet demand, fuel costs, operational costs.
 </p>
 <p>
-	<b>Energy Storage Agent</b>. 
+<b>Energy Storage Agent</b>. 
 	<u>State</u>: State of charge (SOC), current power flow (charging/discharging), energy price.
 	<u>Actions</u>: Discrete actions (charge, discharge, idle) or continuous actions (charging/discharging rate).
 	<u>Reward</u>: Profit from arbitrage, penalties for deep discharges, degradation costs.
 </p>
 <p>
-	<b>Demand Response Agent</b>. 
+<b>Demand Response Agent</b>. 
 	<u>State</u>: Current demand, potential demand reduction, price elasticity, customer preferences.
 	<u>Actions</u>: Discrete actions (offer incentive, no incentive) or continuous actions (incentive level).
 	<u>Reward</u>: Revenue from demand response programs, customer satisfaction, grid stability contributions.
@@ -564,10 +526,10 @@ def train_agent(num_episodes):
 	In addition, it can be adapted to various reward structures and environmental dynamics, which can be useful as we do not have a clear definitions of these (the author of this blog post has a healthy self-critic).
 </p>
 <p>
-	<b>Disclaimer</b>: the following code provides a basic framework and will require significant expansion and refinement for a realistic simulation. It focuses on the core components of the environment and agent interactions.
+<b>Disclaimer</b>: the following code provides a basic framework and will require significant expansion and refinement for a realistic simulation. It focuses on the core components of the environment and agent interactions.
 </p>
-<pre class="language-python " style="max-width: 1080px;">
-<code class="language-python ">
+<pre class="language-python" style="max-width: 1080px;">
+<code class="language-python">
 	
 	
 import random
@@ -768,7 +730,7 @@ def train(env, agents, num_episodes, max_steps, batch_size, buffer_size, gamma, 
             actions = [agent.select_action(state[i]) for i, agent in enumerate(agents)]
             next_state, rewards, done, _ = env.step(actions)
             replay_buffer.add(state, actions, rewards, next_state, done)
-            if len(replay_buffer) >= batch_size:
+            if len(replay_buffer) &gt;= batch_size:
                 batch = replay_buffer.sample(batch_size)
                 for agent in agents:
                     agent.update(batch)
@@ -778,232 +740,181 @@ def train(env, agents, num_episodes, max_steps, batch_size, buffer_size, gamma, 
 
 </code>
 </pre>
-
-<h3>Closing remarks</h3>
+<h2 class="hl hl-3">Closing remarks</h2>
 <p>
 	As the field of RL continues to evolve, exciting advancements are being made. Open questions such as balancing exploration and exploitation, addressing sparse rewards, and credit assignment remain active areas of research.
 	In conclusion, this blog post has equipped you with a solid foundation in RL. With the knowledge you have gained, you can begin exploring the exciting potential of RL in various domains and contribute to the development of intelligent autonomous systems.
-	That say, the objective of this blog post is to give you some initial idea and I really reccomend to explore the field much more before you are going ahead and writting your production-ready RL agent.
+	That say, the objective of this blog post is to give you some initial idea and I really recommend to explore the field much more before you are going ahead and writing your production-ready RL agent.
 </p>
-				</div>
-			</div>
-		</div>
-		<div class="blog-post-next-blogs-background" id="next_read_all">
-			<div class="blog-post-title-container">
-				<div class="blog-post-next-blogs-section">
-					<div id="next_blogs_title" class="continue_reading">
-						<h3>Continue Reading</h3>
-					</div>
-				</div>
-				<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
-					<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>The graphs every AI developer must know and their python implementation</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">15/3/2021 &#9679; 7 minutes to read </div>
-		<h5>If you an AI / Machine Learning / Data Science and doing a project, you probabliy should print one or more of these graphs to really understand what i...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-15.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+</article>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>A Step Towards Explainable AI - The Explainable Boosting Machine</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">8/6/2021 &#9679; 2 minutes to read </div>
-		<h5>Machine learning models are concering new hilltops everyday now and sprading into more fields of life such as medicine, miletary, life-supporting syst...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-19.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>Fast Start Your ML Project Using Auto-ML Libraries in Python</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">13/5/2021 &#9679; 3 minutes to read </div>
-		<h5>4 Auto-ML Libraries to Automate Machine Learning Pipeline...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-18.html" class="download-btn">Read More</a>
-		</div>
-	</div>
+<aside aria-labelledby="next_blogs_heading" class="blog-post-next-blogs-background" id="next_read_all">
+<div class="blog-post-title-container">
+<div class="blog-post-next-blogs-section">
+<div class="continue_reading" id="next_blogs_title">
+<h2 class="hl hl-3" id="next_blogs_heading">Continue Reading</h2>
 </div>
-				<div class="academic-papers-panel next-blog-card-size">
-	<div class="personal-col w-100 next-post-box-title">
-		<h3>[Technical Post] Running Python as fast as C code</h3>
-		<div class="meta-blog-next-post-time-element meta-blog-post-title">8/5/2021 &#9679; 3 minutes to read </div>
-		<h5>A summery of an academic paper propoing a neural network-based algorithm for solving forward and inverse problems for partial differential equations (...</h5>
-		<div class="w-100 flex-end align-items-center mobile-row-spacer">
-			<a href="/blog/blog-post-17.html" class="download-btn">Read More</a>
-		</div>
-	</div>
 </div>
-				</div>
-			</div>
-		</div>
-	</main>
-	<footer class="footer" id="footer">
-		<!-- Footer legal -->
-<div class="footer-container">
-	<div class="footer-section">
-		<div class="personal-row-col-footer">
-			<div class="footer-menu w-100" style="align-content: space-evenly;">
-				<h1 id="lecturer-name-id">
-					Teddy Lazebnik
-				</h1>
-				<h2 id="position">
-					Algorithms Developer & Researcher
-				</h2>
-				<p class="footer-description">
-					I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research & production), in Finances, Medical, and Retail verticals.
-				</p>
-				<div class="personal-row footer-details-icons">
-						<img title="email" src="/img/footer/email.png" />
-					<p id="email-address">lazebnik.teddy (at) gmail.com</p>
-				</div>
-				<div class="personal-row footer-details-icons">
-						<img title="phone" src="/img/footer/phone.png" />
-					<p id="phone-number">0545524589</p>
-				</div>
-				<div class="personal-row">
-					<p>Find me on:</p><br>
-				</div>
-				<div class="personal-row footer-social">
-					<a href="mailto:lazebnik.teddy@gmail.com" class="footer-social-icons footer-find-me-mail-and-phone" title="email" id="footer-email">
-						<img title="email" src="/img/footer/email.png" />
-					</a>
-					
-					<a href="tel:+972545524589" class="footer-social-icons footer-find-me-mail-and-phone" title="phone" id="footer-phone">
-						<img title="phone" src="/img/footer/phone.png" />
-					</a>
-					
-					<a href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en" class="footer-social-icons" title="google profile" id="footer-google">
-						<img title="google profile" src="/img/footer/google.png" />
-					</a>
-					
-					<a href="https://www.linkedin.com/in/teddy-lazebnik/" class="footer-social-icons" title="github profile" id="footer-github">
-						<img title="linkedin profile" src="/img/footer/linkedin.png" />
-					</a>
-					<!--
-					<a href="https://bitbucket.org/teddy_lazebnik/" class="footer-social-icons" title="bitbucket profile" id="footer-bitbucket">
-						<img title="bitbucket profile" src="/img/footer/bitbucket.png" />
-					</a>
-					-->
-					<a href="https://github.com/teddy4445" class="footer-social-icons" title="github profile" id="footer-bitbucket">
-						<img title="github profile" src="/img/footer/github.png" />
-					</a>
-				</div>
-			</div>
-			<div class="personal-coloum w-100" style="align-content: space-evenly;" id="footer-menu-row"> 
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/about.html">
-							About
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Biography">
-							Biography
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Personal-projects">
-							Personal Projects
-						</a>
-						<a class="footer-menu-item" href="/about.html?section=Recommended-resources">
-							Recommended resources
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/research.html">
-							Research
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">
-							 Ongoing projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Previous-Projects">
-							 Previous projects
-						</a>
-						<a class="footer-menu-item" href="/research.html?section=Work-with-me">
-							Work with me
-						</a>
-					</div>
-				</div>
-				<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/publications.html">
-							Publication
-						</a>
-						<a class="footer-menu-item" href="/files/sir_review.pdf">
-							Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics
-						</a>
-						<a class="footer-menu-item" href="/files/autoencoder.pdf">
-							Knowledge-integrated autoencoder model
-						</a>
-					</div>
-					<div class="footer-menu w-100">
-						<a class="footer-menu-title" href="/teaching.html">
-							Courses
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=12321">
-							Introduction to Reinforcement Leanring
-						</a>
-						<a class="footer-menu-item" href="/course-page.html?course_id=----">
-							Mathematical aspects and applications of modern cyber
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</div> 
-<div class="footer-section">
-	<div class="personal-row center brand-footer" >
-		<a href="#" title="An academic website generator">Powered by <img title="An academic website generator" src="/img/logo.png" /></a>
-	</div>
-	<div class="year-logo">
-		<span>© 2025 </span>
-		<a href="#">Privacy - Terms</a>
-	</div>
-</div> 
-
-		
-<div class="alert" id="alert-panel-1">
-  <span id="alert-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="cite-alert">
-  </div>
+<div class="blog-post-next-blogs-section next-blog-card-wrapper" id="next_papers">
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-20.html">AI Agent For The OCTI Board Game</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-06-14">14/6/2021</time> ● 17 minutes to read</div>
+<div class="next-post-summary">We developed a digital version of the OCTI board game with three artificial intelligence (AI) players. The first two AI players are based on…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: AI Agent For The OCTI Board Game" class="download-btn" href="/blog/blog-post-20.html">Read More</a>
 </div>
-		
-<div class="alert" id="alert-panel-2">
-  <span id="search-close-btn" class="closebtn" onclick="this.parentElement.style.opacity=0;"></span>
-  <div id="search-alert">
-  </div>
 </div>
-	</footer>
-	<script src="/js/search.js"></script>
-	<script src="/js/prism.js"></script>
-	<script>
-function gotoIndex() {
-  var width = Math.max(
-    document.body.scrollWidth,
-    document.documentElement.scrollWidth,
-    document.body.offsetWidth,
-    document.documentElement.offsetWidth,
-    document.documentElement.clientWidth
-  );
-  if (width > 850) {
-    window.location.replace("/");
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-13.html">A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2021-02-15">15/2/2021</time> ● 6 minutes to read</div>
+<div class="next-post-summary">Do you have an RL project? Is it in an adversarial setting with multiple agents? You should do the following...</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project" class="download-btn" href="/blog/blog-post-13.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-41.html">[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2024-09-15">15/9/2024</time> ● 9 minutes to read</div>
+<div class="next-post-summary">In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: [Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras" class="download-btn" href="/blog/blog-post-41.html">Read More</a>
+</div>
+</div>
+</div>
+<div class="academic-papers-panel next-blog-card-size">
+<div class="personal-col w-100 next-post-box-title">
+<h3><a class="card-title-link" href="/blog/blog-post-28.html">Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</a></h3>
+<div class="meta-blog-next-post-time-element meta-blog-post-title"><time datetime="2022-04-01">1/4/2022</time> ● 8 minutes to read</div>
+<div class="next-post-summary">Allocating a parametric distribution to features in tabular data is a well-known problem for all data analysis as this provides a wide range of…</div>
+<div class="w-100 flex-end align-items-center mobile-row-spacer">
+<a aria-label="Read more: Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm" class="download-btn" href="/blog/blog-post-28.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<script>
+/* Scheduled posts: show elements once their publish time has passed, hide notices then. */
+(function () {
+  var now = Date.now();
+  var show = document.querySelectorAll("[data-publish-at]");
+  for (var i = 0; i < show.length; i++) {
+    if (Date.parse(show[i].getAttribute("data-publish-at")) <= now) { show[i].hidden = false; }
   }
-}
-
+  var hide = document.querySelectorAll("[data-hide-at]");
+  for (var j = 0; j < hide.length; j++) {
+    if (Date.parse(hide[j].getAttribute("data-hide-at")) <= now) { hide[j].hidden = true; }
+  }
+})();
+</script>
+<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<p class="footer-description">
+I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/phone.png" title="phone"/>
+<p id="phone-number">0545524589</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+<script defer="" src="/js/search.js"></script>
+<script defer="" src="/js/prism.js"></script>
+<script>
 (function () {
   var background = document.getElementById("mobile-menu-bg");
   var menu = document.getElementById("mobile-menu");
-
-  if (background && menu) {
-    background.onclick = function () {
-      menu.style.marginLeft = "-320px";
-      background.style.marginLeft = "100%";
-    };
-
-    menu.onclick = function (event) {
+  var hamburger = document.getElementById("hamburger-btn");
+  if (!background || !menu) { return; }
+  if (hamburger) {
+    hamburger.addEventListener("click", function (event) {
+      event.preventDefault();
       event.stopPropagation();
-    };
+      menu.style.marginLeft = "0px";
+      background.style.marginLeft = "0px";
+    });
   }
+  background.onclick = function () {
+    menu.style.marginLeft = "-320px";
+    background.style.marginLeft = "100%";
+  };
+  menu.onclick = function (event) {
+    event.stopPropagation();
+  };
 })();
 </script>
 </body>
