@@ -17,6 +17,27 @@ else // code for IE6, IE5
 }
 // end - globals //
 
+// Pre-rendered pages (see _tools/prerender.py) ship with their content already
+// in the HTML so search engines can read it without running JavaScript. The
+// original, empty page skeleton is kept in <template id="prerender-shell">.
+// Put it back before any page script runs, so the scripts build the page and
+// attach their event handlers exactly as they always did. This runs in the
+// same task as the page scripts, so the browser never paints the empty skeleton.
+(function restorePrerenderShell()
+{
+	var shell = document.getElementById("prerender-shell");
+	if (!shell)
+	{
+		return;
+	}
+	var target = document.getElementById(shell.getAttribute("data-target") || "main_section");
+	if (target)
+	{
+		target.innerHTML = shell.innerHTML;
+	}
+	shell.parentNode.removeChild(shell);
+})();
+
 // abstract class that each page implements to get dynamic data from the server side
 class PageRender
 {

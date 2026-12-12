@@ -18,7 +18,7 @@ class ResearchTeamMember extends Element
 	{
 		let html = '<div class="member-card">';
 
-		html += '<div class="member-properties"><img class="member-pesonal-img member-link-icon" src="/img/research/person-image.png" alt="personal-image"><h5 class="member-details">' + this.name + ", " + this.title + '</h5></div>';
+		html += '<div class="member-properties"><img class="member-pesonal-img member-link-icon" src="/img/research/person-image.png" alt="personal-image"><h5 class="member-details" aria-level="3">' + this.name + ", " + this.title + '</h5></div>';
 
 		html += '<div class="member-properties role-properties"><img class="role-pesonal-img role-link-icon" src="/img/research/suitcase-image.png" alt="personal-image"><p class="member-role">' + this.role + '</p></div>';
 

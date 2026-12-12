@@ -71,7 +71,7 @@ class ResearchProject extends Element
 
 	_createResearchTitleSection() 
 	{
-		return '<div class="research-title space-between"><h3 class="content-title">' + this.name +
+		return '<div class="research-title space-between"><h3 class="content-title" aria-level="2">' + this.name +
 		'</h3><p class="research-duration">[' + this.start_month + '/' + this.start_year + 
 		' - ' + this.end_month + '/' + this.end_year + ']</p></div><hr class="blue-hr">';
 	}

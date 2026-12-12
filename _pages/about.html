@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- technical meta -->
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" /> <!-- end - technical meta -->
+
+	<!-- seo -->
+		<title>About | Prof. Teddy Lazebnik</title>
+		<meta content="Biography, contact details, personal projects and recommended resources of Teddy Lazebnik, Assistant Professor at the University of Haifa and Jönköping University." name="description"/>
+		<meta content="Teddy Lazebnik" name="author"/>
+		<link href="https://teddylazebnik.com/about.html" rel="canonical"/>
+		<meta content="website" property="og:type"/>
+		<meta content="Teddy Lazebnik" property="og:site_name"/>
+		<meta content="About | Prof. Teddy Lazebnik" property="og:title"/>
+		<meta content="Biography, contact details, personal projects and recommended resources of Teddy Lazebnik, Assistant Professor at the University of Haifa and Jönköping University." property="og:description"/>
+		<meta content="https://teddylazebnik.com/about.html" property="og:url"/>
+		<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+		<meta content="1200" property="og:image:width"/>
+		<meta content="630" property="og:image:height"/>
+		<meta content="summary_large_image" name="twitter:card"/>
+		<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+		<!-- end - seo -->
+
+	<!-- css -->
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+	<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet" />
+	<link href="/css/main.css" rel="stylesheet">
+	<link href="/css/course-page.css" rel="stylesheet">
+	<link href="/css/tabs.css" rel="stylesheet">
+	<link href="/css/about.css" rel="stylesheet">
+	<!-- end - css -->
+
+	<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "@id": "https://teddylazebnik.com/about.html#webpage",
+ "url": "https://teddylazebnik.com/about.html",
+ "name": "About Teddy Lazebnik",
+ "isPartOf": {
+  "@id": "https://teddylazebnik.com/#website"
+ },
+ "mainEntity": {
+  "@type": "Person",
+  "@id": "https://teddylazebnik.com/#person",
+  "name": "Teddy Lazebnik",
+  "honorificPrefix": "Prof.",
+  "jobTitle": "Assistant Professor",
+  "url": "https://teddylazebnik.com/",
+  "image": "https://teddylazebnik.com/img/personal_image.png",
+  "worksFor": [
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Haifa",
+    "url": "https://www.haifa.ac.il/"
+   },
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "Jönköping University",
+    "url": "https://ju.se/en.html"
+   }
+  ],
+  "sameAs": [
+   "https://orcid.org/0000-0002-7851-8147",
+   "https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en",
+   "https://cris.haifa.ac.il/en/persons/teddy-lazebnik/",
+   "https://ju.se/en/personinfo.html?sign=LAZTED",
+   "https://www.linkedin.com/in/teddy-lazebnik",
+   "https://github.com/teddy4445"
+  ]
+ }
+}
+	</script>
+</head>
+<body>
+	<!-- header -->
+	<header class="header" id="header">
+	</header>
+	<!-- end - header -->
+
+	<!-- main content -->
+	<main class="content" id="main_section">
+		<div class="page-container">
+			<!-- personal details section - start -->
+			<div class="personal-row">
+				<div class="w-100">
+					<div class="personal-coloum" id="lecturer_title">
+						<div class="page_title">About</div>
+						<h1 id="lecturer_name"></h1>
+						<h2 id="lecturer_position"></h2>
+					</div>
+					<div id="personal-data" class="personal-row-col space-between">
+						<div id="contacts" class="w-100"></div>
+						<div id="lecturer_location" class="">
+							<table class="info-table" id="info-table">
+								<tr>
+									<th class="icon-cell" id="organization"></th>
+									<th class="icon-cell" id="room"></th>
+									<th class="icon-cell" id="hours"></th>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div id="personal-data-mobile" class="personal-row-col space-between">
+						<div id="info-icon" class="info-icon"></div>
+						<div id="lecturer_location_mobile"></div>
+						<div id="contacts-mobile"></div>
+					</div>
+				</div>
+			</div>
+
+			<div id="tabs" class="tabs"></div>
+			<!-- about section -->
+			<div class="body-section" id="about_section">
+				<img class="personal-image" src="/img/personal_image-600.webp" alt="Teddy Lazebnik"
+					id="personal_image" />
+				<p class="bio-text" id="bio_text"></p>
+			</div>
+			<!-- end - about section -->
+			<!-- projects section -->
+			<div class="body-section personal-row space-between" id="projects_section">
+				<div id="topics">
+					<ul id="topics_list"></ul>
+				</div>
+				<div id="projects_cards"></div>
+			</div>
+			<!-- end - projects section -->
+			<!-- resources section -->
+			<div class="body-section">
+				<a id="filter-btn"></a>
+				<p id="filter_by">Filter by:</p>
+				<div class="resources-filters" id="resources_filters">
+					<form>
+						<div class="personal-row wrap">
+
+							<select aria-label="Filter by topic" id="topic-filter" onfocus="this.selectedIndex=0;" class="minimal">
+								<option>Topic</option>
+							</select>
+
+
+							<select aria-label="Filter by type" id="type-filter" onfocus="this.selectedIndex=0;" class="minimal">
+								<option>Type</option>
+							</select>
+
+
+							<select aria-label="Filter by year" id="year-filter" onfocus="this.selectedIndex=0;" class="minimal">
+								<option>Year</option>
+							</select>
+							<div><a aria-label="Reset filters" id="reset-btn"></a></div>
+						</div>
+					</form>
+
+				</div>
+				<div id="resources_section"></div>
+			</div>
+			<!-- end - resources section -->
+	</main>
+	<!-- end - main content -->
+
+	<!-- footer -->
+	<footer class="footer" id="footer">
+	</footer>
+	<!-- end - footer -->
+
+	<!-- js -->
+	<script src="/js/vendor/jquery-3.8.0.slim.min.js"></script>
+	<script src="/js/vendor/bootstrap-4.6.2.bundle.min.js"></script>
+	<script src="/js/main.js"> </script>
+	<script src="/js/search.js"> </script>
+	<script src="/js/pages/about.js" type="module"> </script>
+	<script>
+
+	</script>
+	<!-- end - js -->
+</body>
+
+</html>

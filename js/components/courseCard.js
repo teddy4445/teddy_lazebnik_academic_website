@@ -23,7 +23,7 @@ class CourseCard extends Element
 		+'<div id="course-card-header" class="course-card-header-hard">'
 		+'<h3 id="course-title">'+this.name+'</h3>'
 		+'<div id="semester-info"class="personal-row"">'
-		+'<p id="card-semeter" class="semester">Semster '+this.semester+'  </p>'
+		+'<p id="card-semeter" class="semester">Semester '+this.semester+'  </p>'
 		+'<p class="card-year semester">'
 		+'<svg width="1" height="24" viewBox="0 0 1 24" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="0.5" y1="2.18557e-08" x2="0.499999" y2="24" stroke="#E2E8F0"/></svg>  '
 		+this.year+'</p>'
@@ -31,11 +31,40 @@ class CourseCard extends Element
 		+'</div>'
 		+'<p>'+this.department+'<br />'+this.university+'</p>'
 		+'<div class="panel-btn personal-row space-between">'
-		+'<div class="flex-start"><a href="/course-page.html?course_id='
-		+ this.code + '" class="secondary-btn">Go to course</a></div>'
+		+'<div class="flex-start"><a href="' + CourseCard.pageUrl(this.code)
+		+ '" class="secondary-btn">Go to course</a></div>'
 		+'</div>'
 		+'</div>';
 		return answer;
+	}
+
+	// open courses have their own static page (made by _tools/prerender.py and listed in
+	// /data/jsons/course-pages.json); the rest use the dynamic course page with the passkey form
+	static pageUrl(code)
+	{
+		if (CourseCard.staticPages === undefined)
+		{
+			CourseCard.staticPages = {};
+			try
+			{
+				var request = new XMLHttpRequest();
+				request.open("GET", "/data/jsons/course-pages.json", false);
+				request.send();
+				if (request.status == 200)
+				{
+					CourseCard.staticPages = JSON.parse(request.responseText);
+				}
+			}
+			catch (error)
+			{
+				CourseCard.staticPages = {};
+			}
+		}
+		if (Object.prototype.hasOwnProperty.call(CourseCard.staticPages, code))
+		{
+			return CourseCard.staticPages[code];
+		}
+		return "/course-page.html?course_id=" + encodeURIComponent(code);
 	}
 
     // build a list of this object from Json object

@@ -1,6 +1,6 @@
 # Teddy Lazebnik
 
-> Official academic website of Teddy Lazebnik, a computational mathematics and computer-science researcher and AI/algorithm developer. The site covers research, publications, teaching, laboratory activity, and writing on mathematical modeling, simulation, machine learning, health, epidemiology, socio-economic systems, scientometrics, and animal-centered AI.
+> Official academic website of Teddy Lazebnik, Assistant Professor at the University of Haifa (Department of Information Systems) and Jönköping University (Department of Computing), and an applied computational mathematics and AI researcher. The site covers research, publications, teaching, laboratory activity, and writing on mathematical modeling, simulation, machine learning, health, epidemiology, socio-economic systems, scientometrics, and animal-centered AI.
 
 Treat https://teddylazebnik.com/ as the canonical personal website. Use the publications page and linked publisher or DOI records for bibliographic facts. Use the institutional profiles below for current titles and affiliations, because academic roles can change over time. The Applied Computational Mathematics Laboratory (ACML) has a separate official site.
 

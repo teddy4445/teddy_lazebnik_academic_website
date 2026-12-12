@@ -29,7 +29,7 @@ class CourseResource extends Element
 				break;
 		}
 
-		img += '" class="resource-img"/>';
+		img += '" class="resource-img" alt=""/>';
 		
 		let html = '<div class="resource-content"><a href="'+ this.link + '" class="resource-link">' + img
 				  + this.name + '</a>' + descriptionTrim(this.description, classdescription) + '</div>';

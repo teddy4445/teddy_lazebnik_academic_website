@@ -6,11 +6,9 @@ import { Icons } from '/js/components/icons.js';
 import { addCollapseFunction, descriptionTrim } from '/js/descriptionSlicer.js';
 
 // Data file paths
-let UPDATES_TEXT = "/data/notifications.txt"
 let LECTURE_INFO_JSON = "/data/jsons/lecturer.json";
 let INDEX_JSON = "/data/jsons/index.json";
 
-const notificationsArray = [];
 
 /*
 	Single instance class to build Index page with dynamic content from JSONS from the server
@@ -25,7 +23,6 @@ class Index extends PageRender
 	// just gather all the build of all the sections in the page - one per call to the server side
 	static build()
 	{
-		Index.buildeNotifications();
 		Index.buildePersonalPanel();
 		Index.buildePageContent();
 		
@@ -33,63 +30,6 @@ class Index extends PageRender
 	}
 	
 	/* build section functions */
-	
-	static buildeNotifications()
-	{
-		var container_id = "update-container";
-		try
-		{
-			Index.loadFileFromServer(UPDATES_TEXT);
-			var txtObj = retrivedData;
-			var notificationLines = txtObj.split("\n");
-			
-			notificationsArray.push(...notificationLines);
-
-			var notificationHtml = "";
-			if (notificationLines.length > 0 && notificationLines[0] != "")
-			{
-				for (var notificationIndex = 0; notificationIndex < notificationLines.length; notificationIndex++)
-				{
-					// extract the date from the line
-					var splitNotificationLine = notificationLines[notificationIndex].split(" ");
-					var date = splitNotificationLine[0];
-					// join the rest of the line
-					var line = splitNotificationLine.slice(1).join(" ");
-					
-					notificationHtml += '<div class="carousel-cell"><div class="update-panel"><div class="update-text"><span class="update-date"> update ' + date + '</span><br> <span class="update-message">' + line + '</span></div></div></div>';
-				}
-				document.getElementById("updates-panel").innerHTML = notificationHtml;
-				// slice according to window size
-				// changeNotificationLength();
-				
-				if (notificationLines.length == 1)
-				{
-					setTimeout(function() 
-					{
-						  var flickity_button = document.getElementsByClassName("flickity-button");
-						  for (var i = 0; i < flickity_button.length; i++) 
-						  {
-							  flickity_button[i].style.display = "none";
-						  }
-						  var flickity_dots = document.getElementsByClassName("flickity-page-dots");
-						  for (var i = 0; i < flickity_dots.length; i++) 
-						  {
-							  flickity_dots[i].style.display = "none";
-						  }
-					}, 10);
-				}
-			}
-			else
-			{
-				document.getElementById(container_id).style.display = "none";
-			}
-		}
-		catch (error)
-		{
-			console.log("Error at Index.buildeNotifications saying: " + error);
-			document.getElementById("update-container").style.display = "none";
-		}
-	}
 	
 	static buildePersonalPanel()
 	{
@@ -100,6 +40,11 @@ class Index extends PageRender
 			var jsonObj = retrivedData;
 			document.getElementById("lecturer-name").innerHTML = jsonObj["name"];
 			document.getElementById("lecture_position").innerHTML = jsonObj["position"];
+			var taglineElement = document.getElementById("lecturer-tagline");
+			if (taglineElement && jsonObj["tagline"])
+			{
+				taglineElement.textContent = jsonObj["tagline"];
+			}
 			var addressesHtml = "<div class='lecturer-info'> ";
 			var addressesMobileHtml = "";
 			addressesHtml += "<span>" + Icons.indexDesktopInfo() + "</span> ";
@@ -112,7 +57,6 @@ class Index extends PageRender
 			addressesHtml+="</div></div>"
 			document.getElementById("lecture_address").innerHTML += addressesHtml;
 			document.getElementById("mobile-place-data").innerHTML += addressesMobileHtml;
-			document.getElementById("lecture_phone").innerHTML += jsonObj["phone"];
 			document.getElementById("lecture_email").innerHTML += jsonObj["email"];
 			
 			// create contact icons (mail, facebook etc)
@@ -153,6 +97,7 @@ class Index extends PageRender
 		  let elem_mob = document.createElement("A");
 		  elem_mob.href = cv;
 		  elem_mob.innerHTML = Icons.cv();
+		  elem_mob.setAttribute("aria-label", "Download CV");
 		  elem_mob.classList.add("social-icon");
 		  elem_mob.classList.add("no-show-desktop");
 		  mobileContacts.appendChild(elem_mob);
@@ -161,15 +106,17 @@ class Index extends PageRender
 		if(email != ""){
 		   let elem_mob = document.createElement("A");
 		   elem_mob.innerHTML = Icons.mail_mobile();
+		   elem_mob.setAttribute("aria-label", "Email");
 		   elem_mob.href = "mailto:" + email;
 		   elem_mob.classList.add("social-icon");
 		   elem_mob.classList.add("no-show-desktop")
 		   mobileContacts.appendChild(elem_mob);
 		}
 
-		if(phone != ""){
+		if(phone){
 		  let elem_mob = document.createElement("A");
 		  elem_mob.innerHTML = Icons.phone();
+		  elem_mob.setAttribute("aria-label", "Phone");
 		  elem_mob.href = "tel:" + phone;
 		  elem_mob.classList.add("social-icon");
 		  elem_mob.classList.add("no-show-desktop")
@@ -180,6 +127,7 @@ class Index extends PageRender
 		if(linkedin != ""){
 		  let linkedinIcon = document.createElement("A");
 		  linkedinIcon.innerHTML = Icons.linkedin();
+		  linkedinIcon.setAttribute("aria-label", "LinkedIn");
 		  linkedinIcon.classList.add("social-icon");
 		  linkedinIcon.href = linkedin;
 		  mobileContacts.appendChild(linkedinIcon);
@@ -188,6 +136,7 @@ class Index extends PageRender
 		if(google != ""){
 		  let googleIcon = document.createElement("A");
 		  googleIcon.innerHTML = Icons.google();
+		  googleIcon.setAttribute("aria-label", "Google Scholar");
 		  googleIcon.classList.add("social-icon");
 		  googleIcon.href = google;
 		  mobileContacts.appendChild(googleIcon);
@@ -196,6 +145,7 @@ class Index extends PageRender
 		if(facebook != ""){
 			let fbIcon = document.createElement("A");
 			fbIcon.innerHTML = Icons.about_facebook();
+			fbIcon.setAttribute("aria-label", "Facebook");
 			fbIcon.classList.add("social-icon");
 			fbIcon.href = facebook;
 			mobileContacts.appendChild(fbIcon);
@@ -249,7 +199,7 @@ class Index extends PageRender
 			}
 			if (jsonObj["currentProjects"].length == 0)
 			{
-				document.getElementById("current_publications_header").style.display = "none";
+				document.getElementById("current_projects_header").style.display = "none";
 			}
 		}
 		catch (error)
@@ -264,35 +214,6 @@ class Index extends PageRender
 // run the class build on page load
 Index.build();
 
-window.addEventListener('resize', Index.buildeNotifications);
 
-function changeNotificationLength() {
-	var notifications = document.getElementsByClassName('update-message');
-
-	for(let i = 0; i < notificationsArray.length; i++) {
-		var text = notificationsArray[i];
-		if(window.innerWidth >= 850) { // desktop size
-			if(text.length > 200) {
-				text = text.slice(0, 200) + '...\t <a id="update-link">Read More</a> ';
-				notifications[i].innerHTML = text;
-			}
-		} else {
-			if(window.innerWidth < 850) {
-				if(text.length > 100) {
-					text = text.slice(0, 100) + '...\t <a id="update-link">Read More</a> ';
-					notifications[i].innerHTML = text;
-				}
-			}
-			if(window.innerWidth < 470) { // phone size
-				if(text.length > 30) {
-					text = text.slice(0, 30) + '...\t <a id="update-link">Read More</a> ';
-					notifications[i].innerHTML = text;
-				}
-			}
-		}
-	}
-}
-
-// window.addEventListener('resize', changeNotificationLength);
 
 export { Index };

@@ -25,6 +25,15 @@ class CoursePage extends PageRender {
 		try {
 			var getParms = PageRender.readGetPrams();
 			this.course_code = getParms.get("course_id");
+			if (this.course_code == null)
+			{
+				// static course pages (courses/*.html) name their course in a meta tag
+				var courseMeta = document.querySelector('meta[name="course-id"]');
+				if (courseMeta)
+				{
+					this.course_code = courseMeta.getAttribute("content");
+				}
+			}
 			this.course_password = ''+getParms.get("course_password");
 		}
 		catch (error) {
@@ -69,6 +78,7 @@ class CoursePage extends PageRender {
 		if (!found_course) // if no one of the courses is the one we needed - this is an error, go to the teaching page
 		{
 			this._redirectBack();
+			return;
 		}
 
 		// remove alert as they not in use and can make problems
@@ -76,7 +86,9 @@ class CoursePage extends PageRender {
 	}
 
 	build() {
-		
+		if (this.data == null) {
+			return; // unknown course: _redirectBack() is already moving to the teaching page
+		}
 		if ((this.data.passkey == "") || (this.data.passkey == this.course_password))
 		{
 			// this.buildBreadcrumb();
@@ -120,9 +132,9 @@ class CoursePage extends PageRender {
 
 		try {
 			var html = '<div class="main-header-page"><h1>'
-				+ this.data.name + '</h1><div class="header-detail"><div class="item-detail"><img class="course-detail-img" src="/img/mdi_school.png"><p>'
-				+ this.data.code + '</p></div><div class="item-detail"><img class="course-detail-img" src="/img/mdi_access_time.png"><p>Semester '
-				+ this.data.semester + '</p></div><div class="item-detail"><img class="course-detail-img" src="/img/mdi_place.png"><div class=".personal-coloum"><p>'
+				+ this.data.name + '</h1><div class="header-detail"><div class="item-detail"><img class="course-detail-img" alt="" src="/img/mdi_school.png"><p>'
+				+ this.data.code + '</p></div><div class="item-detail"><img class="course-detail-img" alt="" src="/img/mdi_access_time.png"><p>Semester '
+				+ this.data.semester + '</p></div><div class="item-detail"><img class="course-detail-img" alt="" src="/img/mdi_place.png"><div class=".personal-coloum"><p>'
 				+ this.data.university + '</p><p>'
 				+ this.data.location_class + '</p></div></div></div><div class="personal-row">';
 
@@ -134,9 +146,9 @@ class CoursePage extends PageRender {
 			//mobile version
 			html += '<div class="main-header-page-mobile"><h1>' + this.data.name + '</h1>' +
 				'<div class="header-detail">' +
-				'<div id="education" class="item-detail-mobile">' + Icons.education_hat() + '</div>' +
-				'<div id="place" class="item-detail-mobile">' + Icons.location() + '</div>' +
-				'<div id="hours" class="item-detail-mobile">' + Icons.course_clock() + '</div>' +
+				'<div id="education" class="item-detail-mobile" aria-label="Course number">' + Icons.education_hat() + '</div>' +
+				'<div id="place" class="item-detail-mobile" aria-label="Location">' + Icons.location() + '</div>' +
+				'<div id="hours" class="item-detail-mobile" aria-label="Semester">' + Icons.course_clock() + '</div>' +
 				'</div>';
 
 			html += this.setUpperDataPanel() + '</div>';
@@ -240,14 +252,14 @@ class CoursePage extends PageRender {
 	// check if we need the new icon or not, if we do - just give the HTML
 	_addNewTagIfNeeded(resourceDate) {
 		if (resourceDate > this.last_visit) {
-			return '<img src="./img/new-resource.png" class="new-resource-icon" />';
+			return '<img src="/img/new-resource.png" class="new-resource-icon" />';
 		}
 		return ""; // if we don't need to - just return empty string into the html
 	}
 
 	// redicrect to the teaching page
 	_redirectBack() {
-		window.location.replace(window.location.hostname + "/teaching.html");
+		window.location.replace("/teaching.html");
 	}
 
 	// end - help functions //

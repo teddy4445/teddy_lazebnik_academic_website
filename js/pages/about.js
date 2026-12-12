@@ -191,6 +191,8 @@ class About extends PageRender
 			return null;
 		}
 		let topics_list = document.getElementById("topics_list");
+		topics_list.setAttribute("role", "tablist");
+		topics_list.setAttribute("aria-label", "Project topics");
 		
 		let topicArr = [];
 		const topicIter = topics.values();
@@ -198,13 +200,18 @@ class About extends PageRender
 		{
 			let t = document.createElement("LI");
 			t.classList.add("topic");
+			t.setAttribute("role", "tab");
+			t.setAttribute("tabindex", "0");
+			t.setAttribute("aria-selected", topicArr.length == 0 ? "true" : "false");
 			let text = topicIter.next().value;
 			t.addEventListener("click", () => {
 				let allTopics = document.getElementsByClassName("topic");
 				for(let i = 0; i < allTopics.length; i++){
 					allTopics[i].classList.remove("active-topic");
+					allTopics[i].setAttribute("aria-selected", "false");
 				}
 				t.classList.add("active-topic");
+				t.setAttribute("aria-selected", "true");
 				this.buildProjects(lecturerObj, text, true)
 			});
 			t.innerHTML = text;
@@ -239,6 +246,7 @@ class About extends PageRender
 		  let elem_mob = document.createElement("A");
 		  elem_mob.href = cv;
 		  elem_mob.innerHTML = Icons.cv();
+		  elem_mob.setAttribute("aria-label", "Download CV");
 		  elem_mob.classList.add("social-icon");
 		  mobileContacts.appendChild(elem_mob);
 		}
@@ -250,18 +258,20 @@ class About extends PageRender
 
 		   let elem_mob = document.createElement("A");
 		   elem_mob.innerHTML = Icons.mail_mobile();
+		   elem_mob.setAttribute("aria-label", "Email");
 		   elem_mob.href = "mailto:" + email;
 		   elem_mob.classList.add("social-icon");
 		   mobileContacts.appendChild(elem_mob);
 		}
 
-		if(phone != ""){
+		if(phone){
 		  let elem = document.createElement("P");
 		  elem.innerHTML = Icons.phone() + " " +  phone;
 		  contacts.appendChild(elem);
 
 		  let elem_mob = document.createElement("A");
 		  elem_mob.innerHTML = Icons.phone();
+		  elem_mob.setAttribute("aria-label", "Phone");
 		  elem_mob.href = "tel:" + phone;
 		  elem_mob.classList.add("social-icon");
 		  mobileContacts.appendChild(elem_mob);
@@ -271,6 +281,7 @@ class About extends PageRender
 		if(linkedin != ""){
 		  let linkedinIcon = document.createElement("A");
 		  linkedinIcon.innerHTML = Icons.linkedin();
+		  linkedinIcon.setAttribute("aria-label", "LinkedIn");
 		  linkedinIcon.classList.add("social-icon");
 		  linkedinIcon.href = linkedin;
 		  contacts.appendChild(linkedinIcon);
@@ -280,6 +291,7 @@ class About extends PageRender
 		if(google != ""){
 		  let googleIcon = document.createElement("A");
 		  googleIcon.innerHTML = Icons.google();
+		  googleIcon.setAttribute("aria-label", "Google Scholar");
 		  googleIcon.classList.add("social-icon");
 		  googleIcon.href = google;
 		  contacts.appendChild(googleIcon);
@@ -289,6 +301,7 @@ class About extends PageRender
 		if(facebook != ""){
 			let fbIcon = document.createElement("A");
 			fbIcon.innerHTML = Icons.about_facebook();
+			fbIcon.setAttribute("aria-label", "Facebook");
 			fbIcon.classList.add("social-icon");
 			fbIcon.href = facebook;
 			contacts.appendChild(fbIcon);

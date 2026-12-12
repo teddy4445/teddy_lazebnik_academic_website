@@ -13,6 +13,7 @@ class Tabs
             let section = document.createElement("DIV");
             section.id = "tabs-bar";
             section.classList.add("tabs-bar");
+            section.setAttribute("role", "tablist");
 
             document.getElementById("tabs").appendChild(section);
 		}
@@ -34,7 +35,7 @@ class Tabs
         var img = '';
         if(img_path != null)
 		{
-            img = '<img src="' + img_path + '" class="new-updates-icon">'
+            img = '<img src="' + img_path + '" class="new-updates-icon" alt="new">'
         }
 
         let label = title.charAt(0).toUpperCase() + title.slice(1);
@@ -46,6 +47,10 @@ class Tabs
         section.classList.add('tab');
         section.classList.add(className);
 		section.title = label.replaceAll(" ", "-");
+        // keyboard and screen-reader support: Enter / Space are handled in main.js
+        section.setAttribute("role", "tab");
+        section.setAttribute("tabindex", "0");
+        section.setAttribute("aria-selected", "false");
 
         let html = img + '<label class="lrg-screen tab-title" title="' + label.replaceAll(" ", "-") + '">'+ label + '</label>';
         html += '<label class="sml-screen tab-title" title="' + short_label.replaceAll(" ", "-") + '">'+ short_label + '</label>';
@@ -108,6 +113,7 @@ class Tabs
 	{
         // toggle the active-tab class of the given element
         target.classList.toggle('active-tab');
+        target.setAttribute("aria-selected", target.classList.contains('active-tab') ? "true" : "false");
         // get the label element of the current active and toggle active-tab-title
         target.getElementsByTagName('label')[0].classList.toggle('active-tab-title');
         target.getElementsByTagName('label')[1].classList.toggle('active-tab-title');

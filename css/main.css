@@ -1370,7 +1370,7 @@ flickity-prev-next-button[disabled]{
 	font-weight: 400;
 	line-height: 135%;
 	padding-bottom: 26px;
-	color: #718096;
+	color: #647287 /* was #718096 (contrast) */;
 }
 
 .academic-papers-panel p{
@@ -1385,7 +1385,7 @@ flickity-prev-next-button[disabled]{
 	background: #F2F2F2;
 	border-radius: 4px;
 	padding: 6px 18px;
-	color: #828282;
+	color: #666666 /* was #828282 (contrast) */;
 	font-weight: 500;
 	font-size: 14px;
 	line-height: 150%;
@@ -1596,7 +1596,7 @@ flickity-prev-next-button[disabled]{
 	font-weight: normal;
 	font-size: 14px;
 	line-height: 135%;
-	color: #A0AEC0;
+	color: #617692 /* was #A0AEC0 (contrast) */;
 
 }
 
@@ -2038,17 +2038,17 @@ margin: 0px 0px;
 		display: inline;
 		height: 14px;
 		margin-right: 13px;
-		color: #667EEA;
+		color: #4d69e7 /* was #667EEA (contrast) */;
 	}
 
 	.publications-order-by-btn {
 		pointer-events: auto;
-		color: #667EEA;
+		color: #4d69e7 /* was #667EEA (contrast) */;
 	}
 
 	.publications-filter-btn {
 		pointer-events: auto;
-		color: #667EEA;
+		color: #4d69e7 /* was #667EEA (contrast) */;
 	}
 
 	.publications-filter-icon {
@@ -2076,7 +2076,7 @@ margin: 0px 0px;
     background: #F2F2F2;
     border-radius: 4px;
     padding: 6px 18px;
-    color: #828282;
+    color: #666666 /* was #828282 (contrast) */;
     font-weight: 500;
     font-size: 14px;
     line-height: 150%;
@@ -2163,7 +2163,7 @@ margin: 0px 0px;
 .teaching-papers-body-section .semester{
   font-size: 16px;
   line-height: 135%;
-  color: #A0AEC0;
+  color: #617692 /* was #A0AEC0 (contrast) */;
   margin-bottom: 4px;
 }
 
@@ -2462,7 +2462,7 @@ margin: 0px 0px;
 .meta-blog-post-title{
 	margin-top: 1rem;
 	font-weight: 400;
-	color: #828282;	
+	color: #666666 /* was #828282 (contrast) */;	
 }
 
 .academic-papers-panel h5{
@@ -2815,4 +2815,157 @@ margin: 0px 0px;
 
 .hidden {
 	display: none;
+}
+
+/* ---- Header / footer elements that are no longer headings ---------------- */
+.mobile-menu-name {
+	margin-top: 0;
+	margin-bottom: 40px;
+	font-size: 16px;
+	font-family: Roboto;
+	font-style: normal;
+	font-weight: bold;
+	line-height: 150%;
+	color: #1A202C;
+}
+
+footer .footer-name {
+	margin-top: 0;
+	margin-bottom: 0.5rem;
+	font-family: Roboto;
+	font-style: normal;
+	font-weight: 500;
+	font-size: 24px;
+	line-height: 28px;
+	color: #F7FAFC;
+}
+
+footer .footer-position {
+	margin-top: 0;
+	margin-bottom: 0.5rem;
+	font-family: Roboto !important;
+	font-style: normal !important;
+	font-weight: bold !important;
+	font-size: 18px !important;
+	line-height: 21px !important;
+	color: #F7FAFC !important;
+	padding-top: 0.25rem !important;
+}
+
+@media only screen and (max-width: 850px) {
+	footer .footer-name {
+		padding-right: 0px;
+		width: 100%;
+	}
+}
+
+.brand-footer-text {
+	font-family: Roboto;
+	font-size: 16px;
+	line-height: 140.62%;
+	color: #434190;
+}
+
+/* Both search buttons get the same hover look (ids are unique now) */
+.search-menu-btn:hover {
+	background: white;
+	color: #6c757d;
+}
+
+/* one-line introduction under the name on the home page */
+.lecturer-tagline {
+	margin-top: 12px;
+	margin-bottom: 0;
+	max-width: 640px;
+	font-family: Roboto;
+	font-size: 18px;
+	line-height: 150%;
+	color: #4A5568;
+}
+
+@media only screen and (max-width: 850px) {
+	.lecturer-tagline {
+		font-size: 16px;
+	}
+}
+
+/* ---- accessibility ------------------------------------------------------ */
+/* "Skip to main content": hidden until a keyboard user tabs to it */
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 8px;
+	z-index: 100000;
+	padding: 8px 14px;
+	background: #ffffff;
+	color: #1A202C;
+	font-family: Roboto;
+	font-size: 16px;
+	border: 2px solid #434190;
+	border-radius: 4px;
+}
+
+.skip-link:focus {
+	left: 8px;
+}
+
+/* a visible focus ring for keyboard users (mouse clicks do not show it) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[role="button"]:focus-visible,
+[role="tab"]:focus-visible {
+	outline: 3px solid #4d69e7 !important;
+	outline-offset: 2px;
+}
+
+header a:focus-visible,
+header button:focus-visible,
+footer a:focus-visible,
+footer [role="button"]:focus-visible {
+	outline-color: #F6E05E !important;
+}
+
+.mobile-menu a:focus-visible,
+.mobile-menu button:focus-visible,
+.mobile-menu input:focus-visible {
+	outline-color: #4d69e7 !important;
+}
+
+/* the site name in the header is a link inside the logo block (the menu button sits next to it) */
+.logo > a.logo-link {
+	color: inherit;
+}
+
+.logo > a.logo-link:hover {
+	color: #0056b3;
+}
+
+/* plain links: Bootstrap's default blue (#007bff) is slightly too light on white */
+a {
+	color: #0071eb;
+}
+
+/* these used to be headings only for their looks; keep the looks now that they are not */
+#lecturer_position {
+	text-transform: none;
+}
+
+span.publications-order-by-btn,
+span.publications-filter-btn {
+	display: block;
+	margin-top: 0;
+	margin-bottom: 0.5rem;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.2;
+}
+
+p.search-pre-header {
+	font-size: 24px;
+	font-weight: 500;
+	margin-top: 0;
+	margin-bottom: 0.5rem;
 }

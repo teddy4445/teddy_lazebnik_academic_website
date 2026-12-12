@@ -1,39 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-  <loc>https://teddylazebnik.com/</loc>
-  <lastmod>2026-06-06</lastmod>
-  <priority>1.00</priority>
-</url>
+    <loc>https://teddylazebnik.com/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>1.00</priority>
+  </url>
   <url>
-  <loc>https://teddylazebnik.com/publications.html</loc>
-  <lastmod>2026-06-06</lastmod>
-  <priority>0.80</priority>
-</url>
+    <loc>https://teddylazebnik.com/about.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.80</priority>
+  </url>
   <url>
-  <loc>https://teddylazebnik.com/research.html</loc>
-  <lastmod>2026-06-06</lastmod>
-  <priority>0.80</priority>
-</url>
+    <loc>https://teddylazebnik.com/publications.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.80</priority>
+  </url>
   <url>
-  <loc>https://teddylazebnik.com/about.html</loc>
-  <lastmod>2026-06-06</lastmod>
-  <priority>0.80</priority>
-</url>
+    <loc>https://teddylazebnik.com/research.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.80</priority>
+  </url>
   <url>
-  <loc>https://teddylazebnik.com/teaching.html</loc>
-  <lastmod>2026-06-06</lastmod>
-  <priority>0.80</priority>
-</url>
+    <loc>https://teddylazebnik.com/teaching.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/advanced-programming-1-2021.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/advanced-programming-2-2021.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/deep-learning-for-computer-vision-2020.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/introduction-to-linear-mathematical-optimization-2020.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/numerical-analysis-2020.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/operating-systems-2023.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/tools-for-numerical-analysis-2020.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://teddylazebnik.com/courses/web-development-server-side-2023.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.60</priority>
+  </url>
   <url>
   <loc>https://teddylazebnik.com/blog.html</loc>
   <lastmod>2026-12-12</lastmod>
   <priority>0.80</priority>
-</url>
-  <url>
-  <loc>https://acml.teddylazebnik.com/index.html</loc>
-  <lastmod>2026-06-06</lastmod>
-  <priority>1.00</priority>
 </url>
   <url>
     <loc>https://teddylazebnik.com/blog/blog-post-55.html</loc>

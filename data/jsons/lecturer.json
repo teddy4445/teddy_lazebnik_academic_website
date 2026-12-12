@@ -1,5 +1,6 @@
 {
-	"position": "Mathematician | AI expert | Entrepreneur",
+	"position": "Applied computational mathematics &amp; AI researcher",
+	"tagline": "Assistant Professor at the University of Haifa and Jönköping University. I build mathematical models, simulations and machine-learning methods for medicine, epidemiology, economics and the study of science.",
 	"field": "Computational mathematics",
 	"addresses":
 	[
@@ -9,7 +10,6 @@
 			"hours": "Send an email"
 		}
 	],
-	"phone": "+972545524589",
 	"email": "lazebnik.teddy (at) gmail.com",
 	"linkedin_link": "https://www.linkedin.com/in/teddy-lazebnik/",
 	"google_scholar_link": "https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en",

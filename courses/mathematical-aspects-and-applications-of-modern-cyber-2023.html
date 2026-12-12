@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- technical meta -->
+	<meta charset="utf-8"/>
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<!-- end - technical meta -->
+	
+	<!-- seo -->
+		<title>Mathematical aspects and applications of modern cyber (2023) | Prof. Teddy Lazebnik</title>
+		<meta content="Mathematical aspects and applications of modern cyber, taught by Teddy Lazebnik at HIT (2023). The course will consist of 4 main parts. 1) Encryption and…" name="description"/>
+		<meta content="Teddy Lazebnik" name="author"/>
+		<link href="https://teddylazebnik.com/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html" rel="canonical"/>
+		<meta content="website" property="og:type"/>
+		<meta content="Teddy Lazebnik" property="og:site_name"/>
+		<meta content="Mathematical aspects and applications of modern cyber (2023) | Prof. Teddy Lazebnik" property="og:title"/>
+		<meta content="Mathematical aspects and applications of modern cyber, taught by Teddy Lazebnik at HIT (2023). The course will consist of 4 main parts. 1) Encryption and…" property="og:description"/>
+		<meta content="https://teddylazebnik.com/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html" property="og:url"/>
+		<meta content="https://teddylazebnik.com/blog/images/og/default.jpg" property="og:image"/>
+		<meta content="1200" property="og:image:width"/>
+		<meta content="630" property="og:image:height"/>
+		<meta content="summary_large_image" name="twitter:card"/>
+		<link href="/img/favicon.ico" rel="icon" type="image/x-icon"/>
+		<meta content="----" name="course-id"/>
+		<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Mathematical aspects and applications of modern cyber", "url": "https://teddylazebnik.com/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html", "description": "The course will consist of 4 main parts. 1) Encryption and how to crack it, from a computational point of view: Theoretical encryption and how to crack encryptions using heuristic algorithms. 2) Graph theory for communication networks: general introduction, cyber-attacks with graphs, detecting…", "courseCode": "----", "inLanguage": "en", "instructor": {"@type": "Person", "@id": "https://teddylazebnik.com/#person", "name": "Teddy Lazebnik"}, "provider": {"@type": "CollegeOrUniversity", "name": "HIT"}}</script>
+		<!-- end - seo -->
+
+	<!-- css -->
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+	<link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" rel="stylesheet"/>
+	<link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+	<link href="/css/main.css" rel="stylesheet">
+	<link href="/css/course-page.css" rel="stylesheet">
+	<link href="/css/tabs.css" rel="stylesheet">
+	<!-- end - css -->
+	
+</head>
+<body>
+	<!-- header -->
+	<header class="header" id="header">
+<a class="skip-link" href="#main_section">Skip to main content</a>
+<div class="mobile-menu-bg" id="mobile-menu-bg"></div>
+<!-- start of mobile menu-->
+<div aria-label="Site menu" class="mobile-menu" id="mobile-menu" role="dialog">
+<div class="personal-coloum">
+<div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
+<div class="input-group input-group-mobile">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+<a class="mobile-menu-link-home" href="/">Home</a>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/about.html">About</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/publications.html">Publications</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/research.html">Research</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/teaching.html">Courses</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="https://acml.teddylazebnik.com/index.html">Lab</a></div>
+<div class="mobile-menu-link collapsible"><a class="mobile-menu-link" href="/blog.html">Blog</a></div>
+</div>
+</div>
+<!-- end of mobile menu-->
+<!-- start of navigation bar-->
+<nav aria-label="Main" class="navbar navbar-expand-md main-nav">
+<div class="spacer"></div>
+<div class="logo navbar-brand order-first order-md-0 mx-0">
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button><a class="logo-link" href="/">Teddy Lazebnik</a></div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav w-100 nowrap">
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/publications.html">Publications</a></li>
+<li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/research.html">Research</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/teaching.html">Courses</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="https://acml.teddylazebnik.com/index.html">Lab</a></li>
+<li class="nav-item menu-main-link"><a class="nav-link collapsible" href="/blog.html">Blog</a></li>
+</ul>
+</div>
+<div class="collapse navbar-collapse w-100">
+<ul class="nav navbar-nav ml-auto nowrap">
+<li class="nav-item">
+<div class="input-group">
+<input aria-label="Search the website" class="form-control py-2 border-left-0 border" id="search_input_mobile" placeholder="Search" type="search"/>
+<span class="input-group-append">
+<button aria-label="Search" class="btn btn-outline-secondary border-left-0 border search-menu-btn" id="header-search-btn-desktop" onclick="searchPage();" type="button">
+<i aria-hidden="true" class="fa fa-search"></i>
+</button>
+</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="spacer"></div>
+</nav>
+<!-- end of navigation bar-->
+</header>
+	<!-- end - header -->
+	
+	<!-- main content -->
+	<main class="content" id="main_section">
+        <div class="course-page-section">
+            <!-- <div class="breadcrumb-page" id="breadcrumb_section"></div> -->
+			<div id="icons_section"><div class="main-header-page"><h1>Mathematical aspects and applications of modern cyber</h1><div class="header-detail"><div class="item-detail"><img class="course-detail-img" alt="" src="/img/mdi_school.png"><p>----</p></div><div class="item-detail"><img class="course-detail-img" alt="" src="/img/mdi_access_time.png"><p>Semester 2</p></div><div class="item-detail"><img class="course-detail-img" alt="" src="/img/mdi_place.png"><div class=".personal-coloum"><p>HIT</p><p>B6R101</p></div></div></div><div class="personal-row"></div></div><div class="main-header-page-mobile"><h1>Mathematical aspects and applications of modern cyber</h1><div class="header-detail"><div id="education" class="item-detail-mobile" aria-label="Course number" role="button" tabindex="0"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.66671 17.5733V22.9067L16 28L25.3334 22.9067V17.5733L16 22.6667L6.66671 17.5733ZM16 4L1.33337 12L16 20L28 13.4533V22.6667H30.6667V12L16 4Z" fill="#1A202C"></path></svg></div><div id="place" class="item-detail-mobile" aria-label="Location" role="button" tabindex="0"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <path fill-rule="evenodd" clip-rule="evenodd" d="M16.6663 0C11.1746 0 6.72461 4.475 6.72461 10C6.72461 19.55 16.6663 32 16.6663 32C16.6663 32 26.6079 19.55 26.6079 10C26.6079 4.475 22.1579 0 16.6663 0ZM16.6666 14.8497C14.0666 14.8497 11.9666 12.733 11.9666 10.1247C11.9666 7.51635 14.0749 5.39135 16.6666 5.39135C19.2666 5.39135 21.3666 7.50802 21.3666 10.1247C21.3666 12.733 19.2666 14.8497 16.6666 14.8497Z" fill="#1A202C"></path> <mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="6" y="0" width="21" height="32"> <path fill-rule="evenodd" clip-rule="evenodd" d="M16.6663 0C11.1746 0 6.72461 4.475 6.72461 10C6.72461 19.55 16.6663 32 16.6663 32C16.6663 32 26.6079 19.55 26.6079 10C26.6079 4.475 22.1579 0 16.6663 0ZM16.6666 14.8497C14.0666 14.8497 11.9666 12.733 11.9666 10.1247C11.9666 7.51635 14.0749 5.39135 16.6666 5.39135C19.2666 5.39135 21.3666 7.50802 21.3666 10.1247C21.3666 12.733 19.2666 14.8497 16.6666 14.8497Z" fill="white"></path> </mask></svg></div><div id="hours" class="item-detail-mobile" aria-label="Semester" role="button" tabindex="0"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15.9867 2.66675C8.62669 2.66675 2.66669 8.64008 2.66669 16.0001C2.66669 23.3601 8.62669 29.3334 15.9867 29.3334C23.36 29.3334 29.3334 23.3601 29.3334 16.0001C29.3334 8.64008 23.36 2.66675 15.9867 2.66675ZM16 26.6667C10.1067 26.6667 5.33335 21.8934 5.33335 16.0001C5.33335 10.1067 10.1067 5.33341 16 5.33341C21.8934 5.33341 26.6667 10.1067 26.6667 16.0001C26.6667 21.8934 21.8934 26.6667 16 26.6667Z" fill="#1A202C"></path><path d="M16.6667 9.33325H14.6667V17.3333L21.6667 21.5333L22.6667 19.8933L16.6667 16.3333V9.33325Z" fill="#1A202C"></path></svg></div></div><div id="education-data" class="icon-detail-panel">Course number: ----</div><div id="place-data" class="icon-detail-panel">HIT<br>B6R101</div><div id="hours-data" class="icon-detail-panel"> Semester 2</div></div></div>
+			<div id="tabs" class="tabs"><div id="tabs-bar" class="tabs-bar" role="tablist"><div class="tab general-bar active-tab" title="General" role="tab" tabindex="0" aria-selected="true"><label class="lrg-screen tab-title active-tab-title" title="General">General</label><label class="sml-screen tab-title active-tab-title" title="General">General</label><div class="tab-seperator"></div></div><div class="tab updates-bar" title="Updates" role="tab" tabindex="0" aria-selected="false"><label class="lrg-screen tab-title" title="Updates">Updates</label><label class="sml-screen tab-title" title="Updates">Updates</label><div class="tab-seperator"></div></div><div class="tab modules-bar" title="Modules" role="tab" tabindex="0" aria-selected="false"><label class="lrg-screen tab-title" title="Modules">Modules</label><label class="sml-screen tab-title" title="Modules">Modules</label></div></div></div>
+            <div id="main-body-page"><div class="body-section active-section"><div class="summary-section"><h3 class="content-title" aria-level="2">Summary</h3><hr class="blue-hr"><h2 class="content-subtitle" role="none">Final grade: Final Project (90%), Presentation in class (10%)</h2><p class="summary content-text">The course will consist of 4 main parts. 1) Encryption and how to crack it, from a computational point of view: Theoretical encryption and how to crac<span class="dots">... </span><span class="more-section">k encryptions using heuristic algorithms. 2) Graph theory for communication networks: general introduction, cyber-attacks with graphs, detecting signals in time and creating a secure network, computationally detecting communication networks. 3) Anomaly detection from the point of view of a cyber defender: The theory of anomalies with examples from the industry on several use-cases. 4) Machine learning to perform and detect cyber-attacks: An introduction to machine learning in the context of cyber security, using machine learning to study an attack on an organization's network, using machine learning to detect a non-aggressive DDOS attack. </span><span class="collapse-button" role="button" tabindex="0">Read more</span></p><div class="section-seperator"><svg width="72" height="8" viewBox="0 0 72 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="36" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="68" cy="4" r="4" fill="#C4C4C4"></circle></svg><div class="main-dot"></div><div class="main-dot"></div><div class="main-dot"></div></div></div><div class="resources-section"><h3 class="content-title" aria-level="2">Resources</h3><hr class="blue-hr"><div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">Must</h5><div class="resource-content"><a href="/files/hit_math_cyber/cyber_final_course.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Final Project Guideline</a><p class="resource-description">All the details about the course's final project.</p></div></li></ul></div><div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">Optinal</h5><div class="resource-content"><a href="https://cybersecurityguide.org/resources/math-in-cybersecurity/" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">A cool website with a lot of relevent content</a><p class="resource-description"></p></div></li></ul></div></div></div><div class="body-section"><div class="update-content"><h3 class="content-title" aria-level="2">Zoom link for the class today</h3><hr><h2 class="content-subtitle">May 12th, 2023</h2><p class="content-text">See you tomorrow at 11am at https://biu-ac-il.zoom.us/j/4672913667</p></div><div class="section-seperator"><svg width="72" height="8" viewBox="0 0 72 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="36" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="68" cy="4" r="4" fill="#C4C4C4"></circle></svg></div><div class="update-content"><h3 class="content-title" aria-level="2">Zoom link for the class tomorrow</h3><hr><h2 class="content-subtitle">March 30th, 2023</h2><p class="content-text">See you tomorrow at 11am at https://www.google.com/url?q=https://biu-ac-il.zoom.us/j/4672913667&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw0j_c0YJ3YeBxj4lwt<span class="dots">... </span><span class="more-section">amLwR </span><span class="collapse-button" role="button" tabindex="0">Read more</span></p></div><div class="section-seperator"><svg width="72" height="8" viewBox="0 0 72 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="36" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="68" cy="4" r="4" fill="#C4C4C4"></circle></svg></div><div class="update-content"><h3 class="content-title" aria-level="2">Final Project - Everything you wanted to ask and did not have the chance to</h3><hr><h2 class="content-subtitle">March 3rd, 2023</h2><p class="content-text">All the details about the course's final project is provided in the attached file in the 'General' tab, under 'Resources'. Shortly, you should summary<span class="dots">... </span><span class="more-section"> an academic paper related to the course and prepare a 15-min presentation for it. </span><span class="collapse-button" role="button" tabindex="0">Read more</span></p></div><div class="section-seperator"><svg width="72" height="8" viewBox="0 0 72 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="36" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="68" cy="4" r="4" fill="#C4C4C4"></circle></svg></div><div class="update-content"><h3 class="content-title" aria-level="2">Course's materials</h3><hr><h2 class="content-subtitle">January 3rd, 2023</h2><p class="content-text">All the materials of the course are uploaded. Feel free to read the PDFs before the lession if you have spare time.</p></div><div class="section-seperator"><svg width="72" height="8" viewBox="0 0 72 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="36" cy="4" r="4" fill="#C4C4C4"></circle><circle cx="68" cy="4" r="4" fill="#C4C4C4"></circle></svg></div><div class="update-content"><h3 class="content-title" aria-level="2">Final Project Ideas</h3><hr><h2 class="content-subtitle">Febuary 26th, 2023</h2><p class="content-text">If you have an idea on which is the best subject for your final project to this course, you can email me the idea :)</p></div></div><div class="body-section"><div class="module"><h3 class="content-title" aria-level="2">Intro</h3><hr><h2 class="content-text" role="none">We make sure the main mathematical concepts needed for the course are well aligned.</h2><div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">Lectures</h5></li><div class="resource-content"><a href="/files/hit_math_cyber/1_1_primes.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 1: Prime numbers and etc.</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/1_2_encryption.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 1: Intro to encryption</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/2_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 2: Crypto cont.</a><p class="resource-description resource-description-module">Thanks to original source</p></div></ul></div></div><div class="section-seperator"><div class="main-dot"></div><div class="main-dot"></div><div class="main-dot"></div></div><div class="module"><h3 class="content-title" aria-level="2">Graph and network theory</h3><hr><h2 class="content-text" role="none">Mathematical concepts for network security</h2><div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">Lectures</h5></li><div class="resource-content"><a href="/files/hit_math_cyber/3.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 3: Graph theory from a cyber prespective</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/4.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 4: Time Series Analysis</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/5_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 5 (a): Data-driven security challanges</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/5_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 5 (b): Directions and solutions</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/5_3.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 5 (c): Example - cybersecurity events detection in a data-driven manner</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/6_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 6 (b): Multiagent traffic monitoring</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/6_3.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 6 (c): Advanced Persistent Threats</a><p class="resource-description resource-description-module">Thanks to original source</p></div></ul></div></div><div class="section-seperator"><div class="main-dot"></div><div class="main-dot"></div><div class="main-dot"></div></div><div class="module"><h3 class="content-title" aria-level="2">Data Driven and Machine learning based attacks and defends</h3><hr><h2 class="content-text" role="none">Introdution to machine learning as cybersecurity attackers and defenders</h2><div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">Lectures</h5></li><div class="resource-content"><a href="/files/hit_math_cyber/7_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 7 (a): Anomaly Detection in Time Series</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/7_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 7 (b): Anomaly Detection in Time Series - more methods</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/8_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 8 (a): Unsupervised Anomaly Detection on TimeSeries</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/8_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 8 (b): ANOMALIB: A DEEP LEARNING LIBRARY FOR ANOMALY DETECTION</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/9_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 9 (a): Cybersecurity Threats and Their Mitigation Approaches Using Machine Learning</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/9_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 9 (b): Anomaly-Based Intrusion Detection by Machine Learning: A Case Study on Probing Attacks to an Institutional Network</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/9_3.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 9 (c): Towards Zero-Shot Flow-Based Cyber-Security Anomaly Detection Framework</a><p class="resource-description resource-description-module">Thanks to original source</p></div></ul></div></div><div class="section-seperator"><div class="main-dot"></div><div class="main-dot"></div><div class="main-dot"></div></div><div class="module"><h3 class="content-title" aria-level="2">No features, just data - Deep learning methods for cybersecurity</h3><hr><h2 class="content-text" role="none">Introdution to deep learning based models usage in the domain of cybersecurity</h2><div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">Lectures</h5></li><div class="resource-content"><a href="/files/hit_math_cyber/10_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 10 (a): Deep Reinforcement Learning for Cyber Security</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/10_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 10 (b): An Ensemble Deep Learning-Based Cyber-Attack Detection in Industrial Control System</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/11_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 11 (a): Internet of Things Cyber Attacks Detection using Machine Learning</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/11_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 11 (b): DDoS Attack Detection using Machine Learning Techniques in Cloud Computing Environments</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/12_1.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 12 (a): From product recommendation to cyber-attack prediction: generating attack graphs and predicting future attacks</a><p class="resource-description resource-description-module">Thanks to original source</p></div><div class="resource-content"><a href="/files/hit_math_cyber/12_2.pdf" class="resource-link"><img src="/img/mdi_insert_drive_file.png" class="resource-img" alt="">Lession 12 (b): A Machine-Learning-Based Cyber Attack Detection Model for Wireless Sensor Networks in Microgrids</a><p class="resource-description resource-description-module">Thanks to original source</p></div></ul></div></div></div></div>
+        </div>
+	</main>
+	<template id="prerender-shell" data-target="main_section">
+        <div class="course-page-section">
+            <!-- <div class="breadcrumb-page" id="breadcrumb_section"></div> -->
+			<div id="icons_section"></div>
+			<div id="tabs" class="tabs"></div>
+            <div id="main-body-page"></div>
+        </div>
+	</template>
+	<!-- end - main content -->
+	
+	<!-- footer -->
+	<footer class="footer" id="footer">
+<div class="footer-container">
+<div class="footer-section">
+<div class="personal-row-col-footer">
+<div class="footer-menu w-100" style="align-content: space-evenly;">
+<div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
+<div class="footer-position" id="position">Applied Computational Mathematics &amp; AI</div>
+<p class="footer-description">
+Assistant Professor at the University of Haifa (Information Systems) and Jönköping University (Computing). I build mathematical models, simulations and machine-learning methods for medicine, epidemiology, economics and the study of science.
+</p>
+<div class="personal-row footer-details-icons">
+<img alt="" src="/img/footer/email.png" title="email"/>
+<p id="email-address">lazebnik.teddy (at) gmail.com</p>
+</div>
+<div class="personal-row">
+<p>Find me on:</p><br/>
+</div>
+<div class="personal-row footer-social">
+<a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
+<a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
+<a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
+<a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
+</div>
+</div>
+<div class="personal-coloum w-100" id="footer-menu-row" style="align-content: space-evenly;">
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/about.html">About</a>
+<a class="footer-menu-item" href="/about.html?section=Biography">Biography</a>
+<a class="footer-menu-item" href="/about.html?section=Personal-projects">Personal Projects</a>
+<a class="footer-menu-item" href="/about.html?section=Recommended-resources">Recommended resources</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/research.html">Research</a>
+<a class="footer-menu-item" href="/research.html?section=Ongoing-Projects">Ongoing projects</a>
+<a class="footer-menu-item" href="/research.html?section=Previous-Projects">Previous projects</a>
+<a class="footer-menu-item" href="/research.html?section=Work-with-me">Work with me</a>
+</div>
+</div>
+<div class="footer-bottom-links w-100" style="align-content: space-evenly;">
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/publications.html">Publications</a>
+<a class="footer-menu-item" href="/files/sir_review.pdf">Computational Applications of Extended SIR Models: A Review Focused on Airborne Pandemics</a>
+<a class="footer-menu-item" href="/files/autoencoder.pdf">Knowledge-integrated autoencoder model</a>
+</div>
+<div class="footer-menu w-100">
+<a class="footer-menu-title" href="/teaching.html">Courses</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=2143704">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html">Mathematical aspects and applications of modern cyber</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<div class="personal-row center brand-footer">
+<span class="brand-footer-text" title="An academic website generator">Powered by <img alt="sphera" src="/img/logo.png"/></span>
+</div>
+<div class="year-logo">
+<span>© 2026</span>
+</div>
+</div>
+<div class="alert" id="alert-panel-1">
+<span class="closebtn" id="alert-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="cite-alert"></div>
+</div>
+<div class="alert" id="alert-panel-2">
+<span class="closebtn" id="search-close-btn" onclick="this.parentElement.style.opacity=0;"></span>
+<div id="search-alert"></div>
+</div>
+</footer>
+	<!-- end - footer -->
+    
+    <!-- js -->
+    <script src="/js/vendor/jquery-3.8.0.slim.min.js"></script>
+	<script src="/js/vendor/bootstrap-4.6.2.bundle.min.js"></script>
+    <script src="/js/main.js"> </script>
+	<script src="/js/search.js"> </script>
+    <script src="/js/pages/course-page.js" type="module"> </script>
+
+    <!-- end js-->
+
+</body>
+</html>

@@ -71,8 +71,8 @@ class Course extends Element
 	{
 		let text = this.description;
 		let grades = this.grade_parts;
-		let html = '<div class="summary-section"><h3 class="content-title">'
-		+ "Summary" + '</h3><hr class="blue-hr"><h2 class="content-subtitle">Final grade: ';
+		let html = '<div class="summary-section"><h3 class="content-title" aria-level="2">'
+		+ "Summary" + '</h3><hr class="blue-hr"><h2 class="content-subtitle" role="none">Final grade: ';
 		let subTitle = '';
 		for(let i = 0; i < grades.length; i++) {
 			subTitle += grades[i]['name'] + " ";
@@ -90,11 +90,11 @@ class Course extends Element
 	// resources section inside the general tab of the course
 	createResourceList(lastVisit)
 	{
-		let html = '<div class="resources-section"><h3 class="content-title">Resources</h3><hr class="blue-hr">';
+		let html = '<div class="resources-section"><h3 class="content-title" aria-level="2">Resources</h3><hr class="blue-hr">';
 		console.log(this.resources);
 		this.resources.forEach(resourceEntry => {
 			for(const resourceType in resourceEntry) {
-				html += '<div class="resource"><ul class="resource-list"><li class="content-subtitle"><h5 class="resource-list-item-title">' + resourceType + '</h5>';
+				html += '<div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">' + resourceType + '</h5>';
 				resourceEntry[resourceType].forEach(resourceProperties => {
 					let resource = CourseResource.createFromJson(resourceProperties);
 				

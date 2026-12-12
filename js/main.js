@@ -26,9 +26,19 @@ function onPageLoad()
 	}
 	
 	// perform all the preparation actions needed  //
-	loadHeader();
-	loadFooter();
+	// pre-rendered pages already contain the header and footer, so only fetch them when they are empty
+	if (isEmptyContainer("header"))
+	{
+		loadHeader();
+	}
+	if (isEmptyContainer("footer"))
+	{
+		loadFooter();
+	}
+	wireMobileMenuButton();
 	activeMenuLink();
+	markCurrentPageLink();
+	watchKeyboardClickables();
 	manageCollapsible();
 	
 	// cite alerts 
@@ -37,6 +47,73 @@ function onPageLoad()
 		div.style.opacity = "0";
 	} 
 }
+
+// true when the element is missing or has no child elements yet
+function isEmptyContainer(elementId)
+{
+	var element = document.getElementById(elementId);
+	return element != null && element.children.length == 0;
+}
+
+// open and close the mobile menu (hamburger button, click outside, Escape)
+function setMobileMenuOpen(open, moveFocus)
+{
+	var menu = document.getElementById("mobile-menu");
+	var background = document.getElementById("mobile-menu-bg");
+	var hamburger = document.getElementById("hamburger-btn");
+	if (!menu || !background)
+	{
+		return;
+	}
+	menu.style.marginLeft = open ? "0px" : "-320px";
+	background.style.marginLeft = open ? "0px" : "100%";
+	menu.inert = !open; // a closed menu sits off-screen; keep it out of the keyboard order
+	if (hamburger)
+	{
+		hamburger.setAttribute("aria-expanded", open ? "true" : "false");
+	}
+	if (open && moveFocus)
+	{
+		var first = menu.querySelector("input, a[href], button");
+		if (first)
+		{
+			first.focus();
+		}
+	}
+	else if (!open && hamburger && menu.contains(document.activeElement))
+	{
+		hamburger.focus();
+	}
+}
+
+function wireMobileMenuButton()
+{
+	var menu = document.getElementById("mobile-menu");
+	if (menu)
+	{
+		menu.inert = true;
+	}
+	var hamburger = document.getElementById("hamburger-btn");
+	if (!hamburger)
+	{
+		return;
+	}
+	hamburger.addEventListener("click", function (event)
+	{
+		event.preventDefault();
+		event.stopPropagation();
+		setMobileMenuOpen(true, event.detail === 0); // detail 0: opened from the keyboard
+	});
+}
+
+document.addEventListener("keydown", function (event)
+{
+	var menu = document.getElementById("mobile-menu");
+	if (event.key === "Escape" && menu && !menu.inert)
+	{
+		setMobileMenuOpen(false);
+	}
+});
 
 // load the HTML of the header from the right file and put in the right location
 function loadHeader()
@@ -81,6 +158,93 @@ function activeMenuLink()
 		}
 	});
 }
+
+// tell screen readers which menu link is the current page
+function markCurrentPageLink()
+{
+	var path = location.pathname == "/" ? "/index.html" : location.pathname;
+	var links = document.querySelectorAll("#header a[href]");
+	for (var i = 0; i < links.length; i++)
+	{
+		if (links[i].getAttribute("href") == path)
+		{
+			links[i].setAttribute("aria-current", "page");
+		}
+	}
+}
+
+// Some controls on the site are plain elements with a click handler (Read more, the info
+// icon, filter and reset links, Cite, collapsible sections). Give them a button role and a
+// place in the keyboard order, and let Enter / Space press them, including the ones the page
+// scripts add later.
+var KEYBOARD_CLICKABLE = ".collapse-button, .collapsing-section-title, #mobile-icon, .item-detail-mobile, "
+	+ "#filter-btn, #reset-btn, .academic-papers-order-filter-wrapper, .cite-btn, .closebtn";
+
+function makeKeyboardClickable(root)
+{
+	if (!root || !root.querySelectorAll)
+	{
+		return;
+	}
+	var elements = Array.prototype.slice.call(root.querySelectorAll(KEYBOARD_CLICKABLE));
+	if (root.matches && root.matches(KEYBOARD_CLICKABLE))
+	{
+		elements.push(root);
+	}
+	for (var i = 0; i < elements.length; i++)
+	{
+		var element = elements[i];
+		if (element.tagName == "BUTTON" || (element.tagName == "A" && element.hasAttribute("href")))
+		{
+			continue;
+		}
+		if (!element.hasAttribute("role"))
+		{
+			element.setAttribute("role", "button");
+		}
+		if (!element.hasAttribute("tabindex"))
+		{
+			element.setAttribute("tabindex", "0");
+		}
+		if (element.classList.contains("closebtn") && !element.hasAttribute("aria-label"))
+		{
+			element.setAttribute("aria-label", "Close");
+		}
+	}
+}
+
+function watchKeyboardClickables()
+{
+	makeKeyboardClickable(document);
+	if (window.MutationObserver)
+	{
+		new MutationObserver(function (mutations)
+		{
+			for (var i = 0; i < mutations.length; i++)
+			{
+				for (var j = 0; j < mutations[i].addedNodes.length; j++)
+				{
+					makeKeyboardClickable(mutations[i].addedNodes[j]);
+				}
+			}
+		}).observe(document.documentElement, { childList: true, subtree: true });
+	}
+}
+
+document.addEventListener("keydown", function (event)
+{
+	if (event.key != "Enter" && event.key != " ")
+	{
+		return;
+	}
+	var target = event.target;
+	var role = target && target.getAttribute ? target.getAttribute("role") : null;
+	if ((role == "button" || role == "tab") && target.tagName != "BUTTON" && !(target.tagName == "A" && target.hasAttribute("href")))
+	{
+		event.preventDefault();
+		target.click();
+	}
+});
 
 // manage collapsible
 // taken from w3school: https://www.w3schools.com/howto/howto_js_collapsible.asp
@@ -128,8 +292,7 @@ function manageCollapsible() {
 
 // close header mobile menu on click outside the menu
 document.getElementById("mobile-menu-bg").onclick = function() { 
-	document.getElementById('mobile-menu').style.marginLeft = '-320px';
-	document.getElementById('mobile-menu-bg').style.marginLeft = '100%';
+	setMobileMenuOpen(false);
 };
 
 document.getElementById('mobile-menu').onclick = function(e) { 
@@ -248,11 +411,6 @@ function insertGetParamToUrl(key, value)
 
     // reload page with new params
 	history.pushState(null, null, "?" + params);
-}
-
-// close the update section
-function closeUpdates() {
-	document.getElementById("update-container").classList.add('closed-section');
 }
 
 function removeAlertsPanels()

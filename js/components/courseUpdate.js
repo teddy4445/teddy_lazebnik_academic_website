@@ -29,7 +29,7 @@ class CourseUpdate extends Element
 			this.last_html_flag_show = true;
 		}
 
-		html += '<h3 class="content-title">' + this.title + visitTag + '</h3><hr>';
+		html += '<h3 class="content-title" aria-level="2">' + this.title + visitTag + '</h3><hr>';
 		html += '<h2 class="content-subtitle">' + this.date + '</h2>';
 		html += descriptionTrim(this.description, "content-text");
 		html += '</div>';

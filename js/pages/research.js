@@ -164,7 +164,9 @@ class Research extends PageRender
 
 		for(let i = 0; i < sections.length; i++) {
 			sections[i].addEventListener('click', function(event) {
-				event.target.parentElement.nextSibling.classList.toggle('open-section');
+				// the content follows the title; using the title itself also works for clicks on the
+				// title's text or arrow and for keyboard presses (event.target varied before)
+				sections[i].nextSibling.classList.toggle('open-section');
 
 				sections[i].getElementsByClassName('moreLessButton')[0].classList.toggle('flip180');
 			});

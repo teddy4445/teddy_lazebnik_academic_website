@@ -14,11 +14,11 @@ class CourseModule extends Element
 	// convert the object into HTML
 	toHtml(lastVisit)
 	{
-		let html = '<div class="module"><h3 class="content-title">' + this.title + '</h3><hr><h2 class="content-text">' + this.explanation + "</h2>";
+		let html = '<div class="module"><h3 class="content-title" aria-level="2">' + this.title + '</h3><hr><h2 class="content-text" role="none">' + this.explanation + "</h2>";
 		this.resources.forEach(resourceEntry => {
 			//resourceEntry.sort();
 			for(const resourceType in resourceEntry) {
-				html += '<div class="resource"><ul class="resource-list"><li class="content-subtitle"><h5 class="resource-list-item-title">' + resourceType + '</h5></li>';
+				html += '<div class="resource"><ul class="resource-list" role="none"><li class="content-subtitle"><h5 class="resource-list-item-title" aria-level="3">' + resourceType + '</h5></li>';
 				resourceEntry[resourceType].forEach(resourceProperties => {
 					let resource = CourseResource.createFromJson(resourceProperties);
 					html += resource.toHtml(lastVisit, "resource-description-module");

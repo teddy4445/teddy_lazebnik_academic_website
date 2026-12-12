@@ -6,8 +6,8 @@ var doc1 = {
     "id": "1",
     "body": "I am a researcher in Applied Mathematics and Computer Science with extensive experience leading RnD teams in both the life sciences and financial domains. Over the past decade, I have honed my software development skills, including seven years of experience managing development teams of up to fourteen professionals. I have a proven track record in system architecture, developing production-ready algorithms, and collaborating with clients. My expertise includes bio-physical simulations, big data analysis, and data analysis for information systems. My research is focused on applying advanced mathematics and computer science to the life sciences and socio-economic domains, covering areas such as AI-driven personalized treatment protocols, drug discovery, eXplainable AI, socio-economic systems modeling and simulation, and optimal policy detection from financial data.",
     "shortBody": "I am an Applied Mathematics and Computer Science researcher with extensive experience in R&D leadership, system architecture, and algorithm development. My work focuses on AI and mathematical modeling in life sciences and socio-economics, including personalized treatment, drug discovery, and policy modeling.",
-    "title": "Dr. Teddy Lazebnik ",
-    "url": "/index.html"
+    "title": "Prof. Teddy Lazebnik",
+    "url": "/"
 };
 docs.push(doc1);
 

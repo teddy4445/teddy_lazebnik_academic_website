@@ -79,3 +79,10 @@ moment you push, for anyone who has the address or reads the page source.
 
 Put images in `blog/images/`. Prefer WebP or JPEG under about 200 KB. Write a real `alt` text.
 The build adds lazy loading to every image except the first one in a post.
+
+## Header and footer
+
+`build.py` also writes `components/header.html` and `components/footer.html` from its
+`HEADER` and `FOOTER` templates, so the blog and the rest of the site share one
+header and one footer. After changing them, run `python _tools/prerender.py` too
+(see `_tools/README.md`).

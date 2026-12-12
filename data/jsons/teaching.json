@@ -2,7 +2,7 @@
     "teaching_philosophy": "Online learning is the future. Students should be able to find quality acadmic resources easly which provided by their lecturers.",
     "courses": [
         {
-            "name": "Reinforcement Leanring",
+            "name": "Reinforcement Learning",
             "passkey": "haifa2027",
             "code": "2143704",
             "year": "2027",
@@ -293,7 +293,7 @@
             ]
         },
         {
-            "name": "Reinforcement Leanring",
+            "name": "Reinforcement Learning",
             "passkey": "sweden2026",
             "code": "TFSS25_2026",
             "year": "2026",
@@ -514,7 +514,7 @@
             ]
         },
         {
-            "name": "Reinforcement Leanring",
+            "name": "Reinforcement Learning",
             "passkey": "haifa2026",
             "code": "2143704_2026",
             "year": "2026",
@@ -1119,7 +1119,7 @@
             "description": "The purpose of the Advanced Programming course (1,2) is to prepare you for the industry. In particular, the course is structured so that at the end of Advanced Programming 1 you can start looking for a job in a serious way, and you will have the first part of the project with the help of which you can demonstrate to the employer your experience and abilities."
         },
         {
-            "name": "Deep Leanring for Computer Vision",
+            "name": "Deep Learning for Computer Vision",
             "passkey": "",
             "code": "21319",
             "year": "2020",
@@ -2331,7 +2331,7 @@
             "description": "The course will focus on the theoretical and practical components of developing modern server side for web applications in JavaScript (NodeJS)."
         },
         {
-            "name": "Reinforcement Leanring",
+            "name": "Reinforcement Learning",
             "passkey": "sweden2025",
             "code": "TFSS25_2025",
             "year": "2025",
@@ -2530,7 +2530,7 @@
             ]
         },
         {
-            "name": "Reinforcement Leanring",
+            "name": "Reinforcement Learning",
             "passkey": "sweden2025",
             "code": "TFSS25_2026",
             "year": "2026",

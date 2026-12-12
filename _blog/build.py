@@ -116,9 +116,10 @@ HEAD_COMMON = """<meta charset="utf-8"/>
 <link href="/css/blog.css" rel="stylesheet"/>""".format(fonts=esc(FONTS_URL))
 
 HEADER = """<header class="header" id="header">
+<a class="skip-link" href="#main_section">Skip to main content</a>
 <div class="mobile-menu-bg" id="mobile-menu-bg"></div>
 <!-- start of mobile menu-->
-<div class="mobile-menu" id="mobile-menu">
+<div aria-label="Site menu" class="mobile-menu" id="mobile-menu" role="dialog">
 <div class="personal-coloum">
 <div class="mobile-menu-name" id="lecturer-name-template">Teddy Lazebnik</div>
 <div class="input-group input-group-mobile">
@@ -142,12 +143,12 @@ HEADER = """<header class="header" id="header">
 <!-- start of navigation bar-->
 <nav aria-label="Main" class="navbar navbar-expand-md main-nav">
 <div class="spacer"></div>
-<a class="logo navbar-brand order-first order-md-0 mx-0" href="/">
-<button aria-controls="mobile-menu" aria-label="Menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
+<div class="logo navbar-brand order-first order-md-0 mx-0">
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="hamburger hamburger--collapse" id="hamburger-btn" type="button">
 <span class="hamburger-box">
 <span class="hamburger-inner"></span>
 </span>
-</button>Teddy Lazebnik</a>
+</button><a class="logo-link" href="/">Teddy Lazebnik</a></div>
 <div class="collapse navbar-collapse w-100">
 <ul class="nav navbar-nav w-100 nowrap">
 <li class="nav-item menu-main-link active"><a class="nav-link collapsible" href="/about.html">About</a></li>
@@ -183,24 +184,19 @@ FOOTER = """<footer class="footer" id="footer">
 <div class="personal-row-col-footer">
 <div class="footer-menu w-100" style="align-content: space-evenly;">
 <div class="footer-name" id="lecturer-name-id">Teddy Lazebnik</div>
-<div class="footer-position" id="position">Algorithms Developer &amp; Researcher</div>
+<div class="footer-position" id="position">Applied Computational Mathematics &amp; AI</div>
 <p class="footer-description">
-I am an entrepreneur and data scientist, with 10+ years of large-scale AI development experience (research &amp; production), in Finances, Medical, and Retail verticals.
+Assistant Professor at the University of Haifa (Information Systems) and Jönköping University (Computing). I build mathematical models, simulations and machine-learning methods for medicine, epidemiology, economics and the study of science.
 </p>
 <div class="personal-row footer-details-icons">
 <img alt="" src="/img/footer/email.png" title="email"/>
 <p id="email-address">lazebnik.teddy (at) gmail.com</p>
-</div>
-<div class="personal-row footer-details-icons">
-<img alt="" src="/img/footer/phone.png" title="phone"/>
-<p id="phone-number">0545524589</p>
 </div>
 <div class="personal-row">
 <p>Find me on:</p><br/>
 </div>
 <div class="personal-row footer-social">
 <a class="footer-social-icons footer-find-me-mail-and-phone" href="mailto:lazebnik.teddy@gmail.com" id="footer-email" title="email"><img alt="Email" src="/img/footer/email.png"/></a>
-<a class="footer-social-icons footer-find-me-mail-and-phone" href="tel:+972545524589" id="footer-phone" title="phone"><img alt="Phone" src="/img/footer/phone.png"/></a>
 <a class="footer-social-icons" href="https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&amp;hl=en" id="footer-google" title="Google Scholar profile"><img alt="Google Scholar" src="/img/footer/google.png"/></a>
 <a class="footer-social-icons" href="https://www.linkedin.com/in/teddy-lazebnik/" id="footer-linkedin" title="LinkedIn profile"><img alt="LinkedIn" src="/img/footer/linkedin.png"/></a>
 <a class="footer-social-icons" href="https://github.com/teddy4445" id="footer-github" title="GitHub profile"><img alt="GitHub" src="/img/footer/github.png"/></a>
@@ -229,8 +225,8 @@ I am an entrepreneur and data scientist, with 10+ years of large-scale AI develo
 </div>
 <div class="footer-menu w-100">
 <a class="footer-menu-title" href="/teaching.html">Courses</a>
-<a class="footer-menu-item" href="/course-page.html?course_id=12321">Introduction to Reinforcement Learning</a>
-<a class="footer-menu-item" href="/course-page.html?course_id=----">Mathematical aspects and applications of modern cyber</a>
+<a class="footer-menu-item" href="/course-page.html?course_id=2143704">Introduction to Reinforcement Learning</a>
+<a class="footer-menu-item" href="/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html">Mathematical aspects and applications of modern cyber</a>
 </div>
 </div>
 </div>
@@ -261,21 +257,31 @@ MENU_SCRIPT = """<script>
   var menu = document.getElementById("mobile-menu");
   var hamburger = document.getElementById("hamburger-btn");
   if (!background || !menu) { return; }
+  function setOpen(open, moveFocus) {
+    menu.style.marginLeft = open ? "0px" : "-320px";
+    background.style.marginLeft = open ? "0px" : "100%";
+    menu.inert = !open;  // a closed menu sits off-screen; keep it out of the keyboard order
+    if (hamburger) { hamburger.setAttribute("aria-expanded", open ? "true" : "false"); }
+    if (open && moveFocus) {
+      var first = menu.querySelector("input, a[href], button");
+      if (first) { first.focus(); }
+    } else if (hamburger && menu.contains(document.activeElement)) {
+      hamburger.focus();
+    }
+  }
+  menu.inert = true;
   if (hamburger) {
     hamburger.addEventListener("click", function (event) {
       event.preventDefault();
       event.stopPropagation();
-      menu.style.marginLeft = "0px";
-      background.style.marginLeft = "0px";
+      setOpen(true, event.detail === 0);  // detail 0: opened from the keyboard
     });
   }
-  background.onclick = function () {
-    menu.style.marginLeft = "-320px";
-    background.style.marginLeft = "100%";
-  };
-  menu.onclick = function (event) {
-    event.stopPropagation();
-  };
+  background.onclick = function () { setOpen(false); };
+  menu.onclick = function (event) { event.stopPropagation(); };
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !menu.inert) { setOpen(false); }
+  });
 })();
 </script>"""
 
@@ -608,6 +614,14 @@ def main():
     year = str(datetime.date.today().year)
     footer = fill(FOOTER, year=year)
 
+    # ---- the shared header and footer that main.js and _tools/prerender.py put on every
+    # other page come from the same templates, so the whole site says the same thing
+    shared_header = HEADER.replace('<header class="header" id="header">\n', "", 1)
+    shared_header = shared_header.rsplit("</header>", 1)[0].replace(' aria-current="page"', "")
+    shared_footer = footer.replace('<footer class="footer" id="footer">\n', "", 1).rsplit("</footer>", 1)[0]
+    write("components/header.html", "<!-- generated by _blog/build.py from its HEADER template; edit it there -->\n" + shared_header)
+    write("components/footer.html", "<!-- generated by _blog/build.py from its FOOTER template; edit it there -->\n" + shared_footer)
+
     # ---- post pages
     for p in posts:
         url = SITE + page_url(p)
@@ -629,7 +643,7 @@ def main():
             "description": strip_tags(p["description"]),
             "datePublished": p["date"],
             "dateModified": p["date_modified"],
-            "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"},
+            "author": {"@type": "Person", "@id": SITE + "/#person", "name": AUTHOR, "url": SITE + "/"},
             "publisher": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"},
             "mainEntityOfPage": url,
             "url": url,
@@ -658,7 +672,7 @@ def main():
         "name": "Teddy Lazebnik Blog",
         "url": SITE + "/blog.html",
         "description": "Published non-academic papers, presentations, and blog posts by Teddy Lazebnik.",
-        "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/"},
+        "author": {"@type": "Person", "@id": SITE + "/#person", "name": AUTHOR, "url": SITE + "/"},
         "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": SITE + page_url(p),
                       "datePublished": p["date"]} for p in published],
     }

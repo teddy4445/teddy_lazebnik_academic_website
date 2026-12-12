@@ -19,7 +19,7 @@ class ResearchPosition extends Element
 		let html = '<div class="research">';
 		
 		// header
-		html += '<div class="research-title space-between"><h3 class="content-title">' + this.name + '</h3><p class="position-type research-duration">' + this.position_type + '</p></div><hr class="blue-hr">';
+		html += '<div class="research-title space-between"><h3 class="content-title" aria-level="2">' + this.name + '</h3><p class="position-type research-duration">' + this.position_type + '</p></div><hr class="blue-hr">';
 		// about this position
 		html += '<div class="team-section"><div class="collapsing-section-title"><div class="team-title space-between"><p class="content-subtitle">About this position</p><svg class="moreLessButton" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 13 8" width="13" height="8">'+
 		'</div><hr></div><div class="about-position-section collapsing-section open-section">' + this.description + '</div></div>';
