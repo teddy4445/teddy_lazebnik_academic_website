@@ -1,290 +1,207 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teddylazebnik.com/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/about.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.80</priority>
+    <loc>https://teddylazebnik.com/academia/</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/publications.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.80</priority>
+    <loc>https://teddylazebnik.com/academia/blog.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/research.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.80</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-1.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/teaching.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.80</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-10.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/advanced-programming-1-2021.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-11.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/advanced-programming-2-2021.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-12.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/deep-learning-for-computer-vision-2020.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-13.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/introduction-to-linear-mathematical-optimization-2020.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-14.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/mathematical-aspects-and-applications-of-modern-cyber-2023.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-15.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/numerical-analysis-2020.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-16.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/operating-systems-2023.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-17.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/tools-for-numerical-analysis-2020.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-18.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/courses/web-development-server-side-2023.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <priority>0.60</priority>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-19.html</loc>
   </url>
   <url>
-  <loc>https://teddylazebnik.com/blog.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-2.html</loc>
+  </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-55.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-20.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-54.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-21.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-53.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-22.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-52.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-23.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-51.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-24.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-49.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-25.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-48.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-26.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-47.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-27.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-46.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-28.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-45.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-29.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-44.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-3.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-43.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-30.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-42.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-31.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-41.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-32.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-40.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-33.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-39.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-34.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-35.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-35.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-38.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-36.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-36.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-38.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-34.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-39.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-33.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-4.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-32.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-40.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-31.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-41.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-30.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-42.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-29.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-43.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-28.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-44.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-27.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-45.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-26.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-46.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-25.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-47.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-24.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-48.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-23.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-49.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-22.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-5.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-21.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-51.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-20.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-52.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-19.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-53.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-18.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-54.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-17.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-55.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-16.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-6.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-15.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-7.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-14.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-8.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-13.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/blog/blog-post-9.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-12.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/courses.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-11.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/courses/haifa-rl-2026.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-5.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/courses/haifa-rl-2027.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-7.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/courses/jonkoping-rl-2025.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-6.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/courses/jonkoping-rl-2026.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-3.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/academia/work-with-me.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-2.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/business/</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-1.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/business/celato.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-4.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/business/founders.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-9.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/business/industry.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-10.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/business/portfolio.html</loc>
   </url>
   <url>
-    <loc>https://teddylazebnik.com/blog/blog-post-8.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://teddylazebnik.com/business/skana.html</loc>
   </url>
 </urlset>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Three ways to improve ML data labeling | Teddy Lazebnik</title>
+ <meta name="description" content="Compare annotations, cross-check labels with multiple reviewers and use disagreements to improve the next round of machine learning data collection.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-3.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Three ways to improve ML data labeling | Teddy Lazebnik">
+ <meta property="og:description" content="Compare annotations, cross-check labels with multiple reviewers and use disagreements to improve the next round of machine learning data collection.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-3.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2020-04-01">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Three ways to improve ML data labeling | Teddy Lazebnik">
+ <meta name="twitter:description" content="Compare annotations, cross-check labels with multiple reviewers and use disagreements to improve the next round of machine learning data collection.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-3.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-3.html","name":"Three ways to improve ML data labeling | Teddy Lazebnik","description":"Compare annotations, cross-check labels with multiple reviewers and use disagreements to improve the next round of machine learning data collection.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-3.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-3.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-3.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"3 techniques for a better quality of tagged data for ML tasks.","item":"https://teddylazebnik.com/academia/blog/blog-post-3.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-3.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-3.html","headline":"3 techniques for a better quality of tagged data for ML tasks.","description":"Compare annotations, cross-check labels with multiple reviewers and use disagreements to improve the next round of machine learning data collection.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-3.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2020-04-01","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2020-04-01">1 April 2020</time> · 3 minutes to read</div>
+ <h1>3 techniques for a better quality of tagged data for ML tasks.</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+At the age of data-driven algorithms, business, personal life, and much more we are seeing each day how machines "learn" to perform more complex which were out of reach with traditional algorithms. We see businesses optimize their sales, customer loyalty, and employee happiness by investing in analyzing the data we are able to collect in a cheap and fast way nowadays.
+</p>
+<p>
+Indeed, Peter Sondergaard said (and I quote): "Information is the oil of the 21st century, and analytics is the combustion engine".
+</p>
+<p>
+Other lead figures as Prof' Dan Ariely - expert of social economics or Geoffrey Moore addressing this phenomenon and its importance.
+</p>
+<p>
+But, (you anticipate that there is going to be a "but" any time soon) the enormous amount of data we have is, most of the time, unordered, not specific and the worst part - not correct. This is indeed a shameful situation as it makes the developing of new algorithms and business upon data-driven approach much harder. Let me clear things up with some example...
+</p>
+<p>
+You are a restaurant (the good type of course) trying to find if its clients are enjoying the new menu better then the old one. You decide to do a test and provide to the clients the food from the old menu and freebies of the new one just to hear their opinion [where did you find this star as a marketing manager? amazing idea!]. But there is a small problem, your clients are polite (who thought politeness is a bad thing...) and therefore score your new dishes always high cause they got them for free and you were nice so they don't want to harm your feelings. The result? a data that does not represent the truth at all; such unfortunate after all the investment in them.
+</p>
+<p>
+So, you may ask, what can we do to deal with these problems - we still wish to use data-driven algorithms. Well, there is no easy answer but I will present 3 techniques for improving the quality of your data.
+</p>
+<h2 class="hl hl-3">
+Compare other's work to yours
+</h2>
+<p>
+If you are handling a Vision or NLP problem it is classic to start by tagging by yourself [and we trust your tagging, after all - you know what you are doing ;)] when receiving tagging from other taggers. You wish to insert in there work, examples you already tagged and allow to tag them as well. This way, you can estimate the quality of there work and if it's done randomly, you can assume the same quality to the other tags. This allows not only to know the quality of your but by repeat the task with the same tagger to find where is the difficulties in the tagging process and then improve it.
+</p>
+<h2 class="hl hl-3">
+Cross validate with few taggers
+</h2>
+<p>
+This is both similar and different from the first techniques as one can take one of two ways using this technique. The first one is to give a few taggers the same examples and by combining their results (majority vote, average, sum, union, etc.) to ensure the quality it better. The problem is that the technique becomes expansive is one wish to improve the quality by giving the same example to more and more taggers. The second option is to give some percent (10% is a good rule of thumb) to two taggers (let's call them A, B) and another same percent from B's set of examples to another tagger (call them B, C). Do it to a list of taggers and validate only the first one to get a good understanding of the quality of the taggers on one hand and decrease the double-checking on the other hand.
+</p>
+<h2 class="hl hl-3">
+Use the tagging process to improve the tagging process
+</h2>
+<p>
+Like other systems improve by user's feedback, this process is not different. If you using (and you should) your own tagging software that your taggers us, you can not only receive the tagged data but a meta-data of the tagging process as well. Using this data, it is possible to see why and when your taggers get wrong or what takes them more time and makes the process more expensive. This is a similar idea of how improvement algorithms but finding the edge-cases they misbehave at; but this time with human taggers. <br/><br/>
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-08-01">1 August 2020</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-5.html">4 Things To Consider When User-Testing Your Service</a></h3></div><a class="wordlink" href="../blog/blog-post-5.html">Read post</a></article><article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-08-23">23 August 2023</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-31.html">Sustainable Urban Planning: Using Data to Create Greener Cities</a></h3></div><a class="wordlink" href="../blog/blog-post-31.html">Read post</a></article><article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-02-21">21 February 2026</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-51.html">Elastic Hashing: Beating Uniform Probing Without Reordering</a></h3></div><a class="wordlink" href="../blog/blog-post-51.html">Read post</a></article><article class="entry post-preview" data-item data-year="2018">
+ <p class="eyebrow"><time datetime="2018-03-01">1 March 2018</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-1.html">The History of NLP with the Hebrew Language</a></h3></div><a class="wordlink" href="../blog/blog-post-1.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

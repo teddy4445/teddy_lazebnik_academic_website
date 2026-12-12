@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Elastic hashing and uniform probing | Teddy Lazebnik</title>
+ <meta name="description" content="A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-51.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Elastic hashing and uniform probing | Teddy Lazebnik">
+ <meta property="og:description" content="A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-51.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2026-02-21">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Elastic hashing and uniform probing | Teddy Lazebnik">
+ <meta name="twitter:description" content="A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-51.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-51.html","name":"Elastic hashing and uniform probing | Teddy Lazebnik","description":"A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-51.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-51.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-51.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"Elastic Hashing: Beating Uniform Probing Without Reordering","item":"https://teddylazebnik.com/academia/blog/blog-post-51.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-51.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-51.html","headline":"Elastic Hashing: Beating Uniform Probing Without Reordering","description":"A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-51.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2026-02-21","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2026-02-21">21 February 2026</time> · 5 minutes to read</div>
+ <h1>Elastic Hashing: Beating Uniform Probing Without Reordering</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+      Open-addressed hash tables are one of those “so simple they’re scary” data structures:
+      store everything in one array, and if two keys collide, just keep probing until you find an empty slot.
+      They are fast, cache-friendly, and everywhere (databases, language runtimes, networking stacks… you name it).
+    </p>
+<p>
+      But at high load factors, open addressing becomes a game of musical chairs. If the table is
+      <em>1 − δ</em> full (so only a δ-fraction of slots are free), probing can get expensive—especially if you
+      care about the <em>worst</em> insertion/search and not only the average.
+    </p>
+<p>
+      A recent paper by Farach-Colton, Krapivin, and Kuszmaul revisits this classic topic and shows something
+      I honestly didn’t expect: even if you <strong>never move elements after they are inserted</strong> (no reordering),
+      you can still do dramatically better than the “folk wisdom” implied by decades of results.
+    </p>
+<div class="callout">
+<p>
+<strong>Two headline results:</strong><br/>
+        (1) A non-greedy scheme with <strong>O(1)</strong> amortized expected search probes and <strong>O(log(1/δ))</strong> worst-case expected probes.<br/>
+        (2) A greedy scheme with worst-case expected probes <strong>O(log²(1/δ))</strong>, disproving a long-standing conjecture by Yao.
+      </p>
+</div>
+<h2>The classic story: uniform probing and the coupon-collector wall</h2>
+<p>
+      If you learned hashing from Knuth, you likely met <em>uniform probing</em>: each key gets a random permutation
+      of the array as its probe order, and insertion takes the first free slot in that order.
+      At load factor <em>1 − δ</em>, the amortized expected probe complexity is Θ(log(1/δ)).
+    </p>
+<p>
+      This is not an accident. There’s a “coupon collector” flavor here: to fill almost all slots you need to
+      “discover” a lot of distinct empty positions, and the last few free slots become increasingly hard to hit.
+      Yao famously proved that among <em>greedy</em> strategies (always take the first free slot), Θ(log(1/δ)) amortized
+      is optimal—so many people internalized “open addressing without reordering can’t really beat log(1/δ).”
+    </p>
+<p>
+      The paper’s first twist is: that intuition is too pessimistic once you allow the insertion algorithm to be
+      <em>non-greedy</em> (still no moving old elements—just smarter decisions at insertion time).
+    </p>
+<h2>Elastic hashing: probe far, then “snap back”</h2>
+<p>
+      The first construction (called <strong>elastic hashing</strong>) answers a simple but deep question:
+      <em>Can we get amortized expected probe complexity better than log(1/δ) without reordering?</em>
+      The answer is yes—down to <strong>O(1)</strong>.
+    </p>
+<h3>The intuition in one paragraph</h3>
+<p>
+      Elastic hashing splits the array into progressively smaller “levels” (think: halves, quarters, eighths…).
+      When inserting a key, the algorithm may spend time probing a nearly-full level (to “collect coupons” and
+      learn about occupancy), but if it doesn’t quickly find a good spot, it redirects the key into the next level,
+      which is intentionally kept less full. The key idea is that the algorithm <strong>decouples insertion work</strong>
+      from <strong>search cost</strong>: it can afford many probes while deciding, yet still place the key in a position that
+      will be found with very few probes later.
+    </p>
+<h3>What you get (and why it matters)</h3>
+<ul>
+<li>
+<strong>Amortized expected search probes: O(1).</strong> Over the whole build-up to load factor <em>1 − δ</em>, the average
+        key becomes cheap to find.
+      </li>
+<li>
+<strong>Worst-case expected search probes: O(log(1/δ)).</strong> Even the “unlucky” insertions (late in the process)
+        are only logarithmic in the inverse slack.
+      </li>
+<li>
+<strong>Worst-case expected insertion time: O(log(1/δ)).</strong> The scheme spreads the coupon-collecting effort
+        so no single insertion is forced into a δ<sup>−1</sup>-style disaster.
+      </li>
+</ul>
+<p>
+      There is also a matching lower bound: if you prohibit reordering entirely, you can’t beat
+      <strong>Ω(log(1/δ))</strong> for worst-case expected probe complexity in general—so elastic hashing is optimal in that sense.
+    </p>
+<h2>Funnel hashing: greedy can be better than we thought</h2>
+<p>
+      The second part of the paper is about the greedy world, where the insertion must take the first free slot
+      in whatever probe sequence you give it. This is the regime where Yao’s earlier results live, and it is also
+      where a notorious conjecture lingered for decades:
+      that worst-case expected probe complexity should be basically Θ(1/δ) for greedy open addressing near full tables.
+    </p>
+<p>
+      The paper disproves this with a construction called <strong>funnel hashing</strong>.
+    </p>
+<h3>The funnel idea</h3>
+<p>
+      Instead of one monolithic probe sequence, the table is organized into multiple geometrically shrinking regions,
+      each further divided into buckets of size about <code>Θ(log(1/δ))</code>. A greedy insertion “attempts” to insert into one
+      bucket in each region (scan the bucket; if there’s an empty slot, take the first one), and only if it fails does it
+      move to the next region. If all regions fail, it falls back to a small “special” area designed to behave nicely.
+    </p>
+<p>
+      The outcome is a surprisingly clean bound:
+    </p>
+<ul>
+<li><strong>Worst-case expected probes: O(log²(1/δ)).</strong> (And the same for insertion time.)</li>
+<li>
+<strong>High-probability worst-case probes: O(log²(1/δ) + log log n).</strong>
+        So even the tail is well-controlled with very high probability.
+      </li>
+<li><strong>Amortized expected probes: O(log(1/δ)).</strong> Which matches the classic greedy barrier.</li>
+</ul>
+<p>
+      Importantly, the authors also provide matching lower bounds showing these “weird-looking” log-squared
+      and log-log terms are not artifacts of the proof: they are essentially the right answers for the model.
+    </p>
+<h2>So… what changed, conceptually?</h2>
+<div class="callout">
+<p>
+        If I had to summarize the conceptual upgrade in one sentence:<br/>
+<strong>Stop treating “the probe sequence” as a single linear destiny.</strong><br/>
+        Once you allow structure (levels, buckets) and you carefully manage how full each region gets,
+        you can distribute the pain of high load factors without paying for it on every lookup.
+      </p>
+</div>
+<p>
+      Elastic hashing shows that “no reordering” is not the same as “stuck with uniform probing performance.”
+      Funnel hashing shows that even within greedy rules, uniform probing isn’t the end of the story for worst-case behavior.
+    </p>
+<h2>Why should practitioners care?</h2>
+<p>
+      I don’t expect production hash tables to copy these constructions line-by-line tomorrow.
+      But results like these have a way of changing what we consider “possible,” and that matters:
+    </p>
+<ul>
+<li>
+<strong>High-load design space:</strong> If your system must run hot (high occupancy), it’s valuable to know that
+        low average lookup cost and good tail behavior are not inherently incompatible with “no moving elements.”
+      </li>
+<li>
+<strong>Latency tails:</strong> The difference between δ<sup>−1</sup> and polylog(1/δ) worst-case expectations can be the difference
+        between “rare annoyance” and “SLO violation.”
+      </li>
+<li>
+<strong>Theory-to-systems inspiration:</strong> Leveling, bucketing, and “fallback zones” show up in real systems all the time.
+        This paper gives a sharp theoretical lens for why those patterns work.
+      </li>
+</ul>
+<h2>Closing remarks</h2>
+<p>
+      Hashing is one of those areas where “it’s already solved” is almost always wrong.
+      This paper is a great example: by slightly reframing what the insertion algorithm is allowed to do
+      (non-greedy choices without reordering), and by engineering structure into the probe process,
+      the authors get optimal bounds that also settle (and overturn!) long-standing beliefs.
+    </p>
+<p class="small">
+      Reference: Farach-Colton, Krapivin, Kuszmaul, “Optimal Bounds for Open Addressing Without Reordering,” arXiv:2501.02305v2 (2025).
+      You can find it on arXiv by searching the identifier <code>2501.02305</code>.
+    </p>
+
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-12-05">5 December 2021</time><br>12 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-26.html">Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</a></h3></div><a class="wordlink" href="../blog/blog-post-26.html">Read post</a></article><article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-04-08">8 April 2026</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-53.html">The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</a></h3></div><a class="wordlink" href="../blog/blog-post-53.html">Read post</a></article><article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-03-15">15 March 2026</time><br>9 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-52.html">[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</a></h3></div><a class="wordlink" href="../blog/blog-post-52.html">Read post</a></article><article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-12-09">9 December 2025</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-49.html">Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</a></h3></div><a class="wordlink" href="../blog/blog-post-49.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

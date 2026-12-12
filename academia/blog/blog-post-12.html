@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Bird flocking and targeted drug delivery | Teddy Lazebnik</title>
+ <meta name="description" content="What do a flock of birds and a targeted drug delivery system have in common? A look at the mathematics of collective behavior.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-12.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Bird flocking and targeted drug delivery | Teddy Lazebnik">
+ <meta property="og:description" content="What do a flock of birds and a targeted drug delivery system have in common? A look at the mathematics of collective behavior.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-12.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2021-02-01">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Bird flocking and targeted drug delivery | Teddy Lazebnik">
+ <meta name="twitter:description" content="What do a flock of birds and a targeted drug delivery system have in common? A look at the mathematics of collective behavior.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-12.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-12.html","name":"Bird flocking and targeted drug delivery | Teddy Lazebnik","description":"What do a flock of birds and a targeted drug delivery system have in common? A look at the mathematics of collective behavior.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-12.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-12.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-12.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same","item":"https://teddylazebnik.com/academia/blog/blog-post-12.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-12.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-12.html","headline":"Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same","description":"What do a flock of birds and a targeted drug delivery system have in common? A look at the mathematics of collective behavior.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-12.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2021-02-01","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2021-02-01">1 February 2021</time> · 4 minutes to read</div>
+ <h1>Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+Imagine you are a world-class zoologist studying the flight of a new species of an exotic bird you recently discovered... You know that this species flies great distances, in the winter they even travel all the way across the mediterranean sea. To finish your study there is only one question left to answer: "if this species flies 100 meters high or not?".
+</p>
+<p>
+If you can just show that five birds fly over 100 meters high, it will be sufficient to say that this species fly 100 meters high and otherwise will prove they are not. This question keeps you awake at night. It sounds so easy to measure - so many possible ways to do it. You can fly next to them in some small airplane and measure your height during the flight. You can use some advanced telescopes and sail below them at sea. Unfortunately, you cannot do all of this as you do not have the budget (and if to be honest, the idea of spending days out of the office not really suits you after all).
+</p>
+<p>
+You need a simple, cheap, but reliable method to perform this measurement. From your study, you have a flock of these birds in the lab that you need to set free tomorrow. They will fly away and during their journey reach a place not too far from your colleague's lab.
+</p>
+<p>
+You think for yourself, I can put a sensor on each bird that measures if it flies 100 meters or not (using air pressure for example). If a bird even once crosses the 100 meters the sensor will show 1 while otherwise, it will show 0. If the sensor shows 1 for the first time, it stops measuring from this point on (to save battery).
+</p>
+<p>
+This is great! just do this, ask your colleague to catch the flock on its way, measure all the sensors to provide you the desired answer. But in life, things do not always go as planned and your colleague does not have time to catch a full flock of birds but just one. This makes the task harder, as the colleague can catch a random bird from the flock for us. Currently, its sensor will show either 0 or 1 which actually does not help our cause. How could we know if five birds pass the 100-meter threshold or not if each sensor measures the flight of a single bird?
+</p>
+<p>
+Well, there is this local Bluetooth thing on the sensors. Yes, this is not 200MB wifi but at least it will allow two sensors to communicate if the birds will be close enough to each other. Now, you think for yourself, I can work with this... Yes, this is a cheap sensor and therefore can store just a few numbers and basic mathematical operations. You can not afford to buy each bird a brand new laptop for the flight. (I just checked the bank account balance, you definitely can not disregard how cool it sounds you strange zoologist).
+</p>
+<p>
+The time is passing and the evening can be observed from the lab's window. You need to solve this mystery. If you just can mark in each sensor either five birds pass the threshold or not - you will not care which bird your colleague will catch. You don't really know how the sensors will interact. After all, birds flock flying over the sea is a messy situation and who knows how things could turn out. But, you recall that eventually, every two birds will meet during the flight and probably more than just once.
+</p>
+<p>
+If each sensor can show just six numbers this should do the trick. Well, if the sensors communicate, there will be one sensor sending a message, and one sensor receiving it. We can program the sending sensor to send its current value and then set it back to 0; while the receiving sensor will sum its current value with the one obtained by the sending sensor. When the sum is bigger than five, it just sets the sum to be five as five or more are irrelevant for you. This rule changes a bit in the case the sending sensor has a value of five. In this case, it does send its value but does not set its own to zero.
+</p>
+<p>
+This idea sounds lovely! But you still worry... Does this method work? does it work all the time no matter the order the sensors communicated at? You cannot afford to do mistakes here - you need to be sure. You take a paper and a pen and start writing some math. You wake up an hour later on your desk, a bit confused. Looking at the paper in front of you with the full proof that this method will always work. You do not recall how it got there but to be honest, you just happy it is there.
+</p>
+<p>
+The next morning you set the birds free and wait... Almost a week after, you got a phone call from your colleague: he says that the sensors show five! You have done it! You just finished your research, you handsome (with surprisingly above average mathematical training) zoologist.
+</p>
+<p>
+The readers who pay attention so far should notice that there is no comparison to drugs anywhere in sight. Well, this is because this comparison is problematic for a generic kind of drug. We can compare the birds flock to a drug if somehow, the drug was carried out in our body. Luckily for us, a great team of scientists invented nanoparticles. Which are extremely small, biological structures that operate as vehicles for drugs in the body.
+</p>
+<p>
+We can think about a nanoparticle like the bird from the story and a  targeted drug delivery nanoparticle as the sensor. Well, the nanoparticle will perform the communication and not the drug. When the <i>communication</i> is not the traditional transformation of data using some signal but a chemical reaction between two nanoparticles.
+</p>
+<p>
+The technology and technical implementation between the sensors on the birds and nanoparticles are largely different. Nevertheless, the mathematics are inherently the same between the two scenarios. This similarity allows us to program the nanoparticle's based drugs to perform different tasks inside the body.
+</p>
+<p>
+My research in medical nanoparticles (to be honest, nanorobots) is to focus on programming medicine to perform a variety of medical tasks.
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2017">
+ <p class="eyebrow"><time datetime="2017-04-01">1 April 2017</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-9.html">Medical Nanorobotics - Science or Science Fiction?</a></h3></div><a class="wordlink" href="../blog/blog-post-9.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-11-25">25 November 2021</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-25.html">Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</a></h3></div><a class="wordlink" href="../blog/blog-post-25.html">Read post</a></article><article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-04-01">1 April 2020</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-3.html">3 techniques for a better quality of tagged data for ML tasks.</a></h3></div><a class="wordlink" href="../blog/blog-post-3.html">Read post</a></article><article class="entry post-preview" data-item data-year="2016">
+ <p class="eyebrow"><time datetime="2016-07-01">1 July 2016</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-8.html">Most interesting people in history knew this fact</a></h3></div><a class="wordlink" href="../blog/blog-post-8.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Courses · Teddy Lazebnik</title>
+<script>
+const q=new URLSearchParams(location.search), id=q.get('course_id'), routes={"2143704": "courses/haifa-rl-2027.html", "2143704_2026": "courses/haifa-rl-2026.html", "TFSS25_2026": "courses/jonkoping-rl-2026.html", "TFSS25_2025": "courses/jonkoping-rl-2025.html"};
+const path=Object.hasOwn(routes,id)?routes[id]:'courses.html';
+const target=new URL(''+path,location.href);
+const section=q.get('section');
+if(path!=='courses.html' && (['General','Modules'].includes(section) || (section==='Updates' && id!=='TFSS25_2025')))target.searchParams.set('section',section);
+if(/^#module-[1-3]$/.test(location.hash))target.hash=location.hash;
+location.replace(target.href);
+</script><link rel="canonical" href="https://teddylazebnik.com/academia/courses.html"></head><body><a href="courses.html">View courses</a></body></html>

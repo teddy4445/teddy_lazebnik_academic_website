@@ -2,6 +2,7 @@
 # Course material (homework, solutions, exams, exercises, lecture notes and the
 # course folders) stays out of search results.
 User-agent: *
+Allow: /
 Disallow: /files/*hw
 Disallow: /files/*home_work
 Disallow: /files/*answer
@@ -22,7 +23,8 @@ Disallow: /files/ju_rl_course/
 Disallow: /files/rl_course/
 Disallow: /files/students/
 Disallow: /files/topology_course_papers/
-# Page sources and build scripts (the built pages are the ones at the site root, /blog/ and /courses/)
+# Maintenance files and source directories
+Disallow: /tools/
 Disallow: /_blog/
 Disallow: /_pages/
 Disallow: /_tools/

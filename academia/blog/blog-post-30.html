@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Data science and mathematics in medicine | Teddy Lazebnik</title>
+ <meta name="description" content="An exploration of the ways mathematical modeling and data science can contribute to healthcare, from understanding disease to comparing decisions.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-30.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Data science and mathematics in medicine | Teddy Lazebnik">
+ <meta property="og:description" content="An exploration of the ways mathematical modeling and data science can contribute to healthcare, from understanding disease to comparing decisions.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-30.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2023-04-11">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Data science and mathematics in medicine | Teddy Lazebnik">
+ <meta name="twitter:description" content="An exploration of the ways mathematical modeling and data science can contribute to healthcare, from understanding disease to comparing decisions.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-30.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-30.html","name":"Data science and mathematics in medicine | Teddy Lazebnik","description":"An exploration of the ways mathematical modeling and data science can contribute to healthcare, from understanding disease to comparing decisions.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-30.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-30.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-30.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"We are Ready to Unleash the Power of Data Science and Mathematics in Medicine","item":"https://teddylazebnik.com/academia/blog/blog-post-30.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-30.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-30.html","headline":"We are Ready to Unleash the Power of Data Science and Mathematics in Medicine","description":"An exploration of the ways mathematical modeling and data science can contribute to healthcare, from understanding disease to comparing decisions.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-30.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2023-04-11","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2023-04-11">11 April 2023</time> · 3 minutes to read</div>
+ <h1>We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+	The world of medicine is constantly changing and evolving, and data science and mathematics have become integral components of this progress.
+	Data science and mathematics can provide powerful insights into the diagnosis and treatment of diseases and can help to create more personalized and effective treatments while also acting in resource-bounded settings.
+	In this blog post, we explore some of the exciting examples of how data science and mathematics are being applied to medical research and healthcare delivery.
+	In particular, using spatial data about cells to improve treatment protocols, the development of personalized medicine using socio-demographic data, and the use of pandemic models to predict future outbreaks.
+</p>
+<h2 class="hl hl-4">Spatio Biology for Treatment Protocols</h2>
+<p>
+	Spatial data analysis of cells can provide valuable insights into the underlying mechanisms of diseases and their response to treatment.
+	By analyzing the location and behavior of cells within a tissue, researchers can identify patterns and associations that may not be apparent through traditional methods.
+	This information can be used to improve treatment protocols, such as identifying specific cell types that are resistant to therapy and developing targeted therapies to overcome this resistance.
+</p>
+<p>
+	For example, <a href="https://doi.org/10.1371/journal.pcbi.1004712">Scott et al. (2016)</a> use a mathematical model, called a hybrid cellular automaton, to study the effect of different vessel distributions on radiation therapy outcomes at the cellular level.
+	The authors show that the correlation between radiation outcome and spatial organization of vessels changes signs between relatively low and high vessel density.
+	Specifically, for relatively low vessel density, radiation efficacy is decreased when vessels are more homogeneously distributed, and the opposite is true, that radiation efficacy is improved when vessel organization is normalized in high densities.
+	This result suggests an alteration to the vessel normalization hypothesis which states that the normalization of vascular beds should improve radio- and chemo-therapeutic response.
+</p>
+<h2 class="hl hl-4">Personalized Medicine using Socio-demographic Data</h2>
+<p>
+	Personalized medicine aims to provide tailored medical treatments based on an individual's unique genetic, clinical, and lifestyle factors.
+	However, socio-demographic factors such as race, ethnicity, and socioeconomic status also play a crucial role in health outcomes and treatment response.
+	Therefore, incorporating socio-demographic data into personalized medicine approaches can improve patient outcomes and reduce healthcare disparities.
+</p>
+<p>
+	For example, <a href="https://www.biorxiv.org/content/10.1101/2021.09.02.458659v1.abstract">Lazebnik et al. (2021)</a> proposed a clinically relevant mathematical model of Bacillus Calmette-Guerin (BCG) based immunotherapy for type 1 diabetes (T1D) treatment.
+	The authors' model shows that BCG treatment is able to delay the T1D effects and provide long-term health benefits while it may modulate molecular and cellular manifestations of the disease but it does not eliminate T1D.
+	The main advantage of the proposed model is the ability to personalize the treatment protocol according to the patient’s metabolism and diet.
+	The authors show that individuals with different sugar consumption react statistically differently to the baseline treatment protocol. Thus, by altering the protocol using this knowledge, the treatments for different individuals were able to obtain better results.
+</p>
+<h2 class="hl hl-4">Predicting future outbreaks</h2>
+<p>
+	Predicting future outbreaks is a crucial aspect of disease control and prevention.
+	Mathematical models recently gain popularity in this context, predicting the spread of infectious diseases and identifying strategies for control and prevention.
+	For example, mathematical models were used during the COVID-19 pandemic to predict the potential spread of the virus and evaluate the effectiveness of control measures such as social distancing, lockdown, and vaccination.
+</p>
+<h2 class="hl hl-4">Future work</h2>
+<p>
+	As data science and mathematics continue to advance, the potential for their applications in medicine is vast.
+	One area of future work is the development of more sophisticated predictive models that incorporate a wider range of data, including genetic, clinical, lifestyle, and socio-demographic factors.
+	Current models and methods are usually limited to one or two of these data types, which narrows their ability to capture the patient's full picture.
+	Additionally, the integration of home monitoring data, such as the one obtained from wearable devices, can provide a more comprehensive view of their patients' health status compared to the current doctor-visit system.
+	This would allow for more personalized and timely interventions.
+</p>
+<p>
+	In order to achieve these goals, healthcare professionals would need to work together with technological individuals.
+	Moreover, making more clinical data accessible would be an important step in the right direction.
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2022">
+ <p class="eyebrow"><time datetime="2022-03-15">15 March 2022</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-27.html">The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</a></h3></div><a class="wordlink" href="../blog/blog-post-27.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-08-21">21 August 2021</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-23.html">Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</a></h3></div><a class="wordlink" href="../blog/blog-post-23.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-01-01">1 January 2021</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-11.html">Distributed Computing Based Drugs</a></h3></div><a class="wordlink" href="../blog/blog-post-11.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-11-25">25 November 2021</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-25.html">Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</a></h3></div><a class="wordlink" href="../blog/blog-post-25.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

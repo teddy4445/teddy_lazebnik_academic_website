@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Explainable boosting machines | Teddy Lazebnik</title>
+ <meta name="description" content="How an explainable boosting machine makes individual feature effects visible and helps developers interpret a model’s predictions.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-19.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Explainable boosting machines | Teddy Lazebnik">
+ <meta property="og:description" content="How an explainable boosting machine makes individual feature effects visible and helps developers interpret a model’s predictions.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-19.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2021-06-08">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Explainable boosting machines | Teddy Lazebnik">
+ <meta name="twitter:description" content="How an explainable boosting machine makes individual feature effects visible and helps developers interpret a model’s predictions.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-19.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-19.html","name":"Explainable boosting machines | Teddy Lazebnik","description":"How an explainable boosting machine makes individual feature effects visible and helps developers interpret a model’s predictions.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-19.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-19.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-19.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"[Short] A Step Towards Explainable AI - The Explainable Boosting Machine","item":"https://teddylazebnik.com/academia/blog/blog-post-19.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-19.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-19.html","headline":"[Short] A Step Towards Explainable AI - The Explainable Boosting Machine","description":"How an explainable boosting machine makes individual feature effects visible and helps developers interpret a model’s predictions.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-19.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2021-06-08","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2021-06-08">8 June 2021</time> · 2 minutes to read</div>
+ <h1>[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+Machine learning models are concerning new hilltops every day now and spreading into more fields of life such as medicine, military, life-supporting systems, and others which require individuals to put their faith in these models.
+How one can do so without understanding the model? more often than not, the answer is that people won't.
+This raises the problem of making an interpretable (not exactly as explainable) artificial intelligence (AI) that on the one hand have the same accuracy and performance and on the other hand, a human is able to understand <b>why</b> it make each decision.
+</p>
+<p>
+Into this gap comes a lot of models and libraries that play on the trade-off between performance and interpretability.
+This is quite trivial to understand - Linear regression (LR) and decision trees (DT) are quite simple and mostly explainable models which are not that accurate in general.
+Neural networks (NN) are black-box models which means they are hard to interpret but perform decently in general.
+In the middle, one can find ensemble models like random forests (RF) and gradient boosting (GB) that usually outperform LR and DT, but harder to interpret.
+For some time, this trade-off is assumed to be a global truth. Recently, several works challenging this assumption and aiming at the holy grail of the eXplanable AI (XAI) - both accurate and interpretable model.
+</p>
+<p>
+In this blog post I would claim that <b>there is no inherent trade-off between interpretability and accuracy</b> and would try to convince you that is true using Explainable Boosting Machine.
+</p>
+<h2 class="hl hl-4">Explainable Boosting Machine</h2>
+<small><b>Warranty note:</b> the following few sentences would assume a strong background in the field.</small><br/>
+
+EBM is a type of <a href="https://multithreaded.stitchfix.com/blog/2015/07/30/gam/" title="GAM">Generalized Additive Model (GAM)</a>,
+formalized by <a href="https://web.stanford.edu/~hastie/">Trevor Hastie</a> and <a href="https://statweb.stanford.edu/~tibs/">Robert Tibshirani</a>. In short, A GAM is any model that is a linear combination of <a href="https://www.sciencedirect.com/science/article/pii/B9780126157604500067"><i>shape</i> functions</a>.
+Therefore, one can treat GAM as an extension of the linear regression method (by assuming the shape functions are linear by themselves).
+This mathematical definition of GAMs directly defines why GAM are explainable - plot the shape functions constructing the model and you will see how the model uses each feature.
+
+<p>
+The classical GAM definition is elegant but suffers from a major shortage: it does not take into consideration the relationship between the features as it uses each feature individually.
+While classical GAM gives a decent performance on a wide range of datasets, it is still limited considering that even DT is combining features to make its predictions.
+</p>
+<p>
+A natural extension of the GAM is GA2M which adds all possible shape functions that take any two (Xi, Xj) features in addition to the linear terms.
+The idea is that shape functions that use two features are still explainable as they can be represented as heatmaps of 3d plots rather than lines or curves.
+It goes without saying that they are harder to interpret but by definition they are and we get a boost in performance so it is a fair deal.
+</p>
+<p>
+</p>
+<h2 class="hl hl-4">Conclusion</h2>
+<p>
+The times when one had to choose between accuracy and explainability are (probably) over.
+Any data scientist working on tabular data should try it at least once - especially if you work in a domain where explainability is mandatory, or runtime performance is key, you should give it a try.
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-03-15">15 March 2021</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-15.html">The graphs every AI developer must know and their python implementation</a></h3></div><a class="wordlink" href="../blog/blog-post-15.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-02-15">15 February 2021</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-13.html">A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</a></h3></div><a class="wordlink" href="../blog/blog-post-13.html">Read post</a></article><article class="entry post-preview" data-item data-year="2022">
+ <p class="eyebrow"><time datetime="2022-04-01">1 April 2022</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-28.html">Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</a></h3></div><a class="wordlink" href="../blog/blog-post-28.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-05-08">8 May 2021</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-17.html">[Technical Post] Running Python as fast as C code</a></h3></div><a class="wordlink" href="../blog/blog-post-17.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

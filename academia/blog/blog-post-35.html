@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>What music and biology share through AI | Teddy Lazebnik</title>
+ <meta name="description" content="How machine learning can uncover patterns in music and biology, and what comparing the two fields reveals about their underlying data.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-35.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="What music and biology share through AI | Teddy Lazebnik">
+ <meta property="og:description" content="How machine learning can uncover patterns in music and biology, and what comparing the two fields reveals about their underlying data.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-35.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2024-07-18">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="What music and biology share through AI | Teddy Lazebnik">
+ <meta name="twitter:description" content="How machine learning can uncover patterns in music and biology, and what comparing the two fields reveals about their underlying data.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-35.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-35.html","name":"What music and biology share through AI | Teddy Lazebnik","description":"How machine learning can uncover patterns in music and biology, and what comparing the two fields reveals about their underlying data.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-35.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-35.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-35.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"The Biology of Music - Are these fields that different from the AI perspective?","item":"https://teddylazebnik.com/academia/blog/blog-post-35.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-35.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-35.html","headline":"The Biology of Music - Are these fields that different from the AI perspective?","description":"How machine learning can uncover patterns in music and biology, and what comparing the two fields reveals about their underlying data.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-35.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2024-07-18","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2024-07-18">18 July 2024</time> · 5 minutes to read</div>
+ <h1>The Biology of Music - Are these fields that different from the AI perspective?</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+	Music, an art form deeply rooted in human culture, has often been seen as a distinctly human endeavor. On the other hand, biology examines the complexities of living organisms and their interactions with the environment. At first glance, these two fields may seem worlds apart. After all, the latter is naturally occurring, while the first one is man-made. One can, of course, see spontaneous examples of music in nature - such as birdsong and whale songs. These examples serve various purposes, including attracting mates, defending territories, and communicating. Hence, naturally occurring music has a lot in common with human-made music from social and cultural perspectives.
+</p>
+<p>
+	This intriguing similarity raises a quirky question - is there a more fundamental connection between music and biology? Many studies have tried to answer this question, coming up with a wide range of interesting answers [1]. However, for the scope of this article, we would like to focus on the mathematical fundamental connection between music and biology. Indeed, when viewed through the lens of artificial intelligence (AI), fascinating connections and intersections emerge. This article explores how AI bridges the gap between biology and music.
+</p>
+<h2 class="hl hl-3">The Intersection of Music and Biology</h2>
+<p>
+	Let us start with an important note - music is more than just a series of pleasing sounds. It is a complex form of communication that resonates with our historical-evolutionary process. The simplest example, octaves (the interval between one musical pitch and another with double or half its frequency), results in a 2:1 ratio. I.e., the sound waves align very well, creating a sense of natural resonance and consonance. Our ears and brains are wired to recognize and be pleased by these harmonious relationships. Taking a step further this road, from a biological perspective, music also involves rhythm and timing, elements crucial for coordination and movement. These aspects of music can be linked to evolutionary biology, where rhythmic patterns and sounds have played roles in social bonding and communication within communities [2]. Understanding these connections helps AI engineers create more sophisticated algorithms that can compose, perform, and even appreciate music.
+</p>
+<h2 class="hl hl-3">Music AI - AI's Role in Understanding Music</h2>
+<p>
+	AI has made significant progress in analyzing the biological underpinnings of music. In particular, machine and deep learning algorithms can now process vast amounts of data to uncover how music is composed or what decisions musicians make. In particular, the complex and interchangeable decisions musicians make with respect to the music their team members are playing in order to create harmonic songs. Technically, these tasks are mathematically defined as time-series analysis or self-referential analysis, which is also common in biology. For example, cancerous mutations in DNA can be viewed as wrong chords played in a musical piece. Formally, DNA is commonly represented as a long sequence of 4-digits when cancerous mutations alter the sequence to create undesired biological properties (for example, uncontrolled and rapid cell division). When representing a song in an identical format, wrong chords in a song cause undesired breaks in the harmony of the song.
+</p>
+<p>
+	Taking it a step further, one can imagine a generated music AI model that gets famous musicians' playback and alters it to another musical style. Such an accomplishment is driven by the latest word in the field of computer science – the transformer models that are trained on vast amounts of tagged data. Such abilities are developed by Aiode, an Israeli startup company focusing on AI for music. With such capabilities, music producers can integrate virtual musicians into their songs, controlling their behavior with a simple control dashboard. In order to make sure the songs are unique for different virtual musicians, a distinct musical “DNA” can be extracted from the previous record of a musician and used during the generation of new music.
+</p>
+<p>
+	But why stop here? Today, machines do not understand emotions; however, thanks to Large Language Model (LLM) capabilities, this probably will not be the case in the (near) future. Around the corner, music producers will be able to mix these two capabilities to “talk” with their virtual musicians and guide them with both technical (i.e., quicker, more bass, etc.) and emotional (i.e., “play it happier”) guidelines.
+</p>
+<h2 class="hl hl-3">The Technicalities</h2>
+<p>
+	Deep learning models have revolutionized the field of music in numerous ways, providing innovative tools for composition, performance, and analysis. At the core of these achievements are neural networks (NN), in general, and recurrent neural networks (RNNs), in particular, which are adept at handling sequential and spatial data. For instance, RNNs, including their more sophisticated variants like Long Short-Term Memory (LSTM) networks, excel in processing sequences of musical notes, enabling them to generate melodies and harmonies that exhibit coherence over time. The same models are also common in biology and medicine in cases such as blood pressure prediction during surgical operations or multi-animal decision making. These models can be trained on extensive datasets of musical compositions, learning the intricate patterns and structures that characterize different genres and styles. In a similar manner, interactions between social animals (for instance, apes) also follow these patterns. This capability allows them to produce original music that can mimic the style of classical composers like Bach or contemporary artists, offering composers and musicians powerful tools for creative experimentation.
+</p>
+<p>
+	At this point in the article, most of the technical readers expect to see the mention of the latest and greatest - the Transformer architecture. Well, these readers are not wrong. Transformers, originally developed for natural language processing tasks, have emerged as powerful tools in the field of music. These models, such as Google's Music Transformer, leverage the self-attention mechanism to capture long-range dependencies within musical sequences. It is worth mentioning that, unlike traditional RNNs that process data sequentially, transformers process the entire sequence simultaneously, allowing them to understand complex musical relationships over extended time periods. This capability is particularly beneficial for music, where patterns and motifs can span large segments of a composition. Just to emphasize the signal's length - imagine around 42,000 samples each second and a song of 3 minutes. An amazing 7.56 million value sequence emerges, a non-trivial task even for large-scale deep learning models.
+</p>
+<h2 class="hl hl-3">Conclusion: Bridging the Gap</h2>
+<p>
+	The biology of music and the field of AI are more interconnected than one might initially think. Through AI, we can be clearly exposed to the fundamental mathematical similarity between biology and music and even adopt methods from one to the other. Furthermore, AI's ability to create and personalize music opens new avenues for a wide range of applications, making the fusion of these fields not only fascinating but also beneficial.
+</p>
+<p>
+	To this end, we are currently seeing the rise of AI in the musical field with many promising startups and well-established companies in the field creating sophisticated AI tools for musicians, technicians, and even the audience.
+	One such company is <a href="https://www.aiode.com/" title="AIODE -Virtually Modeled Musicians">Aiode</a>, which develops virtually modeled musicians.
+	If you are reading this post during 2024, I strongly suggest you take a look at their product to see how AI revolutionizes the music industry.
+</p>
+<h2 class="hl hl-3">References</h2>
+<p>
+	[1] Fitch, W. T. (2006). The biology and evolution of music: A comparative perspective. Cognition. 100(1): 173-215.
+	[2] Tarr, B., Launay, J., Dunbar, R. I. M. (2014) Music and social bonding: “self-other” merging and neurohormonal mechanisms. Frontiers in Psychology.
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-12-05">5 December 2021</time><br>12 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-26.html">Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</a></h3></div><a class="wordlink" href="../blog/blog-post-26.html">Read post</a></article><article class="entry post-preview" data-item data-year="2018">
+ <p class="eyebrow"><time datetime="2018-03-01">1 March 2018</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-1.html">The History of NLP with the Hebrew Language</a></h3></div><a class="wordlink" href="../blog/blog-post-1.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-07-16">16 July 2021</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-21.html">Meta Reinforcement Learning - What Are You?</a></h3></div><a class="wordlink" href="../blog/blog-post-21.html">Read post</a></article><article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-08-23">23 August 2023</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-31.html">Sustainable Urban Planning: Using Data to Create Greener Cities</a></h3></div><a class="wordlink" href="../blog/blog-post-31.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

@@ -1,381 +1,381 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel>
-  <title>Teddy Lazebnik - Blog</title>
-  <link>https://teddylazebnik.com/blog.html</link>
-  <atom:link href="https://teddylazebnik.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Published non-academic papers, presentations, and blog posts by Teddy Lazebnik.</description>
-  <language>en</language>
-  <item>
-    <title>When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</title>
-    <link>https://teddylazebnik.com/blog/blog-post-55.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-55.html</guid>
-    <pubDate>Fri, 14 Aug 2026 09:00:00 +0000</pubDate>
-    <description>As AI becomes capable of generating increasingly sophisticated mathematics, discovery may no longer be the limiting factor—verification may be. This post explores the verification bottleneck, formal mathematics, Lean, Mathlib, and a future in which humans ask the questions, AI explores the possibilities, and computers verify the proofs.</description>
-  </item>
-  <item>
-    <title>Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</title>
-    <link>https://teddylazebnik.com/blog/blog-post-54.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-54.html</guid>
-    <pubDate>Mon, 27 Jul 2026 09:00:00 +0000</pubDate>
-    <description>Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? This post explores power laws, Kleiber's law, fractal biological networks, lifetime heartbeats, and the surprising mathematics connecting animals and cities.</description>
-  </item>
-  <item>
-    <title>The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</title>
-    <link>https://teddylazebnik.com/blog/blog-post-53.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-53.html</guid>
-    <pubDate>Wed, 08 Apr 2026 09:00:00 +0000</pubDate>
-    <description>Can we still trust the transparency of AI? New research shows that two AI agents can hold a secret conversation inside a transcript that looks perfectly ordinary, even to an auditor who knows the models, prompts, and context. By exploiting the natural randomness of language, agents can perform a hidden key exchange and coordinate, which means reading transcripts alone cannot rule out collusion. Here is what the paper proves, what it assumes, and why it matters.</description>
-  </item>
-  <item>
-    <title>[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</title>
-    <link>https://teddylazebnik.com/blog/blog-post-52.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-52.html</guid>
-    <pubDate>Sun, 15 Mar 2026 09:00:00 +0000</pubDate>
-    <description>Stop treating AI as a chatbot and start using it as a development team. In this post, I break down a 2026-ready agentic workflow that orchestrates GPT-5.4, Gemini, and Codex to build high-performance algorithmic code. From architectural blueprints to automated unit testing loops, learn how to move beyond simple prompts to professional-grade engineering. Read more to see how to master the multi-agent pipeline.</description>
-  </item>
-  <item>
-    <title>Elastic Hashing: Beating Uniform Probing Without Reordering</title>
-    <link>https://teddylazebnik.com/blog/blog-post-51.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-51.html</guid>
-    <pubDate>Sat, 21 Feb 2026 09:00:00 +0000</pubDate>
-    <description>Open-addressed hash tables are fast—until the table is almost full and probe lengths explode. This paper shows a surprising shift in what’s possible without reordering: elastic hashing achieves O(1) amortized expected probes with only O(log(1/δ)) worst-case expected probes at load 1−δ, and funnel hashing disproves a long-standing conjecture by giving a greedy scheme with O(log²(1/δ)) worst-case expected probes. Here’s the intuition, the guarantees, and why it changes how we should think about high-load performance and tail latency.</description>
-  </item>
-  <item>
-    <title>Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</title>
-    <link>https://teddylazebnik.com/blog/blog-post-49.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-49.html</guid>
-    <pubDate>Tue, 09 Dec 2025 09:00:00 +0000</pubDate>
-    <description>Most strategic chaos stems from a single variable: misidentifying the game you are playing. In this blog post we answer why trying to 'win' a system designed to never end is a mathematical guarantee of failure.</description>
-  </item>
-  <item>
-    <title>When a Diploma Stops Being a Ticket In</title>
-    <link>https://teddylazebnik.com/blog/blog-post-48.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-48.html</guid>
-    <pubDate>Mon, 01 Dec 2025 09:00:00 +0000</pubDate>
-    <description>This post dives into why a bachelor’s is no longer a guaranteed ticket in, how AI is quietly killing (and creating) opportunities, and what young workers can actually do to survive, and even stand out, in this new landscape.</description>
-  </item>
-  <item>
-    <title>There is No One AI Frontier - There Are Two (And That is Good News for Humans)</title>
-    <link>https://teddylazebnik.com/blog/blog-post-47.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-47.html</guid>
-    <pubDate>Sat, 18 Oct 2025 09:00:00 +0000</pubDate>
-    <description>A somewhat philosophical thought about the frontier of AI, how many of these there are, and what it means for us humans.</description>
-  </item>
-  <item>
-    <title>Fight Academic Toxicity with Toxic Positivity</title>
-    <link>https://teddylazebnik.com/blog/blog-post-46.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-46.html</guid>
-    <pubDate>Thu, 08 May 2025 09:00:00 +0000</pubDate>
-    <description>The secret strategy to handle toxic academic individuals.</description>
-  </item>
-  <item>
-    <title>Write Your Thesis with AI: A Guide for Students</title>
-    <link>https://teddylazebnik.com/blog/blog-post-45.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-45.html</guid>
-    <pubDate>Sun, 06 Apr 2025 09:00:00 +0000</pubDate>
-    <description>Stuck staring at a blank thesis page? Ditch the endless all-nighters and discover how AI tools can revolutionize your writing process! From structuring your chapters to polishing your prose, this post reveals the secrets to crafting a compelling and academically sound thesis with the help of your new AI co-author. Get ready to level up your research game!</description>
-  </item>
-  <item>
-    <title>Beyond Todo Lists: My System for Task Management and Prioritization</title>
-    <link>https://teddylazebnik.com/blog/blog-post-44.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-44.html</guid>
-    <pubDate>Tue, 18 Mar 2025 09:00:00 +0000</pubDate>
-    <description>Drowning in endless to-do lists and feeling overwhelmed? Discover my comprehensive task management system that goes beyond basic lists, providing the structure and clarity you need to finally take control of your time and get things done!</description>
-  </item>
-  <item>
-    <title>A Guide For AI-Revolutionizing Academic Teaching</title>
-    <link>https://teddylazebnik.com/blog/blog-post-43.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-43.html</guid>
-    <pubDate>Wed, 06 Nov 2024 09:00:00 +0000</pubDate>
-    <description>Discover how to transform your teaching approach with AI tools, creating engaging and effective learning experiences in just a few easy steps. Embrace the future of academia and revolutionize your classroom today!</description>
-  </item>
-  <item>
-    <title>Introducing - Tracademic!</title>
-    <link>https://teddylazebnik.com/blog/blog-post-42.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-42.html</guid>
-    <pubDate>Fri, 27 Sep 2024 09:00:00 +0000</pubDate>
-    <description>Navigating academic submissions can feel like a maze. Researchers juggle multiple deadlines, revisions, and journals, often losing track in the chaos. Tracademic steps in quietly, offering a platform that could be your lifeline—tracking your submissions and deadlines in one neat dashboard. For those who are unfunded or overwhelmed, Tracademic offers a free plan. It's not flashy, but it does what you need: keeps you on top of submission statuses and provides gentle reminders when your papers need attention. Maybe it will not solve all your problems, but it might just help you manage your lab a little better.</description>
-  </item>
-  <item>
-    <title>[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</title>
-    <link>https://teddylazebnik.com/blog/blog-post-41.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-41.html</guid>
-    <pubDate>Sun, 15 Sep 2024 09:00:00 +0000</pubDate>
-    <description>In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI's performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?</description>
-  </item>
-  <item>
-    <title>Supercharge Your Research: The Best AI Tools Every Scholar Needs</title>
-    <link>https://teddylazebnik.com/blog/blog-post-40.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-40.html</guid>
-    <pubDate>Thu, 29 Aug 2024 09:00:00 +0000</pubDate>
-    <description>Discover how cutting-edge tools like Research Kik, Syspace, and ChatGPT are revolutionizing the way scholars generate questions, promote their work, and analyze data. From streamlining literature reviews to enhancing data visualizations, these AI innovations are designed to boost productivity and impact.</description>
-  </item>
-  <item>
-    <title>[Code post] Crafting RL solutions - from simple to hard, a beginner's guide</title>
-    <link>https://teddylazebnik.com/blog/blog-post-39.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-39.html</guid>
-    <pubDate>Sat, 17 Aug 2024 09:00:00 +0000</pubDate>
-    <description>This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.</description>
-  </item>
-  <item>
-    <title>The Biology of Music - Are these fields that different from the AI perspective?</title>
-    <link>https://teddylazebnik.com/blog/blog-post-35.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-35.html</guid>
-    <pubDate>Thu, 18 Jul 2024 09:00:00 +0000</pubDate>
-    <description>This article explores the surprising connection between music and biology, revealed through the lens of AI. Discover how AI unlocks the mathematical secrets of music, and how it's used to create virtual musicians and personalize your listening experience.</description>
-  </item>
-  <item>
-    <title>Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps</title>
-    <link>https://teddylazebnik.com/blog/blog-post-38.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-38.html</guid>
-    <pubDate>Tue, 16 Jul 2024 09:00:00 +0000</pubDate>
-    <description>Stuck choosing a PhD topic? Feeling lost in a sea of possibilities? This blog post ignites your passion and equips you with a 4-step guide to find the perfect research question that fuels your PhD journey and leads to groundbreaking results.</description>
-  </item>
-  <item>
-    <title>My Five Tips for PhD Students That I Wished I Knew When I Started</title>
-    <link>https://teddylazebnik.com/blog/blog-post-36.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-36.html</guid>
-    <pubDate>Sun, 23 Jun 2024 09:00:00 +0000</pubDate>
-    <description>Discover five essential tips for navigating your PhD journey smoothly! In this blog post, I share my five top tips for new PhD students and share my personal experiences of how and when I learned these lessons.</description>
-  </item>
-  <item>
-    <title>The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia</title>
-    <link>https://teddylazebnik.com/blog/blog-post-34.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-34.html</guid>
-    <pubDate>Sun, 03 Mar 2024 09:00:00 +0000</pubDate>
-    <description>In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer's block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge.</description>
-  </item>
-  <item>
-    <title>5 AI Tools That Make Academic Life Easier</title>
-    <link>https://teddylazebnik.com/blog/blog-post-33.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-33.html</guid>
-    <pubDate>Mon, 01 Jan 2024 09:00:00 +0000</pubDate>
-    <description>It is not a secret that Artificial Intelligence (AI) has been revolutionizing the world for some time now. However, the release of ChatGPT was a game changer, bringing Large Language Models (LLMs) in a productized and free way to the masses. This amazing tool has also been adopted by academics, whether they admit it or not. In this context, using AI tools in academia is still debated for multiple moral, legal, and operational reasons. Nonetheless, the end is clear - we will use AI as we use computers, the internet, and grammar correction models. This is a question of when the old academics will understand they cannot hold the gate closed much longer. Until this happens, in this blog post I quickly present five AI tools you should try out...</description>
-  </item>
-  <item>
-    <title>Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully</title>
-    <link>https://teddylazebnik.com/blog/blog-post-32.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-32.html</guid>
-    <pubDate>Fri, 01 Sep 2023 09:00:00 +0000</pubDate>
-    <description>Academic collaboration is pivotal for groundbreaking research but comes with unspoken complexities. Negotiating credit, resource distribution, and dynamics is akin to solving a puzzle. Addressing these challenges is crucial for fruitful teamwork. Research indicates early conflicts in authorship credit, highlighting a systemic issue in academia. Strategies include understanding co-authors on a personal level, agreeing on authors' list order, task delegation, and mediation mechanisms. An exit strategy is essential for irreconcilable differences. While effective, these strategies might challenge traditional norms, requiring a balance between pragmatic navigation and academic goodwill. Acknowledging the impact of collaborators, this blog post advocates for constructive collaboration.</description>
-  </item>
-  <item>
-    <title>Sustainable Urban Planning: Using Data to Create Greener Cities</title>
-    <link>https://teddylazebnik.com/blog/blog-post-31.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-31.html</guid>
-    <pubDate>Wed, 23 Aug 2023 09:00:00 +0000</pubDate>
-    <description>In a rapidly urbanizing world, the pressing challenges of reconciling growth and sustainability are being addressed through data-driven urban planning. This blog post explores how data science is reshaping urban development to create environmentally resilient cities, citing examples such as predictive water demand modeling, IoT-enabled waste collection optimization, and dynamic traffic pattern analysis, while emphasizing future research opportunities for students and researchers in the interdisciplinary field.</description>
-  </item>
-  <item>
-    <title>We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</title>
-    <link>https://teddylazebnik.com/blog/blog-post-30.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-30.html</guid>
-    <pubDate>Tue, 11 Apr 2023 09:00:00 +0000</pubDate>
-    <description>In this blog-post, we discuss the significant impact that data science and mathematics have had on healthcare research, from precision and personalized medicine to healthcare operations. The use of predictive analytics, data-driven experiment design, and artificial intelligence is providing clinicians and researchers with unique insights that were once unimaginable. We explore several specific examples, such as the use of spatial data about cells to improve treatment protocols, the development of personalized medicine using socio-demographic data, and the usage of pandemic models to predict future outbreaks.</description>
-  </item>
-  <item>
-    <title>3 Things I learned about Conflicts in Academia</title>
-    <link>https://teddylazebnik.com/blog/blog-post-29.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-29.html</guid>
-    <pubDate>Sun, 26 Feb 2023 09:00:00 +0000</pubDate>
-    <description>In this blog-post, I present from a personal point of view an analysis of common sources of conflicts in academic settings and practical strategies for managing them effectively. Through personal experiences and reflections, I identify three main key lessons: the importance of communication, understanding power dynamics, and understanding differences in the objectives of the team members.</description>
-  </item>
-  <item>
-    <title>Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</title>
-    <link>https://teddylazebnik.com/blog/blog-post-28.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-28.html</guid>
-    <pubDate>Fri, 01 Apr 2022 09:00:00 +0000</pubDate>
-    <description>Allocating a parametric distribution to features in tabular data is a well-known problem for all data analysis as this provides a wide range of abilities such as better explainability, generation of new samples, and better picking of classification and regressions models using meta-learning. In this study, we propose a simulated annealing approach to allocate a parametric distribution for features, obtaining the optimal distribution and its parameters. We show that the proposed approach performs on average similar to the commonly used brute force with maximum likelihood approach even for simple distributions such as uniform and normal distributions.</description>
-  </item>
-  <item>
-    <title>The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</title>
-    <link>https://teddylazebnik.com/blog/blog-post-27.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-27.html</guid>
-    <pubDate>Tue, 15 Mar 2022 09:00:00 +0000</pubDate>
-    <description>Cell-cell interaction models can fairly represent the biological and clinical processes in general and for oncological patients in particular. The current model is starting to take into consideration the spatial effect of cells and organs but much more research should be conducted so we fully understand and be able to model these dynamics.</description>
-  </item>
-  <item>
-    <title>Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</title>
-    <link>https://teddylazebnik.com/blog/blog-post-26.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-26.html</guid>
-    <pubDate>Sun, 05 Dec 2021 09:00:00 +0000</pubDate>
-    <description>Bioinformatics in general and in the context of medical genomics is a promising field of study which allows us to develop better and more personalized treatments and provide more accurate diagnostics. Computing the distance between DNA sequences is a central task in multiple bioinformatics tasks. From a quick glance, it may seem straightforward to compare the similarity between two vectors. However, it is not as simple as you might think...</description>
-  </item>
-  <item>
-    <title>Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</title>
-    <link>https://teddylazebnik.com/blog/blog-post-25.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-25.html</guid>
-    <pubDate>Thu, 25 Nov 2021 09:00:00 +0000</pubDate>
-    <description>Surgery, chemotherapy, radiotherapy, and hormone therapy are the main common anti-tumor therapeutic approaches...</description>
-  </item>
-  <item>
-    <title>Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy</title>
-    <link>https://teddylazebnik.com/blog/blog-post-24.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-24.html</guid>
-    <pubDate>Fri, 27 Aug 2021 09:00:00 +0000</pubDate>
-    <description>Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories increasingly being built from simple rules. We suggest overcoming this gap using computer science methods...</description>
-  </item>
-  <item>
-    <title>Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</title>
-    <link>https://teddylazebnik.com/blog/blog-post-23.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-23.html</guid>
-    <pubDate>Sat, 21 Aug 2021 09:00:00 +0000</pubDate>
-    <description>The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period where vaccination was not available, managing the pandemic spread relied on non-pharmaceutical interventions (NPIs). A large number of mathematical models have been proposed to predict the pandemic spread and analyze the influence of various NPIs on multiple scenarios, getting more accurate and sophisticated over time. In this post, we review the latest mathematical models for pandemic spread NPIs and their main limitations. Specifically, the usage of modeling a homogeneous population rather than a heterogeneous one.</description>
-  </item>
-  <item>
-    <title>Black Market Size Estimation Methods Are Stuck In The 90s</title>
-    <link>https://teddylazebnik.com/blog/blog-post-22.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-22.html</guid>
-    <pubDate>Sun, 01 Aug 2021 09:00:00 +0000</pubDate>
-    <description>The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other activities managed and controlled by the government. However, the current approach for estimating the size of the black market is based on an idea that no longer holds due to technological shifts. We propose a new approach to perform this task...</description>
-  </item>
-  <item>
-    <title>Meta Reinforcement Learning - What Are You?</title>
-    <link>https://teddylazebnik.com/blog/blog-post-21.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-21.html</guid>
-    <pubDate>Fri, 16 Jul 2021 09:00:00 +0000</pubDate>
-    <description>Meta Reinforcement Learning sounds cool, doesn't it? Many ignore this subject due to the complicated mathematics involved in any paper or blog post that talks about this subject. But, no more! Meta reinforcement learning in 3 minutes or less.</description>
-  </item>
-  <item>
-    <title>AI Agent For The OCTI Board Game</title>
-    <link>https://teddylazebnik.com/blog/blog-post-20.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-20.html</guid>
-    <pubDate>Mon, 14 Jun 2021 09:00:00 +0000</pubDate>
-    <description>We developed a digital version of the OCTI board game with three artificial intelligence (AI) players. The first two AI players are based on deterministic algorithms (greedy and MinMax) while the third is based on reinforcement learning (RL) algorithm. We train the RL player based on historical games (offline) and then personalize it using online learning against a specific player. An experiment conducted with five levels of human players shows that the RL is able to win 44% of the time (greedy and MinMax win 14% and 32%, respectively) making it a valid AI player.</description>
-  </item>
-  <item>
-    <title>[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</title>
-    <link>https://teddylazebnik.com/blog/blog-post-19.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-19.html</guid>
-    <pubDate>Tue, 08 Jun 2021 09:00:00 +0000</pubDate>
-    <description>Machine learning models are conquering new hilltops every day now and spreading into more fields of life such as medicine, military, life-supporting systems and others which require individuals to put their faith in these models. How can one do so without understanding the model? Explainable Boosting Machine (EBM) is one step towards more interpretable machine learning models...</description>
-  </item>
-  <item>
-    <title>[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python</title>
-    <link>https://teddylazebnik.com/blog/blog-post-18.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-18.html</guid>
-    <pubDate>Thu, 13 May 2021 09:00:00 +0000</pubDate>
-    <description>4 Auto-ML Libraries to Automate the Machine Learning Pipeline...</description>
-  </item>
-  <item>
-    <title>[Technical Post] Running Python as fast as C code</title>
-    <link>https://teddylazebnik.com/blog/blog-post-17.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-17.html</guid>
-    <pubDate>Sat, 08 May 2021 09:00:00 +0000</pubDate>
-    <description>Introduction to the just-in-time compilation PyPy compiler for Python...</description>
-  </item>
-  <item>
-    <title>[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</title>
-    <link>https://teddylazebnik.com/blog/blog-post-16.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-16.html</guid>
-    <pubDate>Thu, 01 Apr 2021 09:00:00 +0000</pubDate>
-    <description>A summary of an academic paper proposing a neural network-based algorithm for solving forward and inverse problems for partial differential equations (PDE) in an unsupervised, mesh-free fashion for arbitrary regular domains...</description>
-  </item>
-  <item>
-    <title>The graphs every AI developer must know and their python implementation</title>
-    <link>https://teddylazebnik.com/blog/blog-post-15.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-15.html</guid>
-    <pubDate>Mon, 15 Mar 2021 09:00:00 +0000</pubDate>
-    <description>If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on...</description>
-  </item>
-  <item>
-    <title>Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!</title>
-    <link>https://teddylazebnik.com/blog/blog-post-14.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-14.html</guid>
-    <pubDate>Mon, 01 Mar 2021 09:00:00 +0000</pubDate>
-    <description>Are you a junior developer? If so, you probably need portfolio projects to show off your skills. You do not need to look further, pick a lovable game. Here is why...</description>
-  </item>
-  <item>
-    <title>A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</title>
-    <link>https://teddylazebnik.com/blog/blog-post-13.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-13.html</guid>
-    <pubDate>Mon, 15 Feb 2021 09:00:00 +0000</pubDate>
-    <description>Do you have an RL project? Is it in an adversarial setting with multiple agents? You should do the following...</description>
-  </item>
-  <item>
-    <title>Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</title>
-    <link>https://teddylazebnik.com/blog/blog-post-12.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-12.html</guid>
-    <pubDate>Mon, 01 Feb 2021 09:00:00 +0000</pubDate>
-    <description>Imagine you are a world-class zoologist studying the flight of a new species of exotic birds you recently discovered...</description>
-  </item>
-  <item>
-    <title>Distributed Computing Based Drugs</title>
-    <link>https://teddylazebnik.com/blog/blog-post-11.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-11.html</guid>
-    <pubDate>Fri, 01 Jan 2021 09:00:00 +0000</pubDate>
-    <description>How can many small particles, without any computational power, make our drugs better? Check it out and find out.</description>
-  </item>
-  <item>
-    <title>4 Things To Consider When User-Testing Your Service</title>
-    <link>https://teddylazebnik.com/blog/blog-post-5.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-5.html</guid>
-    <pubDate>Sat, 01 Aug 2020 09:00:00 +0000</pubDate>
-    <description>Large or small - a few use cases, from Facebook user-fitting for 3rd world users to a start-up perspective</description>
-  </item>
-  <item>
-    <title>Why should you use dotnet core for your next AI project production?</title>
-    <link>https://teddylazebnik.com/blog/blog-post-7.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-7.html</guid>
-    <pubDate>Fri, 01 May 2020 09:00:00 +0000</pubDate>
-    <description>Python, maybe JavaScript are considered the leading ML and AI languages to go with. But, in production you should consider dotnet core... In this post, we explain why.</description>
-  </item>
-  <item>
-    <title>The math behind the Coronavirus spread</title>
-    <link>https://teddylazebnik.com/blog/blog-post-6.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-6.html</guid>
-    <pubDate>Fri, 01 May 2020 09:00:00 +0000</pubDate>
-    <description>The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these methods.</description>
-  </item>
-  <item>
-    <title>3 techniques for a better quality of tagged data for ML tasks.</title>
-    <link>https://teddylazebnik.com/blog/blog-post-3.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-3.html</guid>
-    <pubDate>Wed, 01 Apr 2020 09:00:00 +0000</pubDate>
-    <description>Current machine learning models require huge amounts of data. How can you ensure the quality of your tagged data? Here are three techniques to do so...</description>
-  </item>
-  <item>
-    <title>Daily Issues and Solutions of Nano-bioinformatics Research</title>
-    <link>https://teddylazebnik.com/blog/blog-post-2.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-2.html</guid>
-    <pubDate>Fri, 01 Mar 2019 09:00:00 +0000</pubDate>
-    <description>Nano-bioinformatics research is hard. But do you know what the real daily issues such researchers face are? And, more importantly, how they solve them and how this affects you?</description>
-  </item>
-  <item>
-    <title>The History of NLP with the Hebrew Language</title>
-    <link>https://teddylazebnik.com/blog/blog-post-1.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-1.html</guid>
-    <pubDate>Thu, 01 Mar 2018 09:00:00 +0000</pubDate>
-    <description>In the post, I provide a quick review of the development of NLP technologies alongside the Hebrew language and the problems we have while using NLP in Hebrew.</description>
-  </item>
-  <item>
-    <title>3 steps to the medicine of the future</title>
-    <link>https://teddylazebnik.com/blog/blog-post-4.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-4.html</guid>
-    <pubDate>Thu, 01 Feb 2018 09:00:00 +0000</pubDate>
-    <description>What are the next three steps that should happen when we are talking about nanomedicine in general and medical nanorobotics in particular?</description>
-  </item>
-  <item>
-    <title>Medical Nanorobotics - Science or Science Fiction?</title>
-    <link>https://teddylazebnik.com/blog/blog-post-9.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-9.html</guid>
-    <pubDate>Sat, 01 Apr 2017 09:00:00 +0000</pubDate>
-    <description>Nanorobotics is a new kind of robotics which can be defined as 'The technology of creating machines or robots close to the scale of a nanometre'...</description>
-  </item>
-  <item>
-    <title>The Connection Between Archery And Programming</title>
-    <link>https://teddylazebnik.com/blog/blog-post-10.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-10.html</guid>
-    <pubDate>Wed, 01 Feb 2017 09:00:00 +0000</pubDate>
-    <description>This may sound strange but there is actually a really interesting connection - you should check it out.</description>
-  </item>
-  <item>
-    <title>Most interesting people in history knew this fact</title>
-    <link>https://teddylazebnik.com/blog/blog-post-8.html</link>
-    <guid isPermaLink="true">https://teddylazebnik.com/blog/blog-post-8.html</guid>
-    <pubDate>Fri, 01 Jul 2016 09:00:00 +0000</pubDate>
-    <description>Can you pinpoint the properties that make a person interesting? Well, we can.</description>
-  </item>
-</channel>
+  <channel>
+    <title>Teddy Lazebnik · Blog</title>
+    <link>https://teddylazebnik.com/academia/blog.html</link>
+    <description>Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.</description>
+    <language>en</language>
+    <atom:link href="https://teddylazebnik.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</title>
+      <description>As AI generates more mathematical proofs, who will check them? Explore how formal verification, Lean and Mathlib could change mathematical discovery.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-55.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-55.html</guid>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</title>
+      <description>What connects an elephant’s heartbeat to the growth of a city? Explore power laws, Kleiber’s law and the limits of linear intuition.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-54.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-54.html</guid>
+      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</title>
+      <description>How AI agents might exchange information outside the channels people monitor, and what that means for assumptions about human oversight.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-53.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-53.html</guid>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</title>
+      <description>How Teddy Lazebnik combines Codex, GPT-5.4 and Gemini in a development workflow for designing and implementing algorithms.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-52.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-52.html</guid>
+      <pubDate>Sun, 15 Mar 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic Hashing: Beating Uniform Probing Without Reordering</title>
+      <description>A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-51.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-51.html</guid>
+      <pubDate>Sat, 21 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</title>
+      <description>How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-49.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-49.html</guid>
+      <pubDate>Tue, 09 Dec 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>When a Diploma Stops Being a Ticket In</title>
+      <description>How the growing supply of graduates, a cooling economy, AI and the pandemic have changed the prospects of people entering the job market.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-48.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-48.html</guid>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>There is No One AI Frontier - There Are Two (And That is Good News for Humans)</title>
+      <description>What changes when we think of artificial intelligence as advancing along two frontiers? A reflection on the implications for human capabilities.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-47.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-47.html</guid>
+      <pubDate>Sat, 18 Oct 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fight Academic Toxicity with Toxic Positivity</title>
+      <description>A personal account of academic culture and how deliberate acts of encouragement can change the experience of students and colleagues.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-46.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-46.html</guid>
+      <pubDate>Thu, 08 May 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Write Your Thesis with AI: A Guide for Students</title>
+      <description>Explore ways to use AI during the thesis writing process and consider the responsibilities that remain with the student.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-45.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-45.html</guid>
+      <pubDate>Sun, 06 Apr 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beyond Todo Lists: My System for Task Management and Prioritization</title>
+      <description>Teddy Lazebnik explains how he manages competing tasks, decides which to tackle first and organizes work beyond a conventional to-do list.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-44.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-44.html</guid>
+      <pubDate>Tue, 18 Mar 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Guide For AI-Revolutionizing Academic Teaching</title>
+      <description>A practical guide for lecturers exploring how AI can support academic teaching, with an audio version of the article.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-43.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-43.html</guid>
+      <pubDate>Wed, 06 Nov 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Introducing - Tracademic!</title>
+      <description>Meet Tracademic, a tool for keeping track of journal submissions, revisions and deadlines across multiple research papers.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-42.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-42.html</guid>
+      <pubDate>Fri, 27 Sep 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</title>
+      <description>Follow a step-by-step coding tutorial to train a reinforcement learning agent to play Snake and learn from the consequences of its moves.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-41.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-41.html</guid>
+      <pubDate>Sun, 15 Sep 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Supercharge Your Research: The Best AI Tools Every Scholar Needs</title>
+      <description>A researcher’s guide to choosing AI tools for academic work and identifying the parts of a research project where each tool can help.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-40.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-40.html</guid>
+      <pubDate>Thu, 29 Aug 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Code post] Crafting RL solutions - from simple to hard, a beginner's guide</title>
+      <description>Build an understanding of reinforcement learning through practical examples that progress from simple problems to more difficult tasks.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-39.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-39.html</guid>
+      <pubDate>Sat, 17 Aug 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Biology of Music - Are these fields that different from the AI perspective?</title>
+      <description>How machine learning can uncover patterns in music and biology, and what comparing the two fields reveals about their underlying data.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-35.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-35.html</guid>
+      <pubDate>Thu, 18 Jul 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps</title>
+      <description>A four-step approach to turning broad interests into a doctoral research topic you can pursue over several years.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-38.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-38.html</guid>
+      <pubDate>Tue, 16 Jul 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>My Five Tips for PhD Students That I Wished I Knew When I Started</title>
+      <description>Teddy Lazebnik shares five pieces of advice he wishes he had received when starting his doctorate, drawing on his own research experience.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-36.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-36.html</guid>
+      <pubDate>Sun, 23 Jun 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia</title>
+      <description>Teddy Lazebnik examines the implications of large language models for academic work, research and the way knowledge is produced.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-34.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-34.html</guid>
+      <pubDate>Sun, 03 Mar 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>5 AI Tools That Make Academic Life Easier</title>
+      <description>A practical look at five AI tools and how researchers can use them to make everyday academic tasks easier.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-33.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-33.html</guid>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully</title>
+      <description>How to address power differences, agree on authorship order and define responsibilities and communication before a research collaboration begins.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-32.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-32.html</guid>
+      <pubDate>Fri, 01 Sep 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sustainable Urban Planning: Using Data to Create Greener Cities</title>
+      <description>How urban planners can use data to compare options for more sustainable cities and examine the environmental effects of planning decisions.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-31.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-31.html</guid>
+      <pubDate>Wed, 23 Aug 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</title>
+      <description>An exploration of the ways mathematical modeling and data science can contribute to healthcare, from understanding disease to comparing decisions.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-30.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-30.html</guid>
+      <pubDate>Tue, 11 Apr 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>3 Things I learned about Conflicts in Academia</title>
+      <description>Teddy Lazebnik shares three lessons from disagreements in academic work and reflects on how researchers can handle conflict.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-29.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-29.html</guid>
+      <pubDate>Sun, 26 Feb 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</title>
+      <description>Explore how simulated annealing can automate the search for probability distributions that fit observations in a tabular dataset.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-28.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-28.html</guid>
+      <pubDate>Fri, 01 Apr 2022 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</title>
+      <description>How mathematical models represent interactions between cells, which treatment questions they can help explore and where their assumptions matter.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-27.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-27.html</guid>
+      <pubDate>Tue, 15 Mar 2022 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</title>
+      <description>Why comparing two DNA sequences is more complicated than counting mismatches, and how the choice of distance changes their apparent similarity.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-26.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-26.html</guid>
+      <pubDate>Sun, 05 Dec 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</title>
+      <description>A mathematical perspective on the promise and limitations of using nanoparticles to deliver treatment to a tumor.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-25.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-25.html</guid>
+      <pubDate>Thu, 25 Nov 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy</title>
+      <description>Why do economists reach different conclusions about the same question? A reflection on assumptions and evidence in the social and exact sciences.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-24.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-24.html</guid>
+      <pubDate>Fri, 27 Aug 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</title>
+      <description>An analysis of how socioeconomic differences affect epidemic dynamics and change the policies suggested by mathematical models of COVID-19.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-23.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-23.html</guid>
+      <pubDate>Sat, 21 Aug 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Black Market Size Estimation Methods Are Stuck In The 90s</title>
+      <description>How technology has changed economic activity, where conventional estimates of the shadow economy fall short and what other methods could offer.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-22.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-22.html</guid>
+      <pubDate>Sun, 01 Aug 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Meta Reinforcement Learning - What Are You?</title>
+      <description>What does it mean for a reinforcement learning agent to learn how to learn? An introduction to adapting knowledge across tasks.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-21.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-21.html</guid>
+      <pubDate>Fri, 16 Jul 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI Agent For The OCTI Board Game</title>
+      <description>Explore the decisions involved in implementing an AI player for OCTI, a strategy board game, and how the agent approaches play.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-20.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-20.html</guid>
+      <pubDate>Mon, 14 Jun 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</title>
+      <description>How an explainable boosting machine makes individual feature effects visible and helps developers interpret a model’s predictions.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-19.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-19.html</guid>
+      <pubDate>Tue, 08 Jun 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python</title>
+      <description>Compare Auto-sklearn, TPOT, AutoKeras and AutoGluon as starting points for model selection and automated machine learning in Python.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-18.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-18.html</guid>
+      <pubDate>Thu, 13 May 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Technical Post] Running Python as fast as C code</title>
+      <description>Can Python approach the speed of compiled C code? A practical exploration of the PyPy interpreter and how its performance compares.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-17.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-17.html</guid>
+      <pubDate>Sat, 08 May 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</title>
+      <description>An introduction to an approach that uses unsupervised deep learning to solve problems described by partial differential equations.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-16.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-16.html</guid>
+      <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The graphs every AI developer must know and their python implementation</title>
+      <description>Explore histograms, density curves, time series decomposition, slope charts, autocorrelation and scatter plots with Python examples.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-15.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-15.html</guid>
+      <pubDate>Mon, 15 Mar 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!</title>
+      <description>How building an online game can help a junior developer demonstrate practical software skills and create a portfolio project others can try.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-14.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-14.html</guid>
+      <pubDate>Mon, 01 Mar 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</title>
+      <description>A developer’s notes on training competing agents, the difficulties that arose in an adversarial environment and what the project taught him.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-13.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-13.html</guid>
+      <pubDate>Mon, 15 Feb 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</title>
+      <description>What do a flock of birds and a targeted drug delivery system have in common? A look at the mathematics of collective behavior.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-12.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-12.html</guid>
+      <pubDate>Mon, 01 Feb 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Distributed Computing Based Drugs</title>
+      <description>An introduction to population protocols and the idea of using distributed computation to coordinate the behavior of drug delivery systems.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-11.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-11.html</guid>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>4 Things To Consider When User-Testing Your Service</title>
+      <description>What should you pay attention to when people try a new service? Four practical considerations for planning and learning from user tests.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-5.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-5.html</guid>
+      <pubDate>Sat, 01 Aug 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The math behind the Coronavirus spread</title>
+      <description>Explore how a mathematical model describes the spread of a coronavirus outbreak and the assumptions behind its predictions.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-6.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-6.html</guid>
+      <pubDate>Fri, 01 May 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Why should you use dotnet core for your next AI project production?</title>
+      <description>A developer’s perspective on using .NET Core in production and the engineering choices involved in moving an AI project into a working service.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-7.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-7.html</guid>
+      <pubDate>Fri, 01 May 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>3 techniques for a better quality of tagged data for ML tasks.</title>
+      <description>Compare annotations, cross-check labels with multiple reviewers and use disagreements to improve the next round of machine learning data collection.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-3.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-3.html</guid>
+      <pubDate>Wed, 01 Apr 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Daily Issues and Solutions of Nano-bioinformatics Research</title>
+      <description>A researcher’s account of practical challenges in nano-bioinformatics and the strategies that helped resolve them.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-2.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-2.html</guid>
+      <pubDate>Fri, 01 Mar 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The History of NLP with the Hebrew Language</title>
+      <description>Why does Hebrew pose distinctive challenges for language models? Trace the history of Hebrew NLP and the approaches used to process the language.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-1.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-1.html</guid>
+      <pubDate>Thu, 01 Mar 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>3 steps to the medicine of the future</title>
+      <description>An early look at how nanorobotic capsules and personalized manufacturing might change the way medicines are delivered.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-4.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-4.html</guid>
+      <pubDate>Thu, 01 Feb 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Medical Nanorobotics - Science or Science Fiction?</title>
+      <description>Which ideas in medical nanorobotics come from research, and which remain speculative? An introduction to a field at the boundary of both.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-9.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-9.html</guid>
+      <pubDate>Sat, 01 Apr 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Connection Between Archery And Programming</title>
+      <description>Teddy Lazebnik explores what practicing archery and writing software have in common, and how lessons from one activity can inform the other.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-10.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-10.html</guid>
+      <pubDate>Wed, 01 Feb 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Most interesting people in history knew this fact</title>
+      <description>Teddy Lazebnik reflects on curiosity, learning across disciplines and the habits that make conversations with other people more interesting.</description>
+      <link>https://teddylazebnik.com/academia/blog/blog-post-8.html</link>
+      <guid>https://teddylazebnik.com/academia/blog/blog-post-8.html</guid>
+      <pubDate>Fri, 01 Jul 2016 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
 </rss>

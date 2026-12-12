@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Finite and infinite games in strategy | Teddy Lazebnik</title>
+ <meta name="description" content="How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-49.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Finite and infinite games in strategy | Teddy Lazebnik">
+ <meta property="og:description" content="How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-49.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2025-12-09">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Finite and infinite games in strategy | Teddy Lazebnik">
+ <meta name="twitter:description" content="How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-49.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-49.html","name":"Finite and infinite games in strategy | Teddy Lazebnik","description":"How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-49.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-49.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-49.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability","item":"https://teddylazebnik.com/academia/blog/blog-post-49.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-49.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-49.html","headline":"Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability","description":"How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-49.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2025-12-09","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2025-12-09">9 December 2025</time> · 4 minutes to read</div>
+ <h1>Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+In applied mathematics and systems theory, we often look at "games" as optimization problems.
+We define players, variables, and an objective function we are trying to maximize.
+But one of the most critical errors we make—whether in policy, business, or even academic careers—is misidentifying the type of game we are actually playing.
+I recently reflected on the concept of Game Theory in the context of long-term strategy, specifically the distinction between Finite and Infinite games (a concept popularized by James Carse and later Simon Sinek).
+It turns out that most chaos and uncertainty in our systems stem not from bad moves, but from applying finite rules to an infinite context.
+Let is break down the mathematics of these games and why playing the wrong one leads to "quagmires" rather than solutions.
+</p>
+<h2 class="hl hl-4">The Two Types of Games</h2>
+<p>
+To understand the stability of a system, we first have to define the parameters of the game. <b>Finite Games</b>: These have known players, fixed rules, and an agreed-upon objective (e.g., Baseball, Chess, or a grant application deadline). The goal is to win.
+<b>Infinite Games</b>: These feature both known and unknown players. The rules are changeable, and there is no "winning." The objective is to perpetuate the game.
+In a finite game, the game ends when someone wins. In an infinite game, the game ends only when a player runs out of the will or resources to continue playing.
+</p>
+<h2 class="hl hl-4">System Stability</h2>
+<p>
+When we analyze the interactions between these players, we see distinct patterns of stability:
+<b>Finite vs. Finite (Stable)</b>: When two baseball teams play, the system is stable. Everyone agrees on the rules and the endpoint.
+<b>Infinite vs. Infinite (Stable)</b>: The Cold War was, paradoxically, a stable system. Both the US and the Soviet Union were "infinite" players. They weren't trying to "win" in a traditional sense (which would mean mutual annihilation); they were trying to stay in the game and maintain the balance of power.
+<b>Finite vs. Infinite (Unstable)</b>: This is where chaos emerges. When a finite player (fighting to win) meets an infinite player (fighting to survive/perpetuate), the finite player inevitably finds themselves in a quagmire.
+</p>
+<h2 class="hl hl-4">The Quagmire of the "Winner" Mindset</h2>
+<p>
+History provides a clear dataset for this instability. Consider the United States in Vietnam or the Soviets in Afghanistan. In both cases, a great power was fighting a finite war (fighting to beat an army or achieve a specific objective), while their opponents were fighting an infinite war (fighting for their lives and their ideology).
+</p>
+<p>
+The infinite player doesn't need to "beat" the finite player; they just need to wait until the finite player exhausts their resources or will. The finite player eventually drops out, not because they "lost" on the battlefield, but because the cost of playing became too high.
+We see this in business constantly. Companies playing "finite" (trying to beat the quarter, crush the competition) are often baffled by competitors playing "infinite" (driven by a long-term vision). The finite player burns out trying to "win" a game that has no end.
+</p>
+<p>
+If the goal of an infinite game is endurance, what is the optimal strategy? It requires shifting our objective function from Interests (Finite) to Values (Infinite).
+The "What" (Interests): These are finite and fluctuating. They are convenient decisions based on immediate gain.
+The "Why" (Values): These are enduring constants.
+A stable strategy requires filtering decisions through values first, then interests.
+Consider the Cold War again. It was sustained by three distinct tensions: Nuclear, Ideological, and Economic. The West had a clear "Not That"—a unified definition of what they stood against. This clarity allowed for long-term strategic alignment.
+Today, we face a "Cold War 2.0" scenario with similar tensions (Pakistan/North Korea for nuclear; Islamic Extremism for ideological; China for economic), yet we lack that singular clarity. We are attempting to "win" isolated conflicts (finite) rather than navigating the enduring geopolitical landscape (infinite).
+</p>
+<p>
+From a systems perspective, consistency reduces entropy. When we make decisions based solely on interests (e.g., "should we use torture?"), the output is unpredictable because interests change with the wind. We hide these decisions because they conflict with our internal logic (our values).
+However, when we act on values, even when it hurts our immediate interests, we become predictable. For example, treating an injured enemy combatant in our own hospitals is not in our immediate "interest," but it is consistent with our "values."
+This predictability creates trust with allies (nodes in our network) and clarity for adversaries. In an infinite game, trust is the resource that allows you to keep playing.
+</p>
+<h2 class="hl hl-4">Take Home Message</h2>
+<p>
+Whether we are looking at global politics, the AI race, or our own academic careers, we must ask ourselves: Which game are we playing?
+If we are playing to "win" (be the best researcher, beat the market, win the war), we are playing a finite game in an infinite world. Eventually, we will run out of resources. But if we play to perpetuate the game, to advance knowledge, to uphold values, to keep the system healthy, we build a strategy that endures.
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-06-14">14 June 2021</time><br>17 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-20.html">AI Agent For The OCTI Board Game</a></h3></div><a class="wordlink" href="../blog/blog-post-20.html">Read post</a></article><article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-08-17">17 August 2024</time><br>14 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-39.html">[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide</a></h3></div><a class="wordlink" href="../blog/blog-post-39.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-03-01">1 March 2021</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-14.html">Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!</a></h3></div><a class="wordlink" href="../blog/blog-post-14.html">Read post</a></article><article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-02-21">21 February 2026</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-51.html">Elastic Hashing: Beating Uniform Probing Without Reordering</a></h3></div><a class="wordlink" href="../blog/blog-post-51.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

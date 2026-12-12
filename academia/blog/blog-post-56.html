@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>The Riemann hypothesis and proof verification | Teddy Lazebnik</title>
+ <meta name="description" content="A reflection on the difference between formally checking a mathematical proof and understanding the ideas behind it.">
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-56.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="noindex,follow">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="The Riemann hypothesis and proof verification | Teddy Lazebnik">
+ <meta property="og:description" content="A reflection on the difference between formally checking a mathematical proof and understanding the ideas behind it.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-56.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/post-56.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2026-12-13T07:00:00+02:00">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="The Riemann hypothesis and proof verification | Teddy Lazebnik">
+ <meta name="twitter:description" content="A reflection on the difference between formally checking a mathematical proof and understanding the ideas behind it.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/post-56.jpg">
+ <meta name="twitter:image:alt" content="A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck">
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<section class="intro" data-until="2026-12-13T07:00:00+02:00"><p class="eyebrow">Blog</p><h1>Coming soon</h1><p class="lead">This post will be published on 13 December 2026.</p><div class="actions"><a class="wordlink" href="../blog.html">Browse published posts</a></div></section><div data-publish-at="2026-12-13T07:00:00+02:00" hidden class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2026-12-13">13 December 2026</time> · 8 minutes to read</div>
+ <h1>A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>On Friday, 20 November 2026, a short PDF appeared on a mathematician's personal website. In four pages, Levent Alpöge, a mathematician at Anthropic, wrote that he believed he had found a proof of the Riemann Hypothesis while working with Claude. Attached was not a paper but a Lean library of roughly 17 million lines spread over about 175,000 files.</p>
+<p>The next day, the Lean Focused Research Organization and the Mathlib Initiative issued a joint statement certifying that both the formal statement and the formal proof are correct. Two weeks later, on 4 December, the Clay Mathematics Institute called the announcement "a moment of enormous historic significance", and awarded no prize.</p>
+<p>So here is where we stand. The most famous open problem in mathematics appears to be settled, with a level of mechanical certainty that no human-refereed proof has ever had. And yet, in the words of Fields Medallist James Maynard, <b>no human on the planet really understands the proof properly</b>.</p>
+<p>In August I wrote that as AI generates more and more mathematics, <a href="../blog/blog-post-55.html">verification would become the bottleneck</a>. Three months later, the bottleneck has moved. Verification took days. <b>Understanding is the new bottleneck</b>, and it may take years.</p>
+<p>
+<img decoding="async" width="1600" height="900" alt="A two-by-two grid comparing famous proofs by whether a machine has checked them and whether humans understand them" loading="lazy" src="../../blog/images/blog_56_checked_vs_understood.webp"/>
+</p>
+<p><i>Figure 1. Two independent questions about any proof: has it been checked, and is it understood? The Riemann Hypothesis proof sits in a corner that was almost empty until this year.</i></p>
+<h2>What Actually Happened</h2>
+<p>It is worth being precise, because the news coverage was not always careful.</p>
+<p><b>20 November.</b> Alpöge posted the note and the Lean archive. The note describes a route descended from Sergei Stepanov's elementary 1969 method for the function-field analogue of the hypothesis, and it also claims the Generalized Riemann Hypothesis for Dirichlet L-functions. The wider families of L-functions are not covered.</p>
+<p><b>21 November.</b> The Lean FRO and the Mathlib Initiative certified the result. Their checks answered the questions you should ask of any formal proof: Is the formal statement the right one? (They used Mathlib's own definition of the Riemann Hypothesis, vetted long before this proof existed.) Does the code prove exactly that statement? (Two independent comparison tools matched the theorem to the definition.) Is the proof itself valid? (Lean's kernel accepted the exported proof, and so did several independently written proof checkers.)</p>
+<p><b>The following days.</b> Independent groups rebuilt the library on their own machines and reproduced the export. Others started shrinking it: within a week a much shorter Lean proof was published, and number theorists began writing guides to the argument.</p>
+<p><b>4 December.</b> The Clay Mathematics Institute issued its statement. Under its rules, a Millennium Prize requires publication in a qualifying outlet, a two-year waiting period, and general acceptance by the mathematical community. Those rules were written for a world where "accepted" and "understood" meant the same thing.</p>
+<p>Not everyone is celebrating. Andrew Granville, for example, criticized the note as garbled and questioned its timing. That skepticism is healthy. But notice what the skeptics are mostly <i>not</i> arguing: that the formal proof is wrong. The debate has moved from "is it true?" to "what does it mean, and who gets to say we know it?"</p>
+<h2>Why We Can Trust It Without Understanding It</h2>
+<p>For three and a half centuries, trusting a proof meant trusting people: the author, the referees, and eventually the community that read, taught, and built on the result. Formal verification changes the unit of trust. Instead of trusting a chain of human readers, you trust three much smaller things:</p>
+<p><b>1. The statement.</b> The formal definition must say what mathematicians mean by the Riemann Hypothesis. Here this risk is unusually small, because the definition was written and reviewed years ago by people with no stake in this proof.<br/>
+<b>2. The checker.</b> Lean's kernel is a small program that applies a fixed set of logical rules. Running several independently written checkers on the same exported proof makes a hidden checker bug very unlikely.<br/>
+<b>3. The axioms.</b> The proof uses the standard foundations that the rest of Mathlib uses, and the tools can list exactly which axioms were invoked.</p>
+<p>None of these require anyone to read the 17 million lines. This is exactly the separation between discovery and verification that I described in August, and it worked better and faster than I expected. As one MIT mathematician put it to Scientific American, the chance of anything fishy is approximately zero.</p>
+<h2>What Is Missing: Understanding</h2>
+<p>Kevin Buzzard summarized the strange situation in one line: we don't even know why the theorem is true. Dan Margalit of Vanderbilt put it differently: as far as we can be sure of anything, the hypothesis is correct, but for him human understanding is the whole point of mathematics.</p>
+<p>This matters for more than sentiment. A proof is not only a certificate that a statement holds. For working mathematicians, it is also:</p>
+<p><b>An explanation.</b> It tells you <i>why</i> the primes are distributed as regularly as the hypothesis says, and therefore what else should be true.<br/>
+<b>A toolbox.</b> The techniques invented for one hard problem usually unlock others. A proof that no one can read is a toolbox no one can open.<br/>
+<b>A map.</b> Thousands of papers assume the Riemann Hypothesis. Knowing <i>how</i> it is proved tells us which of those results come with extra structure for free, and which generalizations are now within reach.</p>
+<p>There are early signs that the toolbox can be opened. According to Maynard, one result already extracted from the proof is a strikingly simple new proof of Deligne's work on the Weil conjectures. If that holds up, it is exactly what understanding looks like: an idea, separated from the machinery, doing work somewhere else.</p>
+<h2>We Have Been Here Before (Almost)</h2>
+<p>Mathematics has met each corner of Figure 1 before, just never this one at this scale.</p>
+<p><b>The Four Colour Theorem (1976).</b> Appel and Haken reduced the problem to a large number of configurations and checked them by computer. Many mathematicians were uneasy for decades. In 2005 Georges Gonthier formalized the whole proof in the Coq proof assistant, which settled the correctness question. But the idea of the proof was always human, and it was understood: what nobody wanted to do was check thousands of cases by hand.</p>
+<p><b>The Kepler Conjecture (1998).</b> Thomas Hales's proof of the optimal way to stack spheres was so computation-heavy that the referees famously reported they were only 99% certain. Hales responded with the Flyspeck project, a complete formal proof finished in 2014. Again, the strategy was understood; only the checking was in question.</p>
+<p><b>The classification of finite simple groups.</b> Tens of thousands of pages across hundreds of papers, written by around a hundred authors. Very few people have read all of it. It is "understood" collectively, in pieces, and the community has spent decades writing a streamlined second-generation proof.</p>
+<p><b>Mochizuki's inter-universal Teichmüller theory (2012).</b> The mirror image of the Riemann case: a human-written proof of the abc conjecture that is in principle readable, but that most experts do not accept, following the gap identified by Scholze and Stix in 2018. Understanding without checkability can be just as stuck as checkability without understanding.</p>
+<p>The new element in 2026 is that both the strategy <i>and</i> the details came, to a large degree, from a machine. Previous computer-assisted proofs outsourced the bookkeeping. This one outsourced the idea.</p>
+<h2>Understanding Is Now a Research Program</h2>
+<p>If understanding is the bottleneck, then producing it is a research problem in its own right, and a very computational one. A few directions I find promising:</p>
+<p><b>Proof compression.</b> The original library is huge because it was generated, not edited. The community has already started shrinking it, and every refactoring that keeps the kernel happy is safe by construction. A shorter proof is not automatically an understood proof, but it is a much smaller haystack.</p>
+<p><b>Proof cartography.</b> A formal proof is a giant dependency graph of definitions and lemmas. Network science gives us tools to ask which nodes carry the weight: which lemmas have the highest centrality, which clusters correspond to "chapters", and which parts are generic infrastructure that could be replaced by existing Mathlib results. I would bet that a small fraction of the lemmas contain most of the new ideas.</p>
+<p><b>Checkable explanations.</b> We can ask AI systems to explain the proof in prose, but prose can hallucinate. A better target is an explanation whose key claims are linked to specific formal lemmas, so that every sentence of the human story points to a statement that the kernel has already verified. That gives us the readability of a paper with the reliability of the formal proof.</p>
+<p><b>Human reading groups.</b> Old-fashioned, and still irreplaceable. Number theorists are already writing guides to the argument. The fastest route to understanding will likely be humans and machines reading together: the machine answering "where is this used?" and "what breaks if I remove this hypothesis?", and the humans deciding what is interesting.</p>
+<h2>What Changes for Mathematicians</h2>
+<p>The uncomfortable conclusion is that one of the main jobs of a research mathematician, checking whether arguments are correct, is being automated much faster than the other main job, explaining why things are true. That shifts the value of human work towards:</p>
+<p><b>Explaining.</b> Papers that make a machine proof understandable will be among the most important papers of the next few years, and our hiring and promotion systems should treat them that way.<br/>
+<b>Choosing.</b> Deciding which statements deserve proofs, and which formal definitions capture what we actually mean.<br/>
+<b>Teaching.</b> If a result is not taught, it is not really part of mathematics yet. Someone has to turn the proof into a lecture.</p>
+<p>It also forces institutions to decide what they are certifying. The Clay Institute's rules assume that publication and community acceptance are signs that people understand a proof. Journals will face the same question: what does it mean to "publish" a 17-million-line proof, and what is a referee supposed to referee? I will come back to the future of peer review next week.</p>
+<h2>The Real Lesson</h2>
+<p>In August I argued that our infrastructure for trust had to scale with our infrastructure for generation. That turned out to be the easy part. The formal tools did their job, in days.</p>
+<p>The hard part is the infrastructure for <i>meaning</i>. A theorem that is certified but not understood is like a map with the right destination and no roads drawn on it: we know where we are going to end up, but we have learned nothing about the terrain. Drawing the roads is still human work, at least for now, and there has never been a more interesting time to do it.</p>
+<h2>References</h2>
+<p>
+Alpöge, L. (2026). <a href="https://alpo.ge/">Note and Lean archive announcing a proof of the Riemann Hypothesis</a>. Released 20 November 2026.<br/>
+Lean FRO and Mathlib Initiative. (2026). <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean verification of the Riemann Hypothesis (joint statement)</a>. 21 November 2026.<br/>
+Clay Mathematics Institute. (2026). <a href="https://www.claymath.org/millennium/riemann-hypothesis/">The Riemann Hypothesis: Millennium Prize Problem page and statement</a>. 4 December 2026.<br/>
+Bombieri, E. (2000). Problems of the Millennium: The Riemann Hypothesis. Official problem description, Clay Mathematics Institute.<br/>
+Brumfiel, G. (2026). <a href="https://www.wunc.org/2026-11-28/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out">Did AI just solve a century-old math problem? Mathematicians are trying to find out</a>. NPR, 28 November 2026.<br/>
+IEEE Spectrum. (2026). <a href="https://spectrum.ieee.org/riemann-ai-proof">Coverage of the AI-assisted Riemann Hypothesis proof and what counts as a proof</a>.<br/>
+Gonthier, G. (2008). Formal proof: the four-color theorem. <i>Notices of the AMS</i>, 55(11), 1382–1393.<br/>
+Hales, T., et al. (2017). A formal proof of the Kepler conjecture. <i>Forum of Mathematics, Pi</i>, 5, e2.<br/>
+Scholze, P., &amp; Stix, J. (2018). Why abc is still a conjecture. Manuscript.<br/>
+Lazebnik, T. (2026). <a href="../blog/blog-post-55.html">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</a>.
+</p>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-08-14">14 August 2026</time><br>10 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-55.html">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</a></h3></div><a class="wordlink" href="../blog/blog-post-55.html">Read post</a></article><article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-12-01">1 December 2025</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-48.html">When a Diploma Stops Being a Ticket In</a></h3></div><a class="wordlink" href="../blog/blog-post-48.html">Read post</a></article><article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-10-18">18 October 2025</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-47.html">There is No One AI Frontier - There Are Two (And That is Good News for Humans)</a></h3></div><a class="wordlink" href="../blog/blog-post-47.html">Read post</a></article><article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-08-01">1 August 2020</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-5.html">4 Things To Consider When User-Testing Your Service</a></h3></div><a class="wordlink" href="../blog/blog-post-5.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

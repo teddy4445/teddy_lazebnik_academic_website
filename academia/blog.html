@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Blog on AI, mathematics and academic life | Teddy Lazebnik</title>
+ <meta name="description" content="Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.">
+
+ <link rel="icon" href="../shared/mark.svg">
+ <link rel="stylesheet" href="../shared/base.css">
+ <link rel="stylesheet" href="../shared/sections.css">
+ <link rel="stylesheet" href="academia.css">
+ <link rel="preload" href="../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="archive.css">
+ <script src="../shared/motion.js" defer></script>
+ <script src="../shared/sections.js" defer></script>
+
+ <script src="academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Blog on AI, mathematics and academic life | Teddy Lazebnik">
+ <meta property="og:description" content="Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Blog on AI, mathematics and academic life | Teddy Lazebnik">
+ <meta name="twitter:description" content="Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"CollectionPage","@id":"https://teddylazebnik.com/academia/blog.html#page","url":"https://teddylazebnik.com/academia/blog.html","name":"Blog on AI, mathematics and academic life | Teddy Lazebnik","description":"Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html","author":{"@id":"https://teddylazebnik.com/#person"},"description":"Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.","inLanguage":"en"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="./" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="./">Home</a>
+            <a href="work-with-me.html">Work with me</a>
+            <a href="blog.html" aria-current="page">Blog</a>
+            <a href="courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<section class="intro "><h1>Blog</h1><p class="lead">Essays on science, mathematics and artificial intelligence.</p></section><section class="catalog"><form hidden class="filters" role="search"><label>Find a post<input type="search" name="query" autocomplete="off" placeholder="Search…"></label><label>Year<select name="year"><option value="">All</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option></select></label><button type="reset">Reset</button></form><p class="feedback" role="status" hidden></p><article class="entry post-preview" data-item data-year="2026" data-publish-at="2026-12-27T07:00:00+02:00" hidden>
+ <p class="eyebrow"><time datetime="2026-12-27">27 December 2026</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-58.html">Patient Digital Twins: Promise vs. Evidence</a></h3><p>Digital twins of patients are everywhere in 2026, from consulting reports to grant calls. But how many meet the definition, and how many have been shown to help patients? This post reviews the evidence, explains why validating a twin is harder than validating an ordinary model, and offers a checklist for telling a real twin from a well-marketed simulation.</p></div><a class="wordlink" href="blog/blog-post-58.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026" data-publish-at="2026-12-20T07:00:00+02:00" hidden>
+ <p class="eyebrow"><time datetime="2026-12-20">20 December 2026</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-57.html">Peer Review Under an AI Flood: A Queueing View</a></h3><p>Submissions to journals grew by a third in early 2026, while the pool of willing reviewers barely moved. Using a simple queueing model, this post shows why a one-third increase in submissions can make decisions about four times slower, how an overloaded system quietly trades quality for speed, and which uses of AI actually help.</p></div><a class="wordlink" href="blog/blog-post-57.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026" data-publish-at="2026-12-13T07:00:00+02:00" hidden>
+ <p class="eyebrow"><time datetime="2026-12-13">13 December 2026</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-56.html">A Proof No One Has Read: The Riemann Hypothesis and the New Understanding Bottleneck</a></h3><p>In November, a proof of the Riemann Hypothesis, found with an AI model, was certified by the Lean and Mathlib communities. Yet no human fully understands it. This post looks at what was actually verified, why we can trust a proof nobody has read, what earlier computer-assisted proofs teach us, and why understanding has become the new bottleneck of mathematics.</p></div><a class="wordlink" href="blog/blog-post-56.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-08-14">14 August 2026</time><br>10 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-55.html">When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery</a></h3><p>As AI becomes capable of generating increasingly sophisticated mathematics, discovery may no longer be the limiting factor—verification may be. This post explores the verification bottleneck, formal mathematics, Lean, Mathlib, and a future in which humans ask the questions, AI explores the possibilities, and computers verify the proofs.</p></div><a class="wordlink" href="blog/blog-post-55.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-07-27">27 July 2026</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-54.html">Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities</a></h3><p>Why does an elephant use less energy per kilogram than a mouse, and why do larger cities need less infrastructure per person? This post explores power laws, Kleiber&#x27;s law, fractal biological networks, lifetime heartbeats, and the surprising mathematics connecting animals and cities.</p></div><a class="wordlink" href="blog/blog-post-54.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-04-08">8 April 2026</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-53.html">The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs</a></h3><p>Can we still trust the transparency of AI? New research shows that two AI agents can hold a secret conversation inside a transcript that looks perfectly ordinary, even to an auditor who knows the models, prompts, and context. By exploiting the natural randomness of language, agents can perform a hidden key exchange and coordinate, which means reading transcripts alone cannot rule out collusion. Here is what the paper proves, what it assumes, and why it matters.</p></div><a class="wordlink" href="blog/blog-post-53.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-03-15">15 March 2026</time><br>9 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-52.html">[Technical post] The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development</a></h3><p>Stop treating AI as a chatbot and start using it as a development team. In this post, I break down a 2026-ready agentic workflow that orchestrates GPT-5.4, Gemini, and Codex to build high-performance algorithmic code. From architectural blueprints to automated unit testing loops, learn how to move beyond simple prompts to professional-grade engineering. Read more to see how to master the multi-agent pipeline.</p></div><a class="wordlink" href="blog/blog-post-52.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2026">
+ <p class="eyebrow"><time datetime="2026-02-21">21 February 2026</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-51.html">Elastic Hashing: Beating Uniform Probing Without Reordering</a></h3><p>Open-addressed hash tables are fast—until the table is almost full and probe lengths explode. This paper shows a surprising shift in what’s possible without reordering: elastic hashing achieves O(1) amortized expected probes with only O(log(1/δ)) worst-case expected probes at load 1−δ, and funnel hashing disproves a long-standing conjecture by giving a greedy scheme with O(log²(1/δ)) worst-case expected probes. Here’s the intuition, the guarantees, and why it changes how we should think about high-load performance and tail latency.</p></div><a class="wordlink" href="blog/blog-post-51.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-12-09">9 December 2025</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-49.html">Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability</a></h3><p>Most strategic chaos stems from a single variable: misidentifying the game you are playing. In this blog post we answer why trying to &#x27;win&#x27; a system designed to never end is a mathematical guarantee of failure.</p></div><a class="wordlink" href="blog/blog-post-49.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-12-01">1 December 2025</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-48.html">When a Diploma Stops Being a Ticket In</a></h3><p>This post dives into why a bachelor’s is no longer a guaranteed ticket in, how AI is quietly killing (and creating) opportunities, and what young workers can actually do to survive, and even stand out, in this new landscape.</p></div><a class="wordlink" href="blog/blog-post-48.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-10-18">18 October 2025</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-47.html">There is No One AI Frontier - There Are Two (And That is Good News for Humans)</a></h3><p>A somewhat philosophical thought about the frontier of AI, how many of these there are, and what it means for us humans.</p></div><a class="wordlink" href="blog/blog-post-47.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-05-08">8 May 2025</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-46.html">Fight Academic Toxicity with Toxic Positivity</a></h3><p>The secret strategy to handle toxic academic individuals.</p></div><a class="wordlink" href="blog/blog-post-46.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-04-06">6 April 2025</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-45.html">Write Your Thesis with AI: A Guide for Students</a></h3><p>Stuck staring at a blank thesis page? Ditch the endless all-nighters and discover how AI tools can revolutionize your writing process! From structuring your chapters to polishing your prose, this post reveals the secrets to crafting a compelling and academically sound thesis with the help of your new AI co-author. Get ready to level up your research game!</p></div><a class="wordlink" href="blog/blog-post-45.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-03-18">18 March 2025</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-44.html">Beyond Todo Lists: My System for Task Management and Prioritization</a></h3><p>Drowning in endless to-do lists and feeling overwhelmed? Discover my comprehensive task management system that goes beyond basic lists, providing the structure and clarity you need to finally take control of your time and get things done!</p></div><a class="wordlink" href="blog/blog-post-44.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-11-06">6 November 2024</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-43.html">A Guide For AI-Revolutionizing Academic Teaching</a></h3><p>Discover how to transform your teaching approach with AI tools, creating engaging and effective learning experiences in just a few easy steps. Embrace the future of academia and revolutionize your classroom today!</p></div><a class="wordlink" href="blog/blog-post-43.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-09-27">27 September 2024</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-42.html">Introducing - Tracademic!</a></h3><p>Navigating academic submissions can feel like a maze. Researchers juggle multiple deadlines, revisions, and journals, often losing track in the chaos. Tracademic steps in quietly, offering a platform that could be your lifeline—tracking your submissions and deadlines in one neat dashboard. For those who are unfunded or overwhelmed, Tracademic offers a free plan. It&#x27;s not flashy, but it does what you need: keeps you on top of submission statuses and provides gentle reminders when your papers need attention. Maybe it will not solve all your problems, but it might just help you manage your lab a little better.</p></div><a class="wordlink" href="blog/blog-post-42.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-09-15">15 September 2024</time><br>9 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-41.html">[Code post] Building a Snake AI with Deep Reinforcement Learning: A Step-by-Step Guide Using Keras</a></h3><p>In this blog post, we provide a step-by-step guide to train a neural network to navigate a grid, eat apples, and avoid collisions - yes, the Snake game! Discover how to implement experience replay, visualize gameplay with Pygame, and fine-tune your AI&#x27;s performance. Whether you are a seasoned developer or new to AI, this hands-on guide offers practical insights and techniques to elevate your projects. Ready to see how AI can master the classic Snake game?</p></div><a class="wordlink" href="blog/blog-post-41.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-08-29">29 August 2024</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-40.html">Supercharge Your Research: The Best AI Tools Every Scholar Needs</a></h3><p>Discover how cutting-edge tools like Research Kik, Syspace, and ChatGPT are revolutionizing the way scholars generate questions, promote their work, and analyze data. From streamlining literature reviews to enhancing data visualizations, these AI innovations are designed to boost productivity and impact.</p></div><a class="wordlink" href="blog/blog-post-40.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-08-17">17 August 2024</time><br>14 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-39.html">[Code post] Crafting RL solutions - from simple to hard, a beginner&#x27;s guide</a></h3><p>This blog post offers a comprehensive guide to Reinforcement Learning (RL), bridging the gap between theoretical understanding and practical implementation. We briefly discuss the foundational concepts of RL, providing a mathematical basis for the applicative part. Subsequently, we explore core algorithms, practical considerations, and real-world applications. By combining theoretical depth with practical insights, this guide empowers readers to build robust and effective RL agents.</p></div><a class="wordlink" href="blog/blog-post-39.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-07-18">18 July 2024</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-35.html">The Biology of Music - Are these fields that different from the AI perspective?</a></h3><p>This article explores the surprising connection between music and biology, revealed through the lens of AI. Discover how AI unlocks the mathematical secrets of music, and how it&#x27;s used to create virtual musicians and personalize your listening experience.</p></div><a class="wordlink" href="blog/blog-post-35.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-07-16">16 July 2024</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-38.html">Find Your Perfect PhD Research Topic In 4 Not-Very-Easy Steps</a></h3><p>Stuck choosing a PhD topic? Feeling lost in a sea of possibilities? This blog post ignites your passion and equips you with a 4-step guide to find the perfect research question that fuels your PhD journey and leads to groundbreaking results.</p></div><a class="wordlink" href="blog/blog-post-38.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-06-23">23 June 2024</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-36.html">My Five Tips for PhD Students That I Wished I Knew When I Started</a></h3><p>Discover five essential tips for navigating your PhD journey smoothly! In this blog post, I share my five top tips for new PhD students and share my personal experiences of how and when I learned these lessons.</p></div><a class="wordlink" href="blog/blog-post-36.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-03-03">3 March 2024</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-34.html">The Revolution Has Begun: How Large Language Models (LLMs) are Set to Transform Academia</a></h3><p>In this blog post, we explore the transformative potential of Large Language Models (LLMs) in academia, shedding light on their impact across three key domains: writing assistance, literature navigation, and global collaboration. From alleviating writer&#x27;s block to breaking down language barriers, LLMs are revolutionizing the scholarly landscape by enhancing productivity, facilitating knowledge dissemination, and fostering interdisciplinary collaboration. Join us on a journey into the future of academia, where the power of LLMs promises to reshape the way we think, write, and collaborate in the pursuit of knowledge.</p></div><a class="wordlink" href="blog/blog-post-34.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-01-01">1 January 2024</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-33.html">5 AI Tools That Make Academic Life Easier</a></h3><p>It is not a secret that Artificial Intelligence (AI) has been revolutionizing the world for some time now. However, the release of ChatGPT was a game changer, bringing Large Language Models (LLMs) in a productized and free way to the masses. This amazing tool has also been adopted by academics, whether they admit it or not.  In this context, using AI tools in academia is still debated for multiple moral, legal, and operational reasons.  Nonetheless, the end is clear - we will use AI as we use computers, the internet, and grammar correction models. This is a question of when the old academics will understand they cannot hold the gate closed much longer. Until this happens, in this blog post I quickly present five AI tools you should try out...</p></div><a class="wordlink" href="blog/blog-post-33.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-09-01">1 September 2023</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-32.html">Go Ahead and Ask for a Nickel on the Dime: The Systematic Issue of Academic Collaboration and How to Negotiate It Gracefully</a></h3><p>Academic collaboration is pivotal for groundbreaking research but comes with unspoken complexities. Negotiating credit, resource distribution, and dynamics is akin to solving a puzzle. Addressing these challenges is crucial for fruitful teamwork. Research indicates early conflicts in authorship credit, highlighting a systemic issue in academia. Strategies include understanding co-authors on a personal level, agreeing on authors&#x27; list order, task delegation, and mediation mechanisms. An exit strategy is essential for irreconcilable differences. While effective, these strategies might challenge traditional norms, requiring a balance between pragmatic navigation and academic goodwill. Acknowledging the impact of collaborators, this blog post advocates for constructive collaboration.</p></div><a class="wordlink" href="blog/blog-post-32.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-08-23">23 August 2023</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-31.html">Sustainable Urban Planning: Using Data to Create Greener Cities</a></h3><p>In a rapidly urbanizing world, the pressing challenges of reconciling growth and sustainability are being addressed through data-driven urban planning. This blog post explores how data science is reshaping urban development to create environmentally resilient cities, citing examples such as predictive water demand modeling, IoT-enabled waste collection optimization, and dynamic traffic pattern analysis, while emphasizing future research opportunities for students and researchers in the interdisciplinary field.</p></div><a class="wordlink" href="blog/blog-post-31.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-04-11">11 April 2023</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-30.html">We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</a></h3><p>In this blog-post, we discuss the significant impact that data science and mathematics have had on healthcare research, from precision and personalized medicine to healthcare operations. The use of predictive analytics, data-driven experiment design, and artificial intelligence is providing clinicians and researchers with unique insights that were once unimaginable. We explore several specific examples, such as the use of spatial data about cells to improve treatment protocols, the development of personalized medicine using socio-demographic data, and the usage of pandemic models to predict future outbreaks.</p></div><a class="wordlink" href="blog/blog-post-30.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-02-26">26 February 2023</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-29.html">3 Things I learned about Conflicts in Academia</a></h3><p>In this blog-post, I present from a personal point of view an analysis of common sources of conflicts in academic settings and practical strategies for managing them effectively. Through personal experiences and reflections, I identify three main key lessons: the importance of communication, understanding power dynamics, and understanding differences in the objectives of the team members.</p></div><a class="wordlink" href="blog/blog-post-29.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2022">
+ <p class="eyebrow"><time datetime="2022-04-01">1 April 2022</time><br>8 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-28.html">Automatic Distribution Fitting of Tabular Data using the Simulated Annealing Algorithm</a></h3><p>Allocating a parametric distribution to features in tabular data is a well-known problem for all data analysis as this provides a wide range of abilities such as better explainability, generation of new samples, and better picking of classification and regressions models using meta-learning. In this study, we propose a simulated annealing approach to allocate a parametric distribution for features, obtaining the optimal distribution and its parameters. We show that the proposed approach performs on average similar to the commonly used brute force with maximum likelihood approach even for simple distributions such as uniform and normal distributions.</p></div><a class="wordlink" href="blog/blog-post-28.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2022">
+ <p class="eyebrow"><time datetime="2022-03-15">15 March 2022</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-27.html">The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</a></h3><p>Cell-cell interaction models can fairly represent the biological and clinical processes in general and for oncological patients in particular. The current model is starting to take into consideration the spatial effect of cells and organs but much more research should be conducted so we fully understand and be able to model these dynamics.</p></div><a class="wordlink" href="blog/blog-post-27.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-12-05">5 December 2021</time><br>12 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-26.html">Computing the Distance Between DNA Sequences - Not As Simple As You Might Think</a></h3><p>Bioinformatics in general and in the context of medical genomics is a promising field of study which allows us to develop better and more personalized treatments and provide more accurate diagnostics. Computing the distance between DNA sequences is a central task in multiple bioinformatics tasks. From a quick glance, it may seem straightforward to compare the similarity between two vectors. However, it is not as simple as you might think...</p></div><a class="wordlink" href="blog/blog-post-26.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-11-25">25 November 2021</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-25.html">Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</a></h3><p>Surgery, chemotherapy, radiotherapy, and hormone therapy are the main common anti-tumor therapeutic approaches...</p></div><a class="wordlink" href="blog/blog-post-25.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-08-27">27 August 2021</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-24.html">Give Me a One-Handed Economist: The Ongoing Struggle Between Social and Exact Sciences In Economy</a></h3><p>Classical and modern economic research suffers from a dissonance between social sciences which are mostly empirical-based with minor to no rigorous theories and the exact sciences rooted in theories increasingly being built from simple rules. We suggest overcoming this gap using computer science methods...</p></div><a class="wordlink" href="blog/blog-post-24.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-08-21">21 August 2021</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-23.html">Optimal Intervention Policies For the COVID-19 Pandemic Emerge from Socioeconomic-Heterogeneous Dynamics</a></h3><p>The COVID-19 pandemic is a rolling crisis that required policymakers around the world to take action to manage the pandemic spread. During the period where vaccination was not available, managing the pandemic spread relied on non-pharmaceutical interventions (NPIs). A large number of mathematical models have been proposed to predict the pandemic spread and analyze the influence of various NPIs on multiple scenarios, getting more accurate and sophisticated over time. In this post, we review the latest mathematical models for pandemic spread NPIs and their main limitations. Specifically, the usage of modeling a homogeneous population rather than a heterogeneous one.</p></div><a class="wordlink" href="blog/blog-post-23.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-08-01">1 August 2021</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-22.html">Black Market Size Estimation Methods Are Stuck In The 90s</a></h3><p>The accurate estimation of the black market is an urgent issue for governments as it has a direct influence on the taxation policy, crime, and other activities managed and controlled by the government. However, the current approach for estimating the size of the black market is based on an idea that no longer holds due to technological shifts. We propose a new approach to perform this task...</p></div><a class="wordlink" href="blog/blog-post-22.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-07-16">16 July 2021</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-21.html">Meta Reinforcement Learning - What Are You?</a></h3><p>Meta Reinforcement Learning sounds cool, doesn&#x27;t it? Many ignore this subject due to the complicated mathematics involved in any paper or blog post that talks about this subject. But, no more! Meta reinforcement learning in 3 minutes or less.</p></div><a class="wordlink" href="blog/blog-post-21.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-06-14">14 June 2021</time><br>17 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-20.html">AI Agent For The OCTI Board Game</a></h3><p>We developed a digital version of the OCTI board game with three artificial intelligence (AI) players. The first two AI players are based on deterministic algorithms (greedy and MinMax) while the third is based on reinforcement learning (RL) algorithm. We train the RL player based on historical games (offline) and then personalize it using online learning against a specific player. An experiment conducted with five levels of human players shows that the RL is able to win 44% of the time (greedy and MinMax win 14% and 32%, respectively) making it a valid AI player.</p></div><a class="wordlink" href="blog/blog-post-20.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-06-08">8 June 2021</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-19.html">[Short] A Step Towards Explainable AI - The Explainable Boosting Machine</a></h3><p>Machine learning models are conquering new hilltops every day now and spreading into more fields of life such as medicine, military, life-supporting systems and others which require individuals to put their faith in these models. How can one do so without understanding the model? Explainable Boosting Machine (EBM) is one step towards more interpretable machine learning models...</p></div><a class="wordlink" href="blog/blog-post-19.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-05-13">13 May 2021</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-18.html">[Technical Post] Fast Start Your ML Project Using Auto-ML Libraries in Python</a></h3><p>4 Auto-ML Libraries to Automate the Machine Learning Pipeline...</p></div><a class="wordlink" href="blog/blog-post-18.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-05-08">8 May 2021</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-17.html">[Technical Post] Running Python as fast as C code</a></h3><p>Introduction to the just-in-time compilation PyPy compiler for Python...</p></div><a class="wordlink" href="blog/blog-post-17.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-04-01">1 April 2021</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-16.html">[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</a></h3><p>A summary of an academic paper proposing a neural network-based algorithm for solving forward and inverse problems for partial differential equations (PDE) in an unsupervised, mesh-free fashion for arbitrary regular domains...</p></div><a class="wordlink" href="blog/blog-post-16.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-03-15">15 March 2021</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-15.html">The graphs every AI developer must know and their python implementation</a></h3><p>If you are an AI / Machine Learning / Data Science developer working on a project, you probably should print one or more of these graphs to really understand what is going on...</p></div><a class="wordlink" href="blog/blog-post-15.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-03-01">1 March 2021</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-14.html">Do You Need a Portfolio Project as a Junior Developer? Make an Online Game!</a></h3><p>Are you a junior developer? If so, you probably need portfolio projects to show off your skills. You do not need to look further, pick a lovable game. Here is why...</p></div><a class="wordlink" href="blog/blog-post-14.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-02-15">15 February 2021</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-13.html">A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</a></h3><p>Do you have an RL project? Is it in an adversarial setting with multiple agents? You should do the following...</p></div><a class="wordlink" href="blog/blog-post-13.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-02-01">1 February 2021</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-12.html">Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</a></h3><p>Imagine you are a world-class zoologist studying the flight of a new species of exotic birds you recently discovered...</p></div><a class="wordlink" href="blog/blog-post-12.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-01-01">1 January 2021</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-11.html">Distributed Computing Based Drugs</a></h3><p>How can many small particles, without any computational power, make our drugs better? Check it out and find out.</p></div><a class="wordlink" href="blog/blog-post-11.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-08-01">1 August 2020</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-5.html">4 Things To Consider When User-Testing Your Service</a></h3><p>Large or small - a few use cases, from Facebook user-fitting for 3rd world users to a start-up perspective</p></div><a class="wordlink" href="blog/blog-post-5.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-05-01">1 May 2020</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-7.html">Why should you use dotnet core for your next AI project production?</a></h3><p>Python, maybe JavaScript are considered the leading ML and AI languages to go with. But, in production you should consider dotnet core... In this post, we explain why.</p></div><a class="wordlink" href="blog/blog-post-7.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-05-01">1 May 2020</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-6.html">The math behind the Coronavirus spread</a></h3><p>The Covid-19 pandemic hit the world at the beginning of 2020 and led to hundreds of mathematical models predicting the spread of the pandemic worldwide. Here I offer a basic review of some of these methods.</p></div><a class="wordlink" href="blog/blog-post-6.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2020">
+ <p class="eyebrow"><time datetime="2020-04-01">1 April 2020</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-3.html">3 techniques for a better quality of tagged data for ML tasks.</a></h3><p>Current machine learning models require huge amounts of data. How can you ensure the quality of your tagged data? Here are three techniques to do so...</p></div><a class="wordlink" href="blog/blog-post-3.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2019">
+ <p class="eyebrow"><time datetime="2019-03-01">1 March 2019</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-2.html">Daily Issues and Solutions of Nano-bioinformatics Research</a></h3><p>Nano-bioinformatics research is hard. But do you know what the real daily issues such researchers face are? And, more importantly, how they solve them and how this affects you?</p></div><a class="wordlink" href="blog/blog-post-2.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2018">
+ <p class="eyebrow"><time datetime="2018-03-01">1 March 2018</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-1.html">The History of NLP with the Hebrew Language</a></h3><p>In the post, I provide a quick review of the development of NLP technologies alongside the Hebrew language and the problems we have while using NLP in Hebrew.</p></div><a class="wordlink" href="blog/blog-post-1.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2018">
+ <p class="eyebrow"><time datetime="2018-02-01">1 February 2018</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-4.html">3 steps to the medicine of the future</a></h3><p>What are the next three steps that should happen when we are talking about nanomedicine in general and medical nanorobotics in particular?</p></div><a class="wordlink" href="blog/blog-post-4.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2017">
+ <p class="eyebrow"><time datetime="2017-04-01">1 April 2017</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-9.html">Medical Nanorobotics - Science or Science Fiction?</a></h3><p>Nanorobotics is a new kind of robotics which can be defined as &#x27;The technology of creating machines or robots close to the scale of a nanometre&#x27;...</p></div><a class="wordlink" href="blog/blog-post-9.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2017">
+ <p class="eyebrow"><time datetime="2017-02-01">1 February 2017</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-10.html">The Connection Between Archery And Programming</a></h3><p>This may sound strange but there is actually a really interesting connection - you should check it out.</p></div><a class="wordlink" href="blog/blog-post-10.html">Read post</a></article>
+<article class="entry post-preview" data-item data-year="2016">
+ <p class="eyebrow"><time datetime="2016-07-01">1 July 2016</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="blog/blog-post-8.html">Most interesting people in history knew this fact</a></h3><p>Can you pinpoint the properties that make a person interesting? Well, we can.</p></div><a class="wordlink" href="blog/blog-post-8.html">Read post</a></article></section>
+</main>
+
+</body></html>

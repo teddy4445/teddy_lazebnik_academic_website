@@ -1,0 +1,55 @@
+# Teddy Lazebnik
+
+> Explore Teddy Lazebnik’s work as an AI developer, startup investor and technology advisor, or visit his academic profile, courses and research blog.
+
+Official personal site at https://teddylazebnik.com/ The Applied Computational Mathematics Laboratory (ACML) maintains its own website and publication list.
+
+## Industry
+
+- [Industry](https://teddylazebnik.com/business/) – Teddy Lazebnik works with early-stage founders, leads technology at Celato.AI and heads AI at Skana Robotics. Explore his projects and career.
+- [Investing and advisory](https://teddylazebnik.com/business/founders.html) – What Teddy Lazebnik looks for in an early-stage company, how he advises founders on AI development and what to include in an introduction.
+- [Celato.AI](https://teddylazebnik.com/business/celato.html) – See how Teddy Lazebnik and Celato.AI approach analysis across hospitals. Try a worked example of combining results while patient records stay on site.
+- [Skana Robotics](https://teddylazebnik.com/business/skana.html) – Explore Teddy Lazebnik’s work as Head of AI at Skana Robotics, including real-time computing, engineering decisions and public interviews.
+- [Portfolio](https://teddylazebnik.com/business/portfolio.html) – Explore Teddy Lazebnik’s early-stage investments in health and finance and his advisory roles at Wizplay, Ageera, Flow Logistics AI and Aiode.
+- [Industry experience](https://teddylazebnik.com/business/industry.html) – Follow Teddy Lazebnik’s career from software development and consulting to leading AI teams and building products at Celato.AI and Skana Robotics.
+
+## Academia
+
+- [Academia](https://teddylazebnik.com/academia/) – Teddy Lazebnik leads ACML and teaches at the University of Haifa and Jönköping University. Explore his research interests, biography and office hours.
+- [Work with me](https://teddylazebnik.com/academia/work-with-me.html) – Find out how to propose a research collaboration, discuss a student project or pursue graduate supervision with Teddy Lazebnik and ACML.
+- [Courses](https://teddylazebnik.com/academia/courses.html) – Browse Teddy Lazebnik’s reinforcement learning courses at the University of Haifa and Jönköping University by year, institution or course code.
+- [Blog](https://teddylazebnik.com/academia/blog.html) – Read Teddy Lazebnik’s essays and tutorials on machine learning, mathematical modeling, research practice and academic life.
+- [ACML](https://acml.teddylazebnik.com/)
+- [Publications](https://acml.teddylazebnik.com/publications.html)
+
+## Courses
+
+- [Reinforcement Learning · University of Haifa 2026](https://teddylazebnik.com/academia/courses/haifa-rl-2026.html) – Syllabus, lecture slides, Zoom recordings and project guidelines for Teddy Lazebnik’s 2026 reinforcement learning course at University of Haifa, semester 2 (2143704).
+- [Reinforcement Learning · University of Haifa 2027](https://teddylazebnik.com/academia/courses/haifa-rl-2027.html) – Syllabus, lecture slides, Zoom recordings and project guidelines for Teddy Lazebnik’s 2027 reinforcement learning course at University of Haifa, semester 1 (2143704).
+- [Reinforcement Learning · Jönköping University 2025](https://teddylazebnik.com/academia/courses/jonkoping-rl-2025.html) – Syllabus, lecture slides, assignments and project guidelines for Teddy Lazebnik’s 2025 reinforcement learning course at Jönköping University, semester 1 (TFSS25).
+- [Reinforcement Learning · Jönköping University 2026](https://teddylazebnik.com/academia/courses/jonkoping-rl-2026.html) – Syllabus, lecture slides, assignments and project guidelines for Teddy Lazebnik’s 2026 reinforcement learning course at Jönköping University, semester 1 (TFSS25).
+
+## Recent articles
+
+- [When Proof Becomes the Bottleneck: Formal Mathematics, AI, and the Next Operating System for Discovery](https://teddylazebnik.com/academia/blog/blog-post-55.html) – As AI generates more mathematical proofs, who will check them? Explore how formal verification, Lean and Mathlib could change mathematical discovery.
+- [Why Bigger Is Not Just More: The Mathematics Connecting Elephants, Heartbeats, and Cities](https://teddylazebnik.com/academia/blog/blog-post-54.html) – What connects an elephant’s heartbeat to the growth of a city? Explore power laws, Kleiber’s law and the limits of linear intuition.
+- [The Illusion of Oversight: Why AI Agents Are Already Talking Behind Our Backs](https://teddylazebnik.com/academia/blog/blog-post-53.html) – How AI agents might exchange information outside the channels people monitor, and what that means for assumptions about human oversight.
+- [(Technical post) The Agentic Loop: Orchestrating GPT-5.4, Gemini, and Codex for Algorithmic Development](https://teddylazebnik.com/academia/blog/blog-post-52.html) – How Teddy Lazebnik combines Codex, GPT-5.4 and Gemini in a development workflow for designing and implementing algorithms.
+- [Elastic Hashing: Beating Uniform Probing Without Reordering](https://teddylazebnik.com/academia/blog/blog-post-51.html) – A technical look at how elastic hashing handles collisions and improves probing behavior in nearly full hash tables without reordering entries.
+- [Finite vs. Infinite Games: A Game Theoretic Perspective on Strategy and Stability](https://teddylazebnik.com/academia/blog/blog-post-49.html) – How a game’s time horizon changes the incentives facing players, and why the difference matters for strategy and stability.
+- [When a Diploma Stops Being a Ticket In](https://teddylazebnik.com/academia/blog/blog-post-48.html) – How the growing supply of graduates, a cooling economy, AI and the pandemic have changed the prospects of people entering the job market.
+- [There is No One AI Frontier - There Are Two (And That is Good News for Humans)](https://teddylazebnik.com/academia/blog/blog-post-47.html) – What changes when we think of artificial intelligence as advancing along two frontiers? A reflection on the implications for human capabilities.
+
+## Profiles
+
+- [ORCID](https://orcid.org/0000-0002-7851-8147)
+- [Google Scholar](https://scholar.google.com/citations?user=7Kl5lGYAAAAJ&hl=en)
+- [University of Haifa](https://cris.haifa.ac.il/en/persons/teddy-lazebnik/)
+- [Jönköping University](https://ju.se/en/personinfo/staff/teddy-lazebnik.html)
+- [LinkedIn](https://www.linkedin.com/in/teddy-lazebnik/)
+- [GitHub](https://github.com/teddy4445)
+
+## Optional
+
+- [Complete article feed](https://teddylazebnik.com/feed.xml)
+- [Sitemap](https://teddylazebnik.com/sitemap.xml)

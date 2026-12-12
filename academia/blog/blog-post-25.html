@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Nanoparticles and targeted cancer therapy | Teddy Lazebnik</title>
+ <meta name="description" content="A mathematical perspective on the promise and limitations of using nanoparticles to deliver treatment to a tumor.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-25.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="Nanoparticles and targeted cancer therapy | Teddy Lazebnik">
+ <meta property="og:description" content="A mathematical perspective on the promise and limitations of using nanoparticles to deliver treatment to a tumor.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-25.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2021-11-25">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Nanoparticles and targeted cancer therapy | Teddy Lazebnik">
+ <meta name="twitter:description" content="A mathematical perspective on the promise and limitations of using nanoparticles to deliver treatment to a tumor.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-25.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-25.html","name":"Nanoparticles and targeted cancer therapy | Teddy Lazebnik","description":"A mathematical perspective on the promise and limitations of using nanoparticles to deliver treatment to a tumor.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-25.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-25.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-25.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy","item":"https://teddylazebnik.com/academia/blog/blog-post-25.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-25.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-25.html","headline":"Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy","description":"A mathematical perspective on the promise and limitations of using nanoparticles to deliver treatment to a tumor.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-25.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2021-11-25","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2021-11-25">25 November 2021</time> · 5 minutes to read</div>
+ <h1>Targeted Drug Delivery using Nanoparticles Can Revolutionize Cancer Therapy</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+	Surgery, chemotherapy, radiotherapy, and hormone therapy are the main common anti-tumor therapeutic approaches.
+	However, the non-specific targeting of cancer cells has made these approaches non-effective in a large portion of patients.
+	In particular, non-specific targeting of cancer cells also results in higher doses of drugs in order to reach the tumor region.
+	Which in turn leads to minor to critical side effects ranging from tiredness and loss of appetite to the development of Anaemia or severe infections due to the damage the immune system suffers.
+	Therefore, there are two main barriers in the way to reaching the tumor area with maximum efficacy.
+	The first, inhibition of drug delivery to healthy (non-cancer) cells, and the second, the direct conduction of drugs into the tumor site.
+	Both barriers are two sides of the same coin.
+</p>
+<p>
+	Nanoparticles (NPs) are the newly identified tools by which we can deliver drugs into tumor cells with minimum drug leakage into normal cells. While there are multiple types of NPs and there is no broad consensus regarding the definition of what nanoparticle is,
+	most researchers agree that medical NPs are medical devices ranging from 1nm to 100nm in size.
+</p>
+<p>
+	Nanomedical research is currently a growing and promising field of scientific research.
+	Recent studies have shown that NPs can serve as drug delivery agents by efficiently carrying and delivering drugs to specifically targeted sites and releasing them in a controlled manner.
+	Drugs are loaded on NPs and injected into the bloodstream; Namely, NPs act as carriers.
+</p>
+<p>
+	NPs-based therapeutics are designed to modify the pharmacokinetics (PK) and pharmacodynamics (PD) of their associated drugs
+	to prevail the physiological barriers to efficient drug delivery [2].
+	In 2016 alone, more than 50 nanomedicine drugs have been approved by the food and drug administration (FDA)
+	while hundreds were submitted [1]. Improving and accelerating the investigation of nanomedicine is an active field of study.
+</p>
+<p>
+	Conjugation of NPs with ligands of cancer-specific tumor biomarkers is a potential therapeutic approach to treat cancer diseases with high efficacy. It has been shown that conjugation of NPs with molecules such as antibodies
+	and their variable fragments, peptides, nucleic aptamers, vitamins, and carbohydrates can lead to effective targeted drug
+	delivery to cancer cells and thereby cancer attenuation.
+</p>
+<p>
+	In traditional oral or intravascular drug delivery approaches, therapeutic factors are distributed throughout the body and only a small part of the drug reaches a tumor site. Tumor specific targeted drug delivery leads to accumulation of
+	a drug in the tumor region and decreases the drug leakage into other healthy organs.
+	This approach increases treatment efficacy while decreasing adverse effects [3].
+</p>
+<p>
+	There are two general drug delivery approaches including passive and active (which is also known as ligand-based) targeting [4].
+	NPs can usually be concentrated in the tumor area due to abnormal leaky vasculature of tumor tissue which is also known
+	as enhanced permeation and retention (EPR) effect.
+	The EPR effect facilitates the transition of NPs with a size of 400 nm in diameter into the surrounding tumor tissue [5].
+	Therefore, passive targeting depends on some pathophysiological features of tumor tissue including the abnormal vasculature,
+	temperature, pH, and surface charge of tumor cells [4]. It is evident that some physicochemical properties of NPs such as size, surface charge, molecular weight, and hydrophobic or hydrophilic feature are crucial for passive targeting.
+	Although passive targeting is an interesting approach, however, it suffers from serious limitations such as inefficient drug diffusion into tumor cells, the random nature of targeting, and the lack of EPR effect in some tumors [6].
+</p>
+<p>
+	One of the best ways to solve the problems of passive targeting is a conjugation of ligands of tumor-specific biomarkers with NPs which is referred to as active targeting [7]. There are several targeting moieties such as monoclonal antibodies and their variable fragments, peptides, aptamers, vitamins, and carbohydrates. It is evident that tumor specific biomarkers
+	should be overexpressed on tumor cells to reach high specificity [8].
+	Following the interaction of ligands with receptors, they can internalize tumor cells through receptor-mediated endocytosis and their cargo can be released by acidic pH or enzymes [8].
+</p>
+<p>
+To conclude, there are several anti-cancer immunotherapeutic approaches such as monoclonal antibodies, immune checkpoint inhibitors, and cancer vaccines. However, the efficacy of immunotherapy has been limited by some critical issues such as targeted delivery and controlled release.
+The majority of monoclonal antibodies and vaccines were not as successful as expected, which was in part related to their toxic effects due to high doses of administration. Systemic and nonspecific administration of immunotherapeutic drugs associated with the risk of systemic toxicity.
+Similarly, the adoptive transfer of anti-tumor T-cells may lead to autoimmunity at off-target sites [9].
+</p>
+<p>
+To address and solve the above-mentioned limitations, extensive studies have been performed in the field of NPs-based medicine for effective and specific drug delivery in cancer therapy. The most important advantages of NPs for cancer therapy include their stability, high carrier capacity, the ability to load with both hydrophilic and hydrophobic drugs,
+controlled drug release, and variable routes of administration. It is also possible to load multiple drugs at the same time and monitor NPs in the body. The application of various NPs could partially help to reach this goal.
+Surface-modified targeted NPs can control the transport kinetics and biodistribution of cargo [10].
+</p>
+<h2 class="hl hl-3">References</h2>
+<ol>
+<li> E. T. Baran, N. Ozer, V. Hasirci. “In vivo half life of nanoencapsulated L-asparaginase”. J  MatSc: Mat in Med. 2002; 13, 1113–1121.</li>
+<li> D. Bobo, K. J. Robinson, J. Islam, K. J. Thurecht, S. R. Corrie. “Nanoparticle-Based Medicines: A Review of FDA-Approved Materials and Clinical Trials to Date”. Pharm  Res. 2016; 33, 2373–2387.</li>
+<li> N. Bertrand, J-C. Leroux, J. Control. "The journey of a drug-carrier in the body: an anatomo-physiological perspective". Release. 2012; 161:2, 152-163.</li>
+<li> R.H. Prabhu, V.B. Patravale, M.D. Joshi. "Polymeric nanoparticles for targeted treatment in oncology: current insights". Int. J. Nanomed. 2015; 10, 1001.</li>
+<li> R. Sinha, G.J. Kim, S. Nie,  D.M. Shin. "Nanotechnology in cancer therapeutics: bioconjugated nanoparticles for drug delivery". Mol. Cancer Ther. 2006; 5:8, 1909-1917.</li>
+<li> D.d.S. Ferreira, S.C.d.A. Lopes, M.S. Franco, M.C. Oliveira. "pH-sensitive liposomes for drug delivery in cancer treatment". Therap. Deliv. 2013; 4:9, 1099-1123.</li>
+<li> Y.H. Bae, K. Park. "Targeted drug delivery to tumors: myths, reality and possibility". J. Control. Release. 2011; 153:3, 198.</li>
+<li> O.C. Farokhzad, R. Langer. "Impact of nanotechnology on drug delivery". ACS Nano. 2009; 3:1, 16-20. </li>
+<li> T. Kazemi, V. Younesi, F. Jadidi-Niaragh, M. Yousefi. "Immunotherapeutic approaches for cancer therapy: an updated review". Artif. Cells Nanomed. Biotechnol. 2016; 44:3, 769-779. </li>
+<li> B. Bahrami, M. Hojjat-Farsangi, H. Mohammadi, E. Anvari, G. Ghalamfarsa, M. Yousefi, F. Jadidi-Niaragh. "Nanoparticles and targeted drug delivery in cancer therapy". Immunology Letters. 2017; 190, 64-83. </li>
+</ol>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2022">
+ <p class="eyebrow"><time datetime="2022-03-15">15 March 2022</time><br>7 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-27.html">The Promise and Limitations of Cell-Cell Mathematical Models in Cancer Treatment</a></h3></div><a class="wordlink" href="../blog/blog-post-27.html">Read post</a></article><article class="entry post-preview" data-item data-year="2023">
+ <p class="eyebrow"><time datetime="2023-04-11">11 April 2023</time><br>3 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-30.html">We are Ready to Unleash the Power of Data Science and Mathematics in Medicine</a></h3></div><a class="wordlink" href="../blog/blog-post-30.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-02-01">1 February 2021</time><br>4 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-12.html">Birds Flocking And Targeted Drug Delivery Medicine Are Basically The Same</a></h3></div><a class="wordlink" href="../blog/blog-post-12.html">Read post</a></article><article class="entry post-preview" data-item data-year="2017">
+ <p class="eyebrow"><time datetime="2017-04-01">1 April 2017</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-9.html">Medical Nanorobotics - Science or Science Fiction?</a></h3></div><a class="wordlink" href="../blog/blog-post-9.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>

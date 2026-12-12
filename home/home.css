@@ -1,0 +1,74 @@
+/* Display subsets for the name and the two portal titles. */
+@font-face{font-family:CoverName;src:url(cormorant-garamond-600.woff2) format("woff2");font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:CoverIndustry;src:url(cover-industry.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:CoverAcademia;src:url(cover-academia.woff2) format("woff2");font-weight:680;font-display:swap}
+[hidden]{display:none!important}
+:root{--night:#07181f;--day:#f6f9ff;--seam:clamp(3.1rem,5.65vw,6.5rem);--wave:clamp(12rem,49svh,48rem)}
+#paths{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(min-content,1.2fr) var(--wave) auto minmax(min-content,1fr);background:linear-gradient(90deg,var(--night) 50%,var(--day) 50%)}
+.portal{position:relative;isolation:isolate;min-width:0;grid-row:1/5;display:grid;grid-template-rows:subgrid;text-align:center;align-items:center;justify-items:center;outline-offset:-.55rem;color:var(--fg);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.left{grid-column:1;--fg:#fffdf6;--sub:#d0dce0;--accent:#ffb476;--halo:#ff873b;--page:var(--night)}
+.right{grid-column:2;--fg:#111d36;--sub:#34445f;--accent:#245ce0;--halo:#4080ff;--page:var(--day)}
+h1{--inset:clamp(20px,2vw,26px);pointer-events:none;grid-row:2;grid-column:1/-1;align-self:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative;z-index:2;font:normal 600 var(--seam)/1.36 CoverName,Georgia,"Times New Roman",serif;letter-spacing:.005em;white-space:nowrap}
+h1 span:first-child{text-align:right;padding-right:var(--inset);color:#fff5df}
+h1 span:last-child{text-align:left;padding-left:var(--inset);color:#102347}
+.portal::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 65% 48% at var(--x,50%) var(--y,48%),color-mix(in srgb,var(--halo) 15%,transparent),transparent);opacity:0;transition:opacity .5s;z-index:-1}
+.engaged::before{opacity:1}
+h2{font:700 clamp(2.2rem,min(7.35vw,12.4svh),9.8rem)/1.05 CoverIndustry,var(--display);letter-spacing:-.07em;align-self:end;padding:4.6svh 0 .3em;transition:transform .55s var(--spring)}
+.right h2{font-family:CoverAcademia,var(--sans);font-size:clamp(2.2rem,min(6.95vw,11.8svh),9rem);font-weight:680}
+.engaged h2{transform:translateY(-.06em)}
+.art{pointer-events:none;width:100%;height:100%;position:relative;align-self:stretch;mask-image:radial-gradient(ellipse calc(var(--seam)*5.3) calc(var(--seam)*1.18) at var(--center) 50%,#0000 48%,#0001 72%,#000 100%)}
+.left .art{--center:100%}.right .art{--center:0%}
+.art canvas{position:absolute;inset:0;width:100%;height:100%}
+.phone-copy{display:none}
+.portal p{font-size:clamp(1.06rem,min(1.55vw,2.54svh),1.5rem);line-height:1.5;letter-spacing:-.012em;max-width:36ch;width:79%;align-self:start;text-wrap:balance;color:var(--sub);padding-top:.83em}
+.gate{align-self:start;margin:clamp(1.6rem,4.3svh,3rem) 0 clamp(3.3rem,6.5svh,6rem);display:flex;align-items:center;justify-content:center;line-height:1;position:relative;font:700 clamp(1rem,1.2vw,1.28rem)/1.1 var(--sans);background:var(--accent);color:var(--page);padding:1em 1.45em 1em 1.75em;isolation:isolate;transition:transform .5s var(--spring);overflow:hidden}
+.gate .expand{white-space:pre}
+.gate svg{width:2.28em;margin-left:1em;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:2;fill:none;overflow:visible;transition:transform .5s var(--spring)}
+.left .gate{clip-path:polygon(0 0,calc(100% - 1.05em) 0,100% 1.05em,100% 100%,1.05em 100%,0 calc(100% - 1.05em));background:linear-gradient(115deg,#ffd4a3,#ffae65 80%)}
+.left .gate:before,.left .gate:after{content:"";position:absolute;top:0;right:0;width:1.05em;height:1.05em;background:#b26632;transform-origin:100% 0;transition:transform .48s}
+.left .gate:after{bottom:0;left:0;top:auto;transform-origin:0 100%;background:#d99058}
+.left .flap{stroke-width:1.1;fill:var(--night);fill-opacity:.2}
+.right .gate{border-radius:10em;background:linear-gradient(112deg,#1f4fcb 16%,#3468eb 58%,#724adc);color:white}
+.right .gate ellipse{stroke-width:1.4;opacity:.84;transform:rotate(-46deg);transform-origin:22px 16px;transition:transform .8s var(--spring)}
+.right .gate circle{fill:white;stroke:none;transform-origin:22px 16px;transition:transform .8s var(--spring)}
+.engaged .gate{transform:translateY(-.23em)}
+.left.engaged .gate:before,.left.engaged .gate:after{transform:scale(1.38)}
+.engaged .gate svg{transform:translateX(.32em)}
+.right.engaged .gate ellipse{transform:rotate(134deg)}
+.right.engaged .gate circle{transform:rotate(180deg)}
+
+
+
+@media(max-width:760px){
+ :root{--seam:min(8.85vw,calc((50vw - 32px)/4));--wave:clamp(11.5rem,41svh,26rem)}
+ h2,.right h2{font-size:8.7vw;padding-top:clamp(2.4rem,8svh,5rem);padding-bottom:.32em}
+ .phone-copy{display:inline}.full-copy{display:none}
+ .portal p{font-size:clamp(.93rem,3.66vw,1.13rem);width:85%;line-height:1.45;max-width:23ch;padding-top:.72em}
+ .art{mask-image:radial-gradient(ellipse 106% calc(var(--seam)*1.52) at var(--center) 50%,transparent 52%,#0002 74%,#000 100%)}
+ .gate{font-size:clamp(.97rem,3.9vw,1.18rem);padding:.78em 1.34em;margin:1.7rem 0 3rem}
+ .gate svg{margin-left:.58em;width:1.94em}
+ .gate .expand{display:none}
+
+}
+@media(max-width:460px){
+ .portal p{font-size:clamp(.87rem,3.95vw,1.08rem)}
+ .art{mask-image:radial-gradient(ellipse 110% calc(var(--seam)*1.5) at var(--center) 50%,transparent 53%,#0002 75%,#000 100%)}
+}
+@media(max-height:720px){
+ :root{--wave:39svh}
+ h2,.right h2{padding-top:5svh}
+ .gate{margin:1.25rem 0 2.3rem}
+}
+@media(max-height:540px) and (min-aspect-ratio:1/1) {
+ :root{--wave:clamp(6.8rem,37svh,15rem);--seam:min(5.85vw,11svh)}
+ h2,.right h2{font-size:min(6.6vw,10.5svh);padding-top:4svh}
+ .portal p{font-size:clamp(.83rem,1.65vw,1rem);width:85%;padding-top:.4rem}
+ .gate{font-size:.91rem;padding:.62em 1.24em;margin:.74rem 0 1.25rem}
+
+}
+@supports not (grid-template-rows:subgrid){
+ #paths{grid-template-rows:1fr var(--wave) auto 1fr}
+ .portal{grid-template-rows:1fr var(--wave) 9rem 1fr}
+}
+@media(prefers-reduced-motion:reduce){.engaged *{transform:none!important}}
+@media(forced-colors:active){h1 span:first-child,h1 span:last-child{color:CanvasText}.gate,.portal{border:1px solid ButtonText}}

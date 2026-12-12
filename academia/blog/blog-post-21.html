@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>An introduction to meta-reinforcement learning | Teddy Lazebnik</title>
+ <meta name="description" content="What does it mean for a reinforcement learning agent to learn how to learn? An introduction to adapting knowledge across tasks.">
+
+ <link rel="icon" href="../../shared/mark.svg">
+ <link rel="stylesheet" href="../../shared/base.css">
+ <link rel="stylesheet" href="../../shared/sections.css">
+ <link rel="stylesheet" href="../academia.css">
+ <link rel="preload" href="../../shared/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="../archive.css">
+ <script src="../../shared/motion.js" defer></script>
+ <script src="../../shared/sections.js" defer></script>
+
+ <script src="../academia.js" defer></script>
+ <!-- site metadata -->
+ <link rel="canonical" href="https://teddylazebnik.com/academia/blog/blog-post-21.html">
+ <meta name="author" content="Teddy Lazebnik">
+ <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+ <link rel="describedby" href="https://teddylazebnik.com/llms.txt" type="text/plain">
+ <link rel="alternate" type="application/rss+xml" title="Teddy Lazebnik · Blog" href="https://teddylazebnik.com/feed.xml">
+ <meta property="og:type" content="article">
+ <meta property="og:site_name" content="Teddy Lazebnik">
+ <meta property="og:title" content="An introduction to meta-reinforcement learning | Teddy Lazebnik">
+ <meta property="og:description" content="What does it mean for a reinforcement learning agent to learn how to learn? An introduction to adapting knowledge across tasks.">
+ <meta property="og:url" content="https://teddylazebnik.com/academia/blog/blog-post-21.html">
+ <meta property="og:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="article:published_time" content="2021-07-16">
+ <meta property="article:author" content="https://teddylazebnik.com/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="An introduction to meta-reinforcement learning | Teddy Lazebnik">
+ <meta name="twitter:description" content="What does it mean for a reinforcement learning agent to learn how to learn? An introduction to adapting knowledge across tasks.">
+ <meta name="twitter:image" content="https://teddylazebnik.com/blog/images/og/default.jpg">
+ <meta name="twitter:image:alt" content="Teddy Lazebnik’s blog on mathematics, AI and academic life">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://teddylazebnik.com/#website","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","inLanguage":"en","publisher":{"@id":"https://teddylazebnik.com/#person"}},{"@type":"Person","@id":"https://teddylazebnik.com/#person","name":"Teddy Lazebnik","url":"https://teddylazebnik.com/","image":"https://teddylazebnik.com/shared/teddy.png"},{"@type":"WebPage","@id":"https://teddylazebnik.com/academia/blog/blog-post-21.html#page","url":"https://teddylazebnik.com/academia/blog/blog-post-21.html","name":"An introduction to meta-reinforcement learning | Teddy Lazebnik","description":"What does it mean for a reinforcement learning agent to learn how to learn? An introduction to adapting knowledge across tasks.","isPartOf":{"@id":"https://teddylazebnik.com/#website"},"inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"breadcrumb":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-21.html#breadcrumbs"},"mainEntity":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-21.html#article"}},{"@type":"BreadcrumbList","@id":"https://teddylazebnik.com/academia/blog/blog-post-21.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://teddylazebnik.com/"},{"@type":"ListItem","position":2,"name":"Academia","item":"https://teddylazebnik.com/academia/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://teddylazebnik.com/academia/blog.html"},{"@type":"ListItem","position":4,"name":"Meta Reinforcement Learning - What Are You?","item":"https://teddylazebnik.com/academia/blog/blog-post-21.html"}]},{"@type":"Blog","@id":"https://teddylazebnik.com/academia/blog.html#blog","name":"Teddy Lazebnik’s blog","url":"https://teddylazebnik.com/academia/blog.html"},{"@type":"BlogPosting","@id":"https://teddylazebnik.com/academia/blog/blog-post-21.html#article","url":"https://teddylazebnik.com/academia/blog/blog-post-21.html","headline":"Meta Reinforcement Learning - What Are You?","description":"What does it mean for a reinforcement learning agent to learn how to learn? An introduction to adapting knowledge across tasks.","inLanguage":"en","author":{"@id":"https://teddylazebnik.com/#person"},"publisher":{"@id":"https://teddylazebnik.com/#person"},"mainEntityOfPage":{"@id":"https://teddylazebnik.com/academia/blog/blog-post-21.html#page"},"isPartOf":{"@id":"https://teddylazebnik.com/academia/blog.html#blog"},"datePublished":"2021-07-16","image":"https://teddylazebnik.com/blog/images/og/default.jpg"}]}</script>
+ <!-- /site metadata -->
+</head>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="academic-top">
+      <div class="top-row">
+        <a class="tl-logo" href="../" aria-label="Teddy Lazebnik">Teddy Lazebnik</a>
+        <div class="links">
+          <button type="button" class="menu" aria-controls="section-nav" aria-expanded="false">Menu</button>
+          <nav id="section-nav" aria-label="Academia">
+            <a href="../">Home</a>
+            <a href="../work-with-me.html">Work with me</a>
+            <a href="../blog.html" aria-current="page">Blog</a>
+            <a href="../courses.html">Courses</a>
+            <a href="https://acml.teddylazebnik.com/publications.html" title="Publications at ACML">Publications <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a href="https://acml.teddylazebnik.com/" title="Applied Computational Mathematics Laboratory">ACML <svg class="up-right" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+            <a class="business-route" href="../../business/">Industry</a>
+          </nav>
+          <a class="lookup" aria-label="Search academia" title="Search academia" href="../search.html"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg></a>
+          
+        </div>
+      </div>
+    </header>
+<main id="main">
+<div class="post">
+ <section class="intro"><div class="eyebrow"><a class="wordlink" href="../blog.html">Blog</a> / <time datetime="2021-07-16">16 July 2021</time> · 3 minutes to read</div>
+ <h1>Meta Reinforcement Learning - What Are You?</h1><p class="byline">By <a href="../#Biography" rel="author">Teddy Lazebnik</a></p></section><article class="reading article-body">
+<p>
+Machine learning (ML) is the study of computer algorithms that improve automatically through experience and by the use of data. So far so good... but, how do computers' experience something? Even more interesting - does this "experience" can be generalized to situations that the machine did not "experience" before?
+These are wonderful questions that ML researchers are trying to answer (and rapidly successfully do so). Therefore, if we are (somewhat) able to learn a solution to a problem by "experience" the way to the solution for a large number of cases, then the obvious next step is "let's learn to learn!".
+Today, I would like to focus on the less famous sister of the supervised-, unsupervised-, and <b>reinforcement</b>- learning family.
+</p>
+<p>
+Just to make sure we all sync, Reinforcement Learning (RL) is the ability of a machine or robot to learn new skills by interacting with an environment and learn by trials and errors it commits, according to Yu et al. [1]. MRL is based on the idea that the learner (e.g., the machine) is rewarded for right actions (and sometimes punished for wrong actions). This process encourages the machine to do “right” actions more often and avoid the “wrong” action if it can, which in the long run helps it achieve optimal results. Henceforth, this can be identified as a way of directing unsupervised machine learning.
+</p>
+<p>
+If we take this idea a step forward, one may ask how it is possible to find such a reward mechanism in a complex scenario? Or even better - do we can find an <b>optimal</b> reward mechanism for a given scenario? Fortunately, the answer is yes! Please welcome Meta Reinforcement Learning (MRL). MRL is a version of a meta-learner algorithm that searches out and finds appropriate learning algorithms tailored to specific learning tasks [3].
+</p>
+<p>
+A huge step forward using MRL is presented by the paper “learn2learn: A Library for Meta-Learning Research” [4] which provides low-level routines common across a wide range of meta-learning techniques (e.g. meta-descent, meta-reinforcement learning, few-shot learning), and builds standardized interfaces to algorithms and benchmarks on top of them.
+</p>
+<p>
+You are probably asking yourself how all this magic comes to life… Well, let's take a quick look at what is under the hood. So, meta-learning can be done using several main techniques. First, gradient-based meta-learning.  Model-agnostic meta-learning (MAML) [5] aims to learn the initial parameters of a neural network such that taking one or several gradient descent steps from this initialization leads to effective generalization (or few-shot generalization) to new tasks. Then, when presented with new tasks, the model with the meta-learned initialization can be quickly fine-tuned using a few data points from the new tasks. Second, Recurrence-based meta-learning. This approach to meta-learning is to use recurrent models; in this case, the update function is always learned and corresponds to the weights of the recurrent model that update the hidden state. The parameters of the prediction model correspond to the remainder of the weights of the recurrent model and the hidden state.
+</p>
+<p>
+That said, the progress in the MRL direction is overwhelming. According to Google, in 2017, there were around 10400 papers about meta-learning and the number kept increasing with 11800, 13300, 15600, and 8960 for 2018, 2019, 2020, and the first half of 2021. This data clearly shows the increased interest in meta machine learning in general and MRL in particular. MRL-based algorithms are shown to be a useful approach for a lot of tasks. However, there are still a lot of hurdles in order to achieve a successful machine employing this approach for “out-of-the-lab” scenarios and much more research is required to get us a community to a point where MRL can be used as widely as supervised learning for example.
+</p>
+<h2 class="hl hl-3">References</h2>
+<ol>
+<li>Yu, T., Quillen, D., He, Z., Julian, R., Hausman, K., Finn, C., Levine, S., Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning. PMLR. 2020.</li>
+<li>Hochreiter, S., Younger, A. S., Conwell, P. R., Learning To Learn Using Gradient Descent. Proceedings of the International Conference on Artificial Neural Networks. 2001.</li>
+<li>Arnold, S. M. R., Mahajan, P., Datta, D., Bunner, I., Zarkias, K. S., learn2learn: A Library for Meta-Learning Research. KTH Royal Institute of Technology and Research Institutes of Sweden. 2020.</li>
+<li>Finn, C., Abbeel, P., Levine, S., Model-agnostic meta-learning for fast adaptation of deep networks. CoRR. 2017.</li>
+</ol>
+</article>
+ <aside class="part related"><h2>Continue reading</h2><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-02-15">15 February 2021</time><br>6 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-13.html">A Few Lessons From Adversarial, Multi-agent Reinforcement Learning Project</a></h3></div><a class="wordlink" href="../blog/blog-post-13.html">Read post</a></article><article class="entry post-preview" data-item data-year="2021">
+ <p class="eyebrow"><time datetime="2021-04-01">1 April 2021</time><br>2 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-16.html">[Technical Post] Novel Method For Using Unsupervised Deep Learning for PDE-based Problems</a></h3></div><a class="wordlink" href="../blog/blog-post-16.html">Read post</a></article><article class="entry post-preview" data-item data-year="2024">
+ <p class="eyebrow"><time datetime="2024-07-18">18 July 2024</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-35.html">The Biology of Music - Are these fields that different from the AI perspective?</a></h3></div><a class="wordlink" href="../blog/blog-post-35.html">Read post</a></article><article class="entry post-preview" data-item data-year="2025">
+ <p class="eyebrow"><time datetime="2025-03-18">18 March 2025</time><br>5 minutes to read</p>
+ <div><h3><a class="title" href="../blog/blog-post-44.html">Beyond Todo Lists: My System for Task Management and Prioritization</a></h3></div><a class="wordlink" href="../blog/blog-post-44.html">Read post</a></article><div class="actions"><a class="wordlink" href="../blog.html">All posts</a></div></aside></div>
+</main>
+
+</body></html>
